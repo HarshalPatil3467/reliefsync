@@ -1,0 +1,5133 @@
+[
+  {
+    "id": 377,
+    "district": "Kamjong",
+    "state": "Manipur",
+    "district_code": "717",
+    "population_2025": 23568
+  },
+  {
+    "id": 378,
+    "district": "Anuppur",
+    "state": "Madhya Pradesh",
+    "district_code": "390",
+    "population_2025": 1248102
+  },
+  {
+    "id": 379,
+    "district": "Ashoknagar",
+    "state": "Madhya Pradesh",
+    "district_code": "391",
+    "population_2025": 962647
+  },
+  {
+    "id": 380,
+    "district": "Balaghat",
+    "state": "Madhya Pradesh",
+    "district_code": "392",
+    "population_2025": 2317000
+  },
+  {
+    "id": 396,
+    "district": "Harda",
+    "state": "Madhya Pradesh",
+    "district_code": "408",
+    "population_2025": 661900
+  },
+  {
+    "id": 397,
+    "district": "Narmadapuram",
+    "state": "Madhya Pradesh",
+    "district_code": "409",
+    "population_2025": 1465613
+  },
+  {
+    "id": 398,
+    "district": "Indore",
+    "state": "Madhya Pradesh",
+    "district_code": "410",
+    "population_2025": 4177253
+  },
+  {
+    "id": 399,
+    "district": "Jabalpur",
+    "state": "Madhya Pradesh",
+    "district_code": "411",
+    "population_2025": 2819251
+  },
+  {
+    "id": 400,
+    "district": "Jhabua",
+    "state": "Madhya Pradesh",
+    "district_code": "412",
+    "population_2025": 1657138
+  },
+  {
+    "id": 401,
+    "district": "Katni",
+    "state": "Madhya Pradesh",
+    "district_code": "413",
+    "population_2025": 1487249
+  },
+  {
+    "id": 402,
+    "district": "Khargone",
+    "state": "Madhya Pradesh",
+    "district_code": "414",
+    "population_2025": 2248081
+  },
+  {
+    "id": 403,
+    "district": "Mandla",
+    "state": "Madhya Pradesh",
+    "district_code": "415",
+    "population_2025": 1309978
+  },
+  {
+    "id": 503,
+    "district": "Pondicherry",
+    "state": "Puducherry",
+    "district_code": "600",
+    "population_2025": 1148996
+  },
+  {
+    "id": 504,
+    "district": "Yanam",
+    "state": "Puducherry",
+    "district_code": "601",
+    "population_2025": 82158
+  },
+  {
+    "id": 521,
+    "district": "Jaipur",
+    "state": "Rajasthan",
+    "district_code": "102",
+    "population_2025": 8796772
+  },
+  {
+    "id": 522,
+    "district": "Jaisalmer",
+    "state": "Rajasthan",
+    "district_code": "103",
+    "population_2025": 980143
+  },
+  {
+    "id": 523,
+    "district": "Jalore",
+    "state": "Rajasthan",
+    "district_code": "104",
+    "population_2025": 2330851
+  },
+  {
+    "id": 524,
+    "district": "Jhalawar",
+    "state": "Rajasthan",
+    "district_code": "105",
+    "population_2025": 1283268
+  },
+  {
+    "id": 525,
+    "district": "Jhunjhunu",
+    "state": "Rajasthan",
+    "district_code": "106",
+    "population_2025": 3284898
+  },
+  {
+    "id": 526,
+    "district": "Jodhpur",
+    "state": "Rajasthan",
+    "district_code": "107",
+    "population_2025": 5716758
+  },
+  {
+    "id": 527,
+    "district": "Karauli",
+    "state": "Rajasthan",
+    "district_code": "108",
+    "population_2025": 1136587
+  },
+  {
+    "id": 528,
+    "district": "Kota",
+    "state": "Rajasthan",
+    "district_code": "109",
+    "population_2025": 2052172
+  },
+  {
+    "id": 529,
+    "district": "Nagaur",
+    "state": "Rajasthan",
+    "district_code": "110",
+    "population_2025": 4983220
+  },
+  {
+    "id": 530,
+    "district": "Pali",
+    "state": "Rajasthan",
+    "district_code": "111",
+    "population_2025": 2816383
+  },
+  {
+    "id": 531,
+    "district": "Rajsamand",
+    "state": "Rajasthan",
+    "district_code": "112",
+    "population_2025": 1578448
+  },
+  {
+    "id": 532,
+    "district": "Sawai Madhopur",
+    "state": "Rajasthan",
+    "district_code": "113",
+    "population_2025": 1304599
+  },
+  {
+    "id": 697,
+    "district": "Siddharth Nagar",
+    "state": "Uttar Pradesh",
+    "district_code": "182",
+    "population_2025": 2397961
+  },
+  {
+    "id": 698,
+    "district": "Sitapur",
+    "state": "Uttar Pradesh",
+    "district_code": "183",
+    "population_2025": 3466256
+  },
+  {
+    "id": 699,
+    "district": "Sonbhadra",
+    "state": "Uttar Pradesh",
+    "district_code": "184",
+    "population_2025": 3997600
+  },
+  {
+    "id": 700,
+    "district": "Sultanpur",
+    "state": "Uttar Pradesh",
+    "district_code": "185",
+    "population_2025": 3315404
+  },
+  {
+    "id": 701,
+    "district": "Unnao",
+    "state": "Uttar Pradesh",
+    "district_code": "186",
+    "population_2025": 2876800
+  },
+  {
+    "id": 702,
+    "district": "Varanasi",
+    "state": "Uttar Pradesh",
+    "district_code": "187",
+    "population_2025": 5986428
+  },
+  {
+    "id": 703,
+    "district": "Kasganj",
+    "state": "Uttar Pradesh",
+    "district_code": "633",
+    "population_2025": 1261922
+  },
+  {
+    "id": 704,
+    "district": "Amethi",
+    "state": "Uttar Pradesh",
+    "district_code": "640",
+    "population_2025": 2570456
+  },
+  {
+    "id": 705,
+    "district": "Sambhal",
+    "state": "Uttar Pradesh",
+    "district_code": "659",
+    "population_2025": 1795939
+  },
+  {
+    "id": 706,
+    "district": "Shamli",
+    "state": "Uttar Pradesh",
+    "district_code": "660",
+    "population_2025": 1225432
+  },
+  {
+    "id": 707,
+    "district": "Hapur",
+    "state": "Uttar Pradesh",
+    "district_code": "661",
+    "population_2025": 1515823
+  },
+  {
+    "id": 708,
+    "district": "24 Paraganas North",
+    "state": "West Bengal",
+    "district_code": "303",
+    "population_2025": 9246862
+  },
+  {
+    "id": 709,
+    "district": "24 Paraganas South",
+    "state": "West Bengal",
+    "district_code": "304",
+    "population_2025": 8540692
+  },
+  {
+    "id": 710,
+    "district": "Bankura",
+    "state": "West Bengal",
+    "district_code": "305",
+    "population_2025": 4830316
+  },
+  {
+    "id": 711,
+    "district": "Purba Bardhaman",
+    "state": "West Bengal",
+    "district_code": "306",
+    "population_2025": 6003299
+  },
+  {
+    "id": 712,
+    "district": "Birbhum",
+    "state": "West Bengal",
+    "district_code": "307",
+    "population_2025": 4559125
+  },
+  {
+    "id": 713,
+    "district": "Coochbehar",
+    "state": "West Bengal",
+    "district_code": "308",
+    "population_2025": 4118536
+  },
+  {
+    "id": 714,
+    "district": "Darjeeling",
+    "state": "West Bengal",
+    "district_code": "309",
+    "population_2025": 2207813
+  },
+  {
+    "id": 715,
+    "district": "Dinajpur Dakshin",
+    "state": "West Bengal",
+    "district_code": "310",
+    "population_2025": 2542916
+  },
+  {
+    "id": 1,
+    "district": "South Andamans",
+    "state": "Andaman & Nicobar Island",
+    "district_code": "602",
+    "population_2025": 262240
+  },
+  {
+    "id": 2,
+    "district": "Nicobars",
+    "state": "Andaman & Nicobar Island",
+    "district_code": "603",
+    "population_2025": 45671
+  },
+  {
+    "id": 3,
+    "district": "North And Middle Andaman",
+    "state": "Andaman & Nicobar Island",
+    "district_code": "632",
+    "population_2025": 92901
+  },
+  {
+    "id": 4,
+    "district": "Anantapur",
+    "state": "Andhra Pradesh",
+    "district_code": "502",
+    "population_2025": 4346872
+  },
+  {
+    "id": 5,
+    "district": "Chittoor",
+    "state": "Andhra Pradesh",
+    "district_code": "503",
+    "population_2025": 5433532
+  },
+  {
+    "id": 6,
+    "district": "Y.S.R.",
+    "state": "Andhra Pradesh",
+    "district_code": "504",
+    "population_2025": 3077526
+  },
+  {
+    "id": 7,
+    "district": "East Godavari",
+    "state": "Andhra Pradesh",
+    "district_code": "505",
+    "population_2025": 5251618
+  },
+  {
+    "id": 8,
+    "district": "Guntur",
+    "state": "Andhra Pradesh",
+    "district_code": "506",
+    "population_2025": 5209970
+  },
+  {
+    "id": 9,
+    "district": "Krishna",
+    "state": "Andhra Pradesh",
+    "district_code": "510",
+    "population_2025": 5049672
+  },
+  {
+    "id": 10,
+    "district": "Kurnool",
+    "state": "Andhra Pradesh",
+    "district_code": "511",
+    "population_2025": 3250644
+  },
+  {
+    "id": 11,
+    "district": "Spsr Nellore",
+    "state": "Andhra Pradesh",
+    "district_code": "515",
+    "population_2025": 3545763
+  },
+  {
+    "id": 12,
+    "district": "Prakasam",
+    "state": "Andhra Pradesh",
+    "district_code": "517",
+    "population_2025": 3512888
+  },
+  {
+    "id": 13,
+    "district": "Srikakulam",
+    "state": "Andhra Pradesh",
+    "district_code": "519",
+    "population_2025": 2458728
+  },
+  {
+    "id": 14,
+    "district": "Visakhapatanam",
+    "state": "Andhra Pradesh",
+    "district_code": "520",
+    "population_2025": 4459904
+  },
+  {
+    "id": 15,
+    "district": "Vizianagaram",
+    "state": "Andhra Pradesh",
+    "district_code": "521",
+    "population_2025": 2026060
+  },
+  {
+    "id": 16,
+    "district": "West Godavari",
+    "state": "Andhra Pradesh",
+    "district_code": "523",
+    "population_2025": 4552785
+  },
+  {
+    "id": 17,
+    "district": "Changlang",
+    "state": "Arunanchal Pradesh",
+    "district_code": "229",
+    "population_2025": 195914
+  },
+  {
+    "id": 18,
+    "district": "Dibang Valley",
+    "state": "Arunanchal Pradesh",
+    "district_code": "230",
+    "population_2025": 10225
+  },
+  {
+    "id": 19,
+    "district": "East Kameng",
+    "state": "Arunanchal Pradesh",
+    "district_code": "231",
+    "population_2025": 33653
+  },
+  {
+    "id": 22,
+    "district": "Lohit",
+    "state": "Arunanchal Pradesh",
+    "district_code": "234",
+    "population_2025": 69823
+  },
+  {
+    "id": 23,
+    "district": "Lower Dibang Valley",
+    "state": "Arunanchal Pradesh",
+    "district_code": "235",
+    "population_2025": 90030
+  },
+  {
+    "id": 24,
+    "district": "Lower Subansiri",
+    "state": "Arunanchal Pradesh",
+    "district_code": "236",
+    "population_2025": 69864
+  },
+  {
+    "id": 20,
+    "district": "East Siang",
+    "state": "Arunanchal Pradesh",
+    "district_code": "232",
+    "population_2025": 153604
+  },
+  {
+    "id": 21,
+    "district": "Kurung Kumey",
+    "state": "Arunanchal Pradesh",
+    "district_code": "233",
+    "population_2025": 21331
+  },
+  {
+    "id": 25,
+    "district": "Papum Pare",
+    "state": "Arunanchal Pradesh",
+    "district_code": "237",
+    "population_2025": 297590
+  },
+  {
+    "id": 26,
+    "district": "Tawang",
+    "state": "Arunanchal Pradesh",
+    "district_code": "238",
+    "population_2025": 35623
+  },
+  {
+    "id": 27,
+    "district": "Tirap",
+    "state": "Arunanchal Pradesh",
+    "district_code": "239",
+    "population_2025": 44021
+  },
+  {
+    "id": 28,
+    "district": "Upper Siang",
+    "state": "Arunanchal Pradesh",
+    "district_code": "240",
+    "population_2025": 39266
+  },
+  {
+    "id": 29,
+    "district": "Upper Subansiri",
+    "state": "Arunanchal Pradesh",
+    "district_code": "241",
+    "population_2025": 55962
+  },
+  {
+    "id": 30,
+    "district": "West Kameng",
+    "state": "Arunanchal Pradesh",
+    "district_code": "242",
+    "population_2025": 71234
+  },
+  {
+    "id": 31,
+    "district": "West Siang",
+    "state": "Arunanchal Pradesh",
+    "district_code": "243",
+    "population_2025": 66125
+  },
+  {
+    "id": 32,
+    "district": "Anjaw",
+    "state": "Arunanchal Pradesh",
+    "district_code": "628",
+    "population_2025": 15236
+  },
+  {
+    "id": 33,
+    "district": "Longding",
+    "state": "Arunanchal Pradesh",
+    "district_code": "666",
+    "population_2025": 28086
+  },
+  {
+    "id": 34,
+    "district": "Kra Daadi",
+    "state": "Arunanchal Pradesh",
+    "district_code": "677",
+    "population_2025": 17676
+  },
+  {
+    "id": 35,
+    "district": "Namsai",
+    "state": "Arunanchal Pradesh",
+    "district_code": "678",
+    "population_2025": 160863
+  },
+  {
+    "id": 36,
+    "district": "Siang",
+    "state": "Arunanchal Pradesh",
+    "district_code": "679",
+    "population_2025": 58657
+  },
+  {
+    "id": 75,
+    "district": "Araria",
+    "state": "Bihar",
+    "district_code": "188",
+    "population_2025": 4132884
+  },
+  {
+    "id": 76,
+    "district": "Aurangabad",
+    "state": "Bihar",
+    "district_code": "189",
+    "population_2025": 3405841
+  },
+  {
+    "id": 37,
+    "district": "Kamle",
+    "state": "Arunanchal Pradesh",
+    "district_code": "718",
+    "population_2025": 10879
+  },
+  {
+    "id": 38,
+    "district": "Lower Siang",
+    "state": "Arunanchal Pradesh",
+    "district_code": "719",
+    "population_2025": 30081
+  },
+  {
+    "id": 77,
+    "district": "Banka",
+    "state": "Bihar",
+    "district_code": "190",
+    "population_2025": 2462286
+  },
+  {
+    "id": 78,
+    "district": "Begusarai",
+    "state": "Bihar",
+    "district_code": "191",
+    "population_2025": 3681590
+  },
+  {
+    "id": 79,
+    "district": "Bhagalpur",
+    "state": "Bihar",
+    "district_code": "192",
+    "population_2025": 3478571
+  },
+  {
+    "id": 80,
+    "district": "Bhojpur",
+    "state": "Bihar",
+    "district_code": "193",
+    "population_2025": 2721420
+  },
+  {
+    "id": 81,
+    "district": "Buxar",
+    "state": "Bihar",
+    "district_code": "194",
+    "population_2025": 1857754
+  },
+  {
+    "id": 82,
+    "district": "Darbhanga",
+    "state": "Bihar",
+    "district_code": "195",
+    "population_2025": 4767322
+  },
+  {
+    "id": 83,
+    "district": "Gaya",
+    "state": "Bihar",
+    "district_code": "196",
+    "population_2025": 6408286
+  },
+  {
+    "id": 84,
+    "district": "Gopalganj",
+    "state": "Bihar",
+    "district_code": "197",
+    "population_2025": 3557450
+  },
+  {
+    "id": 39,
+    "district": "Pakke Kessang",
+    "state": "Arunanchal Pradesh",
+    "district_code": "723",
+    "population_2025": 21776
+  },
+  {
+    "id": 85,
+    "district": "Jamui",
+    "state": "Bihar",
+    "district_code": "198",
+    "population_2025": 2519631
+  },
+  {
+    "id": 86,
+    "district": "Jehanabad",
+    "state": "Bihar",
+    "district_code": "199",
+    "population_2025": 1347674
+  },
+  {
+    "id": 40,
+    "district": "Leparada",
+    "state": "Arunanchal Pradesh",
+    "district_code": "724",
+    "population_2025": 29985
+  },
+  {
+    "id": 87,
+    "district": "Kaimur (Bhabua)",
+    "state": "Bihar",
+    "district_code": "200",
+    "population_2025": 1982532
+  },
+  {
+    "id": 88,
+    "district": "Katihar",
+    "state": "Bihar",
+    "district_code": "201",
+    "population_2025": 4488060
+  },
+  {
+    "id": 41,
+    "district": "Shi Yomi",
+    "state": "Arunanchal Pradesh",
+    "district_code": "725",
+    "population_2025": 16928
+  },
+  {
+    "id": 42,
+    "district": "Barpeta",
+    "state": "Assam",
+    "district_code": "280",
+    "population_2025": 1694611
+  },
+  {
+    "id": 43,
+    "district": "Bongaigaon",
+    "state": "Assam",
+    "district_code": "281",
+    "population_2025": 771183
+  },
+  {
+    "id": 44,
+    "district": "Cachar",
+    "state": "Assam",
+    "district_code": "282",
+    "population_2025": 1472376
+  },
+  {
+    "id": 45,
+    "district": "Darrang",
+    "state": "Assam",
+    "district_code": "283",
+    "population_2025": 1195397
+  },
+  {
+    "id": 46,
+    "district": "Dhemaji",
+    "state": "Assam",
+    "district_code": "284",
+    "population_2025": 975532
+  },
+  {
+    "id": 47,
+    "district": "Dhubri",
+    "state": "Assam",
+    "district_code": "285",
+    "population_2025": 1050111
+  },
+  {
+    "id": 48,
+    "district": "Dibrugarh",
+    "state": "Assam",
+    "district_code": "286",
+    "population_2025": 1792402
+  },
+  {
+    "id": 49,
+    "district": "Goalpara",
+    "state": "Assam",
+    "district_code": "287",
+    "population_2025": 1212484
+  },
+  {
+    "id": 50,
+    "district": "Golaghat",
+    "state": "Assam",
+    "district_code": "288",
+    "population_2025": 2010057
+  },
+  {
+    "id": 51,
+    "district": "Hailakandi",
+    "state": "Assam",
+    "district_code": "289",
+    "population_2025": 534562
+  },
+  {
+    "id": 52,
+    "district": "Jorhat",
+    "state": "Assam",
+    "district_code": "290",
+    "population_2025": 1206815
+  },
+  {
+    "id": 53,
+    "district": "Kamrup",
+    "state": "Assam",
+    "district_code": "291",
+    "population_2025": 2096636
+  },
+  {
+    "id": 54,
+    "district": "Karbi Anglong",
+    "state": "Assam",
+    "district_code": "292",
+    "population_2025": 1002106
+  },
+  {
+    "id": 55,
+    "district": "Karimganj",
+    "state": "Assam",
+    "district_code": "293",
+    "population_2025": 998028
+  },
+  {
+    "id": 56,
+    "district": "Kokrajhar",
+    "state": "Assam",
+    "district_code": "294",
+    "population_2025": 1135338
+  },
+  {
+    "id": 57,
+    "district": "Lakhimpur",
+    "state": "Assam",
+    "district_code": "295",
+    "population_2025": 1426274
+  },
+  {
+    "id": 58,
+    "district": "Marigaon",
+    "state": "Assam",
+    "district_code": "296",
+    "population_2025": 967554
+  },
+  {
+    "id": 59,
+    "district": "Nagaon",
+    "state": "Assam",
+    "district_code": "297",
+    "population_2025": 2060564
+  },
+  {
+    "id": 60,
+    "district": "Nalbari",
+    "state": "Assam",
+    "district_code": "298",
+    "population_2025": 897740
+  },
+  {
+    "id": 61,
+    "district": "Dima Hasao",
+    "state": "Assam",
+    "district_code": "299",
+    "population_2025": 280536
+  },
+  {
+    "id": 62,
+    "district": "Sivasagar",
+    "state": "Assam",
+    "district_code": "300",
+    "population_2025": 1086783
+  },
+  {
+    "id": 63,
+    "district": "Sonitpur",
+    "state": "Assam",
+    "district_code": "301",
+    "population_2025": 1767808
+  },
+  {
+    "id": 64,
+    "district": "Tinsukia",
+    "state": "Assam",
+    "district_code": "302",
+    "population_2025": 1546998
+  },
+  {
+    "id": 65,
+    "district": "Chirang",
+    "state": "Assam",
+    "district_code": "612",
+    "population_2025": 712567
+  },
+  {
+    "id": 66,
+    "district": "Baksa",
+    "state": "Assam",
+    "district_code": "616",
+    "population_2025": 1452931
+  },
+  {
+    "id": 67,
+    "district": "Udalguri",
+    "state": "Assam",
+    "district_code": "617",
+    "population_2025": 1233260
+  },
+  {
+    "id": 68,
+    "district": "Kamrup Metro",
+    "state": "Assam",
+    "district_code": "618",
+    "population_2025": 1516307
+  },
+  {
+    "id": 69,
+    "district": "Biswanath",
+    "state": "Assam",
+    "district_code": "705",
+    "population_2025": 835478
+  },
+  {
+    "id": 70,
+    "district": "Majuli",
+    "state": "Assam",
+    "district_code": "706",
+    "population_2025": 202099
+  },
+  {
+    "id": 71,
+    "district": "South Salmara Mancachar",
+    "state": "Assam",
+    "district_code": "707",
+    "population_2025": 292964
+  },
+  {
+    "id": 72,
+    "district": "Charaideo",
+    "state": "Assam",
+    "district_code": "708",
+    "population_2025": 647909
+  },
+  {
+    "id": 73,
+    "district": "Hojai",
+    "state": "Assam",
+    "district_code": "709",
+    "population_2025": 980434
+  },
+  {
+    "id": 74,
+    "district": "West Karbi Anglong",
+    "state": "Assam",
+    "district_code": "710",
+    "population_2025": 343521
+  },
+  {
+    "id": 89,
+    "district": "Khagaria",
+    "state": "Bihar",
+    "district_code": "202",
+    "population_2025": 1491255
+  },
+  {
+    "id": 90,
+    "district": "Kishanganj",
+    "state": "Bihar",
+    "district_code": "203",
+    "population_2025": 3124372
+  },
+  {
+    "id": 91,
+    "district": "Lakhisarai",
+    "state": "Bihar",
+    "district_code": "204",
+    "population_2025": 1060433
+  },
+  {
+    "id": 92,
+    "district": "Madhepura",
+    "state": "Bihar",
+    "district_code": "205",
+    "population_2025": 2776487
+  },
+  {
+    "id": 93,
+    "district": "Madhubani",
+    "state": "Bihar",
+    "district_code": "206",
+    "population_2025": 5948680
+  },
+  {
+    "id": 94,
+    "district": "Munger",
+    "state": "Bihar",
+    "district_code": "207",
+    "population_2025": 1563479
+  },
+  {
+    "id": 95,
+    "district": "Muzaffarpur",
+    "state": "Bihar",
+    "district_code": "208",
+    "population_2025": 6865602
+  },
+  {
+    "id": 96,
+    "district": "Nalanda",
+    "state": "Bihar",
+    "district_code": "209",
+    "population_2025": 3099598
+  },
+  {
+    "id": 97,
+    "district": "Nawada",
+    "state": "Bihar",
+    "district_code": "210",
+    "population_2025": 2617360
+  },
+  {
+    "id": 98,
+    "district": "Pashchim Champaran",
+    "state": "Bihar",
+    "district_code": "211",
+    "population_2025": 4679853
+  },
+  {
+    "id": 99,
+    "district": "Patna",
+    "state": "Bihar",
+    "district_code": "212",
+    "population_2025": 7681231
+  },
+  {
+    "id": 100,
+    "district": "Purbi Champaran",
+    "state": "Bihar",
+    "district_code": "213",
+    "population_2025": 6015946
+  },
+  {
+    "id": 101,
+    "district": "Purnia",
+    "state": "Bihar",
+    "district_code": "214",
+    "population_2025": 5053276
+  },
+  {
+    "id": 102,
+    "district": "Rohtas",
+    "state": "Bihar",
+    "district_code": "215",
+    "population_2025": 3134131
+  },
+  {
+    "id": 103,
+    "district": "Saharsa",
+    "state": "Bihar",
+    "district_code": "216",
+    "population_2025": 2531266
+  },
+  {
+    "id": 104,
+    "district": "Samastipur",
+    "state": "Bihar",
+    "district_code": "217",
+    "population_2025": 5343296
+  },
+  {
+    "id": 105,
+    "district": "Saran",
+    "state": "Bihar",
+    "district_code": "218",
+    "population_2025": 5380080
+  },
+  {
+    "id": 106,
+    "district": "Sheikhpura",
+    "state": "Bihar",
+    "district_code": "219",
+    "population_2025": 722852
+  },
+  {
+    "id": 107,
+    "district": "Sheohar",
+    "state": "Bihar",
+    "district_code": "220",
+    "population_2025": 605982
+  },
+  {
+    "id": 108,
+    "district": "Sitamarhi",
+    "state": "Bihar",
+    "district_code": "221",
+    "population_2025": 3447773
+  },
+  {
+    "id": 109,
+    "district": "Siwan",
+    "state": "Bihar",
+    "district_code": "222",
+    "population_2025": 4385380
+  },
+  {
+    "id": 110,
+    "district": "Supaul",
+    "state": "Bihar",
+    "district_code": "223",
+    "population_2025": 3642032
+  },
+  {
+    "id": 111,
+    "district": "Vaishali",
+    "state": "Bihar",
+    "district_code": "224",
+    "population_2025": 4951952
+  },
+  {
+    "id": 112,
+    "district": "Arwal",
+    "state": "Bihar",
+    "district_code": "611",
+    "population_2025": 646286
+  },
+  {
+    "id": 113,
+    "district": "Bastar",
+    "state": "Chhattisgarh",
+    "district_code": "374",
+    "population_2025": 981507
+  },
+  {
+    "id": 114,
+    "district": "Bilaspur",
+    "state": "Chhattisgarh",
+    "district_code": "375",
+    "population_2025": 2061826
+  },
+  {
+    "id": 115,
+    "district": "Dantewada",
+    "state": "Chhattisgarh",
+    "district_code": "376",
+    "population_2025": 423273
+  },
+  {
+    "id": 116,
+    "district": "Dhamtari",
+    "state": "Chhattisgarh",
+    "district_code": "377",
+    "population_2025": 896514
+  },
+  {
+    "id": 117,
+    "district": "Durg",
+    "state": "Chhattisgarh",
+    "district_code": "378",
+    "population_2025": 2129540
+  },
+  {
+    "id": 118,
+    "district": "Janjgir-Champa",
+    "state": "Chhattisgarh",
+    "district_code": "379",
+    "population_2025": 1783664
+  },
+  {
+    "id": 119,
+    "district": "Jashpur",
+    "state": "Chhattisgarh",
+    "district_code": "380",
+    "population_2025": 984422
+  },
+  {
+    "id": 120,
+    "district": "Kanker",
+    "state": "Chhattisgarh",
+    "district_code": "381",
+    "population_2025": 1278239
+  },
+  {
+    "id": 121,
+    "district": "Kabirdham",
+    "state": "Chhattisgarh",
+    "district_code": "382",
+    "population_2025": 862514
+  },
+  {
+    "id": 122,
+    "district": "Korba",
+    "state": "Chhattisgarh",
+    "district_code": "383",
+    "population_2025": 1656993
+  },
+  {
+    "id": 123,
+    "district": "Korea",
+    "state": "Chhattisgarh",
+    "district_code": "384",
+    "population_2025": 1100318
+  },
+  {
+    "id": 124,
+    "district": "Mahasamund",
+    "state": "Chhattisgarh",
+    "district_code": "385",
+    "population_2025": 1260955
+  },
+  {
+    "id": 125,
+    "district": "Raigarh",
+    "state": "Chhattisgarh",
+    "district_code": "386",
+    "population_2025": 1834019
+  },
+  {
+    "id": 126,
+    "district": "Raipur",
+    "state": "Chhattisgarh",
+    "district_code": "387",
+    "population_2025": 2793054
+  },
+  {
+    "id": 127,
+    "district": "Rajnandgaon",
+    "state": "Chhattisgarh",
+    "district_code": "388",
+    "population_2025": 1978693
+  },
+  {
+    "id": 128,
+    "district": "Surguja",
+    "state": "Chhattisgarh",
+    "district_code": "389",
+    "population_2025": 963663
+  },
+  {
+    "id": 129,
+    "district": "Bijapur",
+    "state": "Chhattisgarh",
+    "district_code": "636",
+    "population_2025": 326250
+  },
+  {
+    "id": 130,
+    "district": "Narayanpur",
+    "state": "Chhattisgarh",
+    "district_code": "637",
+    "population_2025": 175145
+  },
+  {
+    "id": 131,
+    "district": "Sukma",
+    "state": "Chhattisgarh",
+    "district_code": "642",
+    "population_2025": 374155
+  },
+  {
+    "id": 132,
+    "district": "Kondagaon",
+    "state": "Chhattisgarh",
+    "district_code": "643",
+    "population_2025": 726883
+  },
+  {
+    "id": 133,
+    "district": "Baloda Bazar",
+    "state": "Chhattisgarh",
+    "district_code": "644",
+    "population_2025": 1354789
+  },
+  {
+    "id": 134,
+    "district": "Gariyaband",
+    "state": "Chhattisgarh",
+    "district_code": "645",
+    "population_2025": 646658
+  },
+  {
+    "id": 135,
+    "district": "Balod",
+    "state": "Chhattisgarh",
+    "district_code": "646",
+    "population_2025": 928121
+  },
+  {
+    "id": 136,
+    "district": "Mungeli",
+    "state": "Chhattisgarh",
+    "district_code": "647",
+    "population_2025": 791061
+  },
+  {
+    "id": 137,
+    "district": "Surajpur",
+    "state": "Chhattisgarh",
+    "district_code": "648",
+    "population_2025": 1121286
+  },
+  {
+    "id": 138,
+    "district": "Balrampur",
+    "state": "Chhattisgarh",
+    "district_code": "649",
+    "population_2025": 745752
+  },
+  {
+    "id": 139,
+    "district": "Bemetara",
+    "state": "Chhattisgarh",
+    "district_code": "650",
+    "population_2025": 799950
+  },
+  {
+    "id": 140,
+    "district": "Gaurella Pendra Marwahi",
+    "state": "Chhattisgarh",
+    "district_code": "734",
+    "population_2025": 563399
+  },
+  {
+    "id": 141,
+    "district": "Chandigarh",
+    "state": "Chandigarh",
+    "district_code": "044",
+    "population_2025": 1258877
+  },
+  {
+    "id": 142,
+    "district": "Daman",
+    "state": "Dadra & Nagar Havelli and Daman & Diu",
+    "district_code": "463",
+    "population_2025": 429891
+  },
+  {
+    "id": 146,
+    "district": "New Delhi",
+    "state": "Delhi",
+    "district_code": "079",
+    "population_2025": 2579710
+  },
+  {
+    "id": 147,
+    "district": "North",
+    "state": "Delhi",
+    "district_code": "080",
+    "population_2025": 3014815
+  },
+  {
+    "id": 148,
+    "district": "North East",
+    "state": "Delhi",
+    "district_code": "081",
+    "population_2025": 833947
+  },
+  {
+    "id": 149,
+    "district": "North West",
+    "state": "Delhi",
+    "district_code": "082",
+    "population_2025": 2384996
+  },
+  {
+    "id": 150,
+    "district": "South",
+    "state": "Delhi",
+    "district_code": "083",
+    "population_2025": 1919684
+  },
+  {
+    "id": 151,
+    "district": "South West",
+    "state": "Delhi",
+    "district_code": "084",
+    "population_2025": 2260590
+  },
+  {
+    "id": 152,
+    "district": "West",
+    "state": "Delhi",
+    "district_code": "085",
+    "population_2025": 3223547
+  },
+  {
+    "id": 153,
+    "district": "South East",
+    "state": "Delhi",
+    "district_code": "670",
+    "population_2025": 2187869
+  },
+  {
+    "id": 154,
+    "district": "Shahdara",
+    "state": "Delhi",
+    "district_code": "671",
+    "population_2025": 1200017
+  },
+  {
+    "id": 143,
+    "district": "Diu",
+    "state": "Dadra & Nagar Havelli and Daman & Diu",
+    "district_code": "464",
+    "population_2025": 128744
+  },
+  {
+    "id": 144,
+    "district": "Central",
+    "state": "Delhi",
+    "district_code": "077",
+    "population_2025": 1797616
+  },
+  {
+    "id": 155,
+    "district": "Dadra And Nagar Haveli",
+    "state": "Dadra & Nagar Havelli and Daman & Diu",
+    "district_code": "465",
+    "population_2025": 723423
+  },
+  {
+    "id": 156,
+    "district": "North Goa",
+    "state": "Goa",
+    "district_code": "551",
+    "population_2025": 905420
+  },
+  {
+    "id": 157,
+    "district": "South Goa",
+    "state": "Goa",
+    "district_code": "552",
+    "population_2025": 729797
+  },
+  {
+    "id": 158,
+    "district": "Ahmadabad",
+    "state": "Gujarat",
+    "district_code": "438",
+    "population_2025": 5483636
+  },
+  {
+    "id": 159,
+    "district": "Amreli",
+    "state": "Gujarat",
+    "district_code": "439",
+    "population_2025": 2292649
+  },
+  {
+    "id": 145,
+    "district": "East",
+    "state": "Delhi",
+    "district_code": "078",
+    "population_2025": 1079442
+  },
+  {
+    "id": 160,
+    "district": "Anand",
+    "state": "Gujarat",
+    "district_code": "440",
+    "population_2025": 2401722
+  },
+  {
+    "id": 161,
+    "district": "Banas Kantha",
+    "state": "Gujarat",
+    "district_code": "441",
+    "population_2025": 4749799
+  },
+  {
+    "id": 162,
+    "district": "Bharuch",
+    "state": "Gujarat",
+    "district_code": "442",
+    "population_2025": 2087512
+  },
+  {
+    "id": 163,
+    "district": "Bhavnagar",
+    "state": "Gujarat",
+    "district_code": "443",
+    "population_2025": 3035100
+  },
+  {
+    "id": 164,
+    "district": "Dang",
+    "state": "Gujarat",
+    "district_code": "444",
+    "population_2025": 181908
+  },
+  {
+    "id": 165,
+    "district": "Dohad",
+    "state": "Gujarat",
+    "district_code": "445",
+    "population_2025": 1915804
+  },
+  {
+    "id": 166,
+    "district": "Gandhinagar",
+    "state": "Gujarat",
+    "district_code": "446",
+    "population_2025": 2152667
+  },
+  {
+    "id": 167,
+    "district": "Jamnagar",
+    "state": "Gujarat",
+    "district_code": "447",
+    "population_2025": 2734621
+  },
+  {
+    "id": 168,
+    "district": "Junagadh",
+    "state": "Gujarat",
+    "district_code": "448",
+    "population_2025": 2513170
+  },
+  {
+    "id": 169,
+    "district": "Kachchh",
+    "state": "Gujarat",
+    "district_code": "449",
+    "population_2025": 4647237
+  },
+  {
+    "id": 170,
+    "district": "Kheda",
+    "state": "Gujarat",
+    "district_code": "450",
+    "population_2025": 2262492
+  },
+  {
+    "id": 171,
+    "district": "Mahesana",
+    "state": "Gujarat",
+    "district_code": "451",
+    "population_2025": 2590318
+  },
+  {
+    "id": 172,
+    "district": "Narmada",
+    "state": "Gujarat",
+    "district_code": "452",
+    "population_2025": 520396
+  },
+  {
+    "id": 173,
+    "district": "Navsari",
+    "state": "Gujarat",
+    "district_code": "453",
+    "population_2025": 1661220
+  },
+  {
+    "id": 174,
+    "district": "Panch Mahals",
+    "state": "Gujarat",
+    "district_code": "454",
+    "population_2025": 1557238
+  },
+  {
+    "id": 175,
+    "district": "Patan",
+    "state": "Gujarat",
+    "district_code": "455",
+    "population_2025": 1570198
+  },
+  {
+    "id": 176,
+    "district": "Porbandar",
+    "state": "Gujarat",
+    "district_code": "456",
+    "population_2025": 1210749
+  },
+  {
+    "id": 177,
+    "district": "Rajkot",
+    "state": "Gujarat",
+    "district_code": "457",
+    "population_2025": 4482411
+  },
+  {
+    "id": 178,
+    "district": "Sabar Kantha",
+    "state": "Gujarat",
+    "district_code": "458",
+    "population_2025": 1805190
+  },
+  {
+    "id": 179,
+    "district": "Surat",
+    "state": "Gujarat",
+    "district_code": "459",
+    "population_2025": 4224512
+  },
+  {
+    "id": 180,
+    "district": "Surendranagar",
+    "state": "Gujarat",
+    "district_code": "460",
+    "population_2025": 2204782
+  },
+  {
+    "id": 181,
+    "district": "Vadodara",
+    "state": "Gujarat",
+    "district_code": "461",
+    "population_2025": 3359180
+  },
+  {
+    "id": 182,
+    "district": "Valsad",
+    "state": "Gujarat",
+    "district_code": "462",
+    "population_2025": 2261300
+  },
+  {
+    "id": 183,
+    "district": "Tapi",
+    "state": "Gujarat",
+    "district_code": "641",
+    "population_2025": 971842
+  },
+  {
+    "id": 184,
+    "district": "Chhotaudepur",
+    "state": "Gujarat",
+    "district_code": "668",
+    "population_2025": 1097999
+  },
+  {
+    "id": 185,
+    "district": "Mahisagar",
+    "state": "Gujarat",
+    "district_code": "669",
+    "population_2025": 1007464
+  },
+  {
+    "id": 186,
+    "district": "Arvalli",
+    "state": "Gujarat",
+    "district_code": "672",
+    "population_2025": 1291634
+  },
+  {
+    "id": 187,
+    "district": "Morbi",
+    "state": "Gujarat",
+    "district_code": "673",
+    "population_2025": 1966309
+  },
+  {
+    "id": 188,
+    "district": "Devbhumi Dwarka",
+    "state": "Gujarat",
+    "district_code": "674",
+    "population_2025": 1653322
+  },
+  {
+    "id": 189,
+    "district": "Gir Somnath",
+    "state": "Gujarat",
+    "district_code": "675",
+    "population_2025": 1962991
+  },
+  {
+    "id": 190,
+    "district": "Botad",
+    "state": "Gujarat",
+    "district_code": "676",
+    "population_2025": 909357
+  },
+  {
+    "id": 191,
+    "district": "Bilaspur",
+    "state": "Himachal Pradesh",
+    "district_code": "015",
+    "population_2025": 528962
+  },
+  {
+    "id": 192,
+    "district": "Chamba",
+    "state": "Himachal Pradesh",
+    "district_code": "016",
+    "population_2025": 365692
+  },
+  {
+    "id": 193,
+    "district": "Hamirpur",
+    "state": "Himachal Pradesh",
+    "district_code": "017",
+    "population_2025": 543836
+  },
+  {
+    "id": 194,
+    "district": "Kangra",
+    "state": "Himachal Pradesh",
+    "district_code": "018",
+    "population_2025": 1919180
+  },
+  {
+    "id": 195,
+    "district": "Kinnaur",
+    "state": "Himachal Pradesh",
+    "district_code": "019",
+    "population_2025": 78232
+  },
+  {
+    "id": 196,
+    "district": "Kullu",
+    "state": "Himachal Pradesh",
+    "district_code": "020",
+    "population_2025": 443516
+  },
+  {
+    "id": 197,
+    "district": "Lahul And Spiti",
+    "state": "Himachal Pradesh",
+    "district_code": "021",
+    "population_2025": 26291
+  },
+  {
+    "id": 198,
+    "district": "Mandi",
+    "state": "Himachal Pradesh",
+    "district_code": "022",
+    "population_2025": 1072312
+  },
+  {
+    "id": 199,
+    "district": "Shimla",
+    "state": "Himachal Pradesh",
+    "district_code": "023",
+    "population_2025": 690717
+  },
+  {
+    "id": 200,
+    "district": "Sirmaur",
+    "state": "Himachal Pradesh",
+    "district_code": "024",
+    "population_2025": 495244
+  },
+  {
+    "id": 201,
+    "district": "Solan",
+    "state": "Himachal Pradesh",
+    "district_code": "025",
+    "population_2025": 783266
+  },
+  {
+    "id": 202,
+    "district": "Una",
+    "state": "Himachal Pradesh",
+    "district_code": "026",
+    "population_2025": 859360
+  },
+  {
+    "id": 203,
+    "district": "Ambala",
+    "state": "Haryana",
+    "district_code": "058",
+    "population_2025": 1350889
+  },
+  {
+    "id": 204,
+    "district": "Bhiwani",
+    "state": "Haryana",
+    "district_code": "059",
+    "population_2025": 1587636
+  },
+  {
+    "id": 205,
+    "district": "Faridabad",
+    "state": "Haryana",
+    "district_code": "060",
+    "population_2025": 2036572
+  },
+  {
+    "id": 206,
+    "district": "Fatehabad",
+    "state": "Haryana",
+    "district_code": "061",
+    "population_2025": 1394842
+  },
+  {
+    "id": 207,
+    "district": "Gurugram",
+    "state": "Haryana",
+    "district_code": "062",
+    "population_2025": 2943822
+  },
+  {
+    "id": 208,
+    "district": "Hisar",
+    "state": "Haryana",
+    "district_code": "063",
+    "population_2025": 2492619
+  },
+  {
+    "id": 209,
+    "district": "Jhajjar",
+    "state": "Haryana",
+    "district_code": "064",
+    "population_2025": 1318762
+  },
+  {
+    "id": 210,
+    "district": "Jind",
+    "state": "Haryana",
+    "district_code": "065",
+    "population_2025": 1453715
+  },
+  {
+    "id": 211,
+    "district": "Kaithal",
+    "state": "Haryana",
+    "district_code": "066",
+    "population_2025": 1306774
+  },
+  {
+    "id": 212,
+    "district": "Karnal",
+    "state": "Haryana",
+    "district_code": "067",
+    "population_2025": 1642063
+  },
+  {
+    "id": 213,
+    "district": "Kurukshetra",
+    "state": "Haryana",
+    "district_code": "068",
+    "population_2025": 1196317
+  },
+  {
+    "id": 214,
+    "district": "Mahendragarh",
+    "state": "Haryana",
+    "district_code": "069",
+    "population_2025": 1240646
+  },
+  {
+    "id": 215,
+    "district": "Panchkula",
+    "state": "Haryana",
+    "district_code": "070",
+    "population_2025": 766620
+  },
+  {
+    "id": 216,
+    "district": "Panipat",
+    "state": "Haryana",
+    "district_code": "071",
+    "population_2025": 1295412
+  },
+  {
+    "id": 217,
+    "district": "Rewari",
+    "state": "Haryana",
+    "district_code": "072",
+    "population_2025": 1275738
+  },
+  {
+    "id": 218,
+    "district": "Rohtak",
+    "state": "Haryana",
+    "district_code": "073",
+    "population_2025": 1222492
+  },
+  {
+    "id": 219,
+    "district": "Sirsa",
+    "state": "Haryana",
+    "district_code": "074",
+    "population_2025": 2026182
+  },
+  {
+    "id": 220,
+    "district": "Sonipat",
+    "state": "Haryana",
+    "district_code": "075",
+    "population_2025": 1648510
+  },
+  {
+    "id": 221,
+    "district": "Yamunanagar",
+    "state": "Haryana",
+    "district_code": "076",
+    "population_2025": 1168657
+  },
+  {
+    "id": 222,
+    "district": "Nuh",
+    "state": "Haryana",
+    "district_code": "604",
+    "population_2025": 824285
+  },
+  {
+    "id": 223,
+    "district": "Palwal",
+    "state": "Haryana",
+    "district_code": "619",
+    "population_2025": 950609
+  },
+  {
+    "id": 224,
+    "district": "Charki Dadri",
+    "state": "Haryana",
+    "district_code": "701",
+    "population_2025": 702953
+  },
+  {
+    "id": 225,
+    "district": "Bokaro",
+    "state": "Jharkhand",
+    "district_code": "322",
+    "population_2025": 2711564
+  },
+  {
+    "id": 226,
+    "district": "Chatra",
+    "state": "Jharkhand",
+    "district_code": "323",
+    "population_2025": 1306648
+  },
+  {
+    "id": 227,
+    "district": "Deoghar",
+    "state": "Jharkhand",
+    "district_code": "324",
+    "population_2025": 1974564
+  },
+  {
+    "id": 228,
+    "district": "Dhanbad",
+    "state": "Jharkhand",
+    "district_code": "325",
+    "population_2025": 3447523
+  },
+  {
+    "id": 229,
+    "district": "Dumka",
+    "state": "Jharkhand",
+    "district_code": "326",
+    "population_2025": 1564458
+  },
+  {
+    "id": 230,
+    "district": "East Singhbum",
+    "state": "Jharkhand",
+    "district_code": "327",
+    "population_2025": 2768182
+  },
+  {
+    "id": 231,
+    "district": "Garhwa",
+    "state": "Jharkhand",
+    "district_code": "328",
+    "population_2025": 1619276
+  },
+  {
+    "id": 232,
+    "district": "Giridih",
+    "state": "Jharkhand",
+    "district_code": "329",
+    "population_2025": 2895978
+  },
+  {
+    "id": 233,
+    "district": "Godda",
+    "state": "Jharkhand",
+    "district_code": "330",
+    "population_2025": 1176728
+  },
+  {
+    "id": 234,
+    "district": "Gumla",
+    "state": "Jharkhand",
+    "district_code": "331",
+    "population_2025": 1229818
+  },
+  {
+    "id": 235,
+    "district": "Hazaribagh",
+    "state": "Jharkhand",
+    "district_code": "332",
+    "population_2025": 2555676
+  },
+  {
+    "id": 236,
+    "district": "Jamtara",
+    "state": "Jharkhand",
+    "district_code": "333",
+    "population_2025": 881715
+  },
+  {
+    "id": 237,
+    "district": "Koderma",
+    "state": "Jharkhand",
+    "district_code": "334",
+    "population_2025": 985683
+  },
+  {
+    "id": 238,
+    "district": "Latehar",
+    "state": "Jharkhand",
+    "district_code": "335",
+    "population_2025": 1061740
+  },
+  {
+    "id": 239,
+    "district": "Lohardaga",
+    "state": "Jharkhand",
+    "district_code": "336",
+    "population_2025": 627728
+  },
+  {
+    "id": 240,
+    "district": "Pakur",
+    "state": "Jharkhand",
+    "district_code": "337",
+    "population_2025": 738234
+  },
+  {
+    "id": 241,
+    "district": "Palamu",
+    "state": "Jharkhand",
+    "district_code": "338",
+    "population_2025": 2200809
+  },
+  {
+    "id": 242,
+    "district": "Ranchi",
+    "state": "Jharkhand",
+    "district_code": "339",
+    "population_2025": 4337227
+  },
+  {
+    "id": 243,
+    "district": "Sahebganj",
+    "state": "Jharkhand",
+    "district_code": "340",
+    "population_2025": 1131064
+  },
+  {
+    "id": 244,
+    "district": "Saraikela Kharsawan",
+    "state": "Jharkhand",
+    "district_code": "341",
+    "population_2025": 1513109
+  },
+  {
+    "id": 245,
+    "district": "Simdega",
+    "state": "Jharkhand",
+    "district_code": "342",
+    "population_2025": 818106
+  },
+  {
+    "id": 246,
+    "district": "West Singhbhum",
+    "state": "Jharkhand",
+    "district_code": "343",
+    "population_2025": 1966316
+  },
+  {
+    "id": 247,
+    "district": "Khunti",
+    "state": "Jharkhand",
+    "district_code": "606",
+    "population_2025": 599649
+  },
+  {
+    "id": 248,
+    "district": "Ramgarh",
+    "state": "Jharkhand",
+    "district_code": "607",
+    "population_2025": 1457680
+  },
+  {
+    "id": 249,
+    "district": "Anantnag",
+    "state": "Jammu & Kashmir",
+    "district_code": "001",
+    "population_2025": 902655
+  },
+  {
+    "id": 250,
+    "district": "Budgam",
+    "state": "Jammu & Kashmir",
+    "district_code": "002",
+    "population_2025": 900675
+  },
+  {
+    "id": 251,
+    "district": "Baramulla",
+    "state": "Jammu & Kashmir",
+    "district_code": "003",
+    "population_2025": 1018632
+  },
+  {
+    "id": 252,
+    "district": "Doda",
+    "state": "Jammu & Kashmir",
+    "district_code": "004",
+    "population_2025": 287883
+  },
+  {
+    "id": 253,
+    "district": "Jammu",
+    "state": "Jammu & Kashmir",
+    "district_code": "005",
+    "population_2025": 2460924
+  },
+  {
+    "id": 254,
+    "district": "Kathua",
+    "state": "Jammu & Kashmir",
+    "district_code": "007",
+    "population_2025": 1006197
+  },
+  {
+    "id": 255,
+    "district": "Kupwara",
+    "state": "Jammu & Kashmir",
+    "district_code": "008",
+    "population_2025": 654646
+  },
+  {
+    "id": 256,
+    "district": "Poonch",
+    "state": "Jammu & Kashmir",
+    "district_code": "010",
+    "population_2025": 526041
+  },
+  {
+    "id": 257,
+    "district": "Pulwama",
+    "state": "Jammu & Kashmir",
+    "district_code": "011",
+    "population_2025": 615802
+  },
+  {
+    "id": 258,
+    "district": "Rajouri",
+    "state": "Jammu & Kashmir",
+    "district_code": "012",
+    "population_2025": 925767
+  },
+  {
+    "id": 259,
+    "district": "Srinagar",
+    "state": "Jammu & Kashmir",
+    "district_code": "013",
+    "population_2025": 1119678
+  },
+  {
+    "id": 260,
+    "district": "Udhampur",
+    "state": "Jammu & Kashmir",
+    "district_code": "014",
+    "population_2025": 865499
+  },
+  {
+    "id": 261,
+    "district": "Kishtwar",
+    "state": "Jammu & Kashmir",
+    "district_code": "620",
+    "population_2025": 176593
+  },
+  {
+    "id": 262,
+    "district": "Ramban",
+    "state": "Jammu & Kashmir",
+    "district_code": "621",
+    "population_2025": 284593
+  },
+  {
+    "id": 263,
+    "district": "Kulgam",
+    "state": "Jammu & Kashmir",
+    "district_code": "622",
+    "population_2025": 349236
+  },
+  {
+    "id": 264,
+    "district": "Bandipora",
+    "state": "Jammu & Kashmir",
+    "district_code": "623",
+    "population_2025": 332585
+  },
+  {
+    "id": 265,
+    "district": "Samba",
+    "state": "Jammu & Kashmir",
+    "district_code": "624",
+    "population_2025": 588096
+  },
+  {
+    "id": 266,
+    "district": "Shopian",
+    "state": "Jammu & Kashmir",
+    "district_code": "625",
+    "population_2025": 276201
+  },
+  {
+    "id": 267,
+    "district": "Ganderbal",
+    "state": "Jammu & Kashmir",
+    "district_code": "626",
+    "population_2025": 382324
+  },
+  {
+    "id": 268,
+    "district": "Reasi",
+    "state": "Jammu & Kashmir",
+    "district_code": "627",
+    "population_2025": 445948
+  },
+  {
+    "id": 269,
+    "district": "Bagalkote",
+    "state": "Karnataka",
+    "district_code": "524",
+    "population_2025": 2142962
+  },
+  {
+    "id": 270,
+    "district": "Bengaluru Urban",
+    "state": "Karnataka",
+    "district_code": "525",
+    "population_2025": 8679044
+  },
+  {
+    "id": 271,
+    "district": "Bengaluru Rural",
+    "state": "Karnataka",
+    "district_code": "526",
+    "population_2025": 1734908
+  },
+  {
+    "id": 272,
+    "district": "Belagavi",
+    "state": "Karnataka",
+    "district_code": "527",
+    "population_2025": 5298950
+  },
+  {
+    "id": 273,
+    "district": "Ballari",
+    "state": "Karnataka",
+    "district_code": "528",
+    "population_2025": 2074462
+  },
+  {
+    "id": 274,
+    "district": "Bidar",
+    "state": "Karnataka",
+    "district_code": "529",
+    "population_2025": 1275930
+  },
+  {
+    "id": 275,
+    "district": "Vijayapura",
+    "state": "Karnataka",
+    "district_code": "530",
+    "population_2025": 2823625
+  },
+  {
+    "id": 276,
+    "district": "Chamarajanagara",
+    "state": "Karnataka",
+    "district_code": "531",
+    "population_2025": 1100394
+  },
+  {
+    "id": 277,
+    "district": "Chikkamagaluru",
+    "state": "Karnataka",
+    "district_code": "532",
+    "population_2025": 1703670
+  },
+  {
+    "id": 278,
+    "district": "Chitradurga",
+    "state": "Karnataka",
+    "district_code": "533",
+    "population_2025": 1891736
+  },
+  {
+    "id": 279,
+    "district": "Dakshina Kannada",
+    "state": "Karnataka",
+    "district_code": "534",
+    "population_2025": 4211061
+  },
+  {
+    "id": 280,
+    "district": "Davangere",
+    "state": "Karnataka",
+    "district_code": "535",
+    "population_2025": 1755073
+  },
+  {
+    "id": 281,
+    "district": "Dharwad",
+    "state": "Karnataka",
+    "district_code": "536",
+    "population_2025": 1494011
+  },
+  {
+    "id": 282,
+    "district": "Gadag",
+    "state": "Karnataka",
+    "district_code": "537",
+    "population_2025": 983135
+  },
+  {
+    "id": 283,
+    "district": "Kalaburagi",
+    "state": "Karnataka",
+    "district_code": "538",
+    "population_2025": 2238633
+  },
+  {
+    "id": 284,
+    "district": "Hassan",
+    "state": "Karnataka",
+    "district_code": "539",
+    "population_2025": 2793629
+  },
+  {
+    "id": 285,
+    "district": "Haveri",
+    "state": "Karnataka",
+    "district_code": "540",
+    "population_2025": 1523871
+  },
+  {
+    "id": 286,
+    "district": "Kodagu",
+    "state": "Karnataka",
+    "district_code": "541",
+    "population_2025": 1002880
+  },
+  {
+    "id": 287,
+    "district": "Kolar",
+    "state": "Karnataka",
+    "district_code": "542",
+    "population_2025": 1856767
+  },
+  {
+    "id": 288,
+    "district": "Koppal",
+    "state": "Karnataka",
+    "district_code": "543",
+    "population_2025": 1405792
+  },
+  {
+    "id": 289,
+    "district": "Mandya",
+    "state": "Karnataka",
+    "district_code": "544",
+    "population_2025": 2296989
+  },
+  {
+    "id": 290,
+    "district": "Mysuru",
+    "state": "Karnataka",
+    "district_code": "545",
+    "population_2025": 3256154
+  },
+  {
+    "id": 291,
+    "district": "Raichur",
+    "state": "Karnataka",
+    "district_code": "546",
+    "population_2025": 1923501
+  },
+  {
+    "id": 292,
+    "district": "Shivamogga",
+    "state": "Karnataka",
+    "district_code": "547",
+    "population_2025": 2457308
+  },
+  {
+    "id": 293,
+    "district": "Tumakuru",
+    "state": "Karnataka",
+    "district_code": "548",
+    "population_2025": 3909489
+  },
+  {
+    "id": 294,
+    "district": "Udupi",
+    "state": "Karnataka",
+    "district_code": "549",
+    "population_2025": 2986953
+  },
+  {
+    "id": 295,
+    "district": "Uttara Kannada",
+    "state": "Karnataka",
+    "district_code": "550",
+    "population_2025": 1729236
+  },
+  {
+    "id": 296,
+    "district": "Chikkaballapura",
+    "state": "Karnataka",
+    "district_code": "630",
+    "population_2025": 1558706
+  },
+  {
+    "id": 297,
+    "district": "Ramanagara",
+    "state": "Karnataka",
+    "district_code": "631",
+    "population_2025": 1697503
+  },
+  {
+    "id": 298,
+    "district": "Yadgir",
+    "state": "Karnataka",
+    "district_code": "635",
+    "population_2025": 1021046
+  },
+  {
+    "id": 299,
+    "district": "Alappuzha",
+    "state": "Kerala",
+    "district_code": "554",
+    "population_2025": 2780009
+  },
+  {
+    "id": 300,
+    "district": "Ernakulam",
+    "state": "Kerala",
+    "district_code": "555",
+    "population_2025": 5120906
+  },
+  {
+    "id": 301,
+    "district": "Idukki",
+    "state": "Kerala",
+    "district_code": "556",
+    "population_2025": 964219
+  },
+  {
+    "id": 302,
+    "district": "Kannur",
+    "state": "Kerala",
+    "district_code": "557",
+    "population_2025": 2612215
+  },
+  {
+    "id": 303,
+    "district": "Kasaragod",
+    "state": "Kerala",
+    "district_code": "558",
+    "population_2025": 1878555
+  },
+  {
+    "id": 304,
+    "district": "Kollam",
+    "state": "Kerala",
+    "district_code": "559",
+    "population_2025": 2904029
+  },
+  {
+    "id": 305,
+    "district": "Kottayam",
+    "state": "Kerala",
+    "district_code": "560",
+    "population_2025": 2363641
+  },
+  {
+    "id": 306,
+    "district": "Kozhikode",
+    "state": "Kerala",
+    "district_code": "561",
+    "population_2025": 1963270
+  },
+  {
+    "id": 307,
+    "district": "Malappuram",
+    "state": "Kerala",
+    "district_code": "562",
+    "population_2025": 3244884
+  },
+  {
+    "id": 308,
+    "district": "Palakkad",
+    "state": "Kerala",
+    "district_code": "563",
+    "population_2025": 3065348
+  },
+  {
+    "id": 309,
+    "district": "Pathanamthitta",
+    "state": "Kerala",
+    "district_code": "564",
+    "population_2025": 1588560
+  },
+  {
+    "id": 310,
+    "district": "Thiruvananthapuram",
+    "state": "Kerala",
+    "district_code": "565",
+    "population_2025": 3587612
+  },
+  {
+    "id": 311,
+    "district": "Thrissur",
+    "state": "Kerala",
+    "district_code": "566",
+    "population_2025": 4333666
+  },
+  {
+    "id": 312,
+    "district": "Wayanad",
+    "state": "Kerala",
+    "district_code": "567",
+    "population_2025": 797280
+  },
+  {
+    "id": 313,
+    "district": "Lakshadweep District",
+    "state": "Lakshadweep",
+    "district_code": "553",
+    "population_2025": 61084
+  },
+  {
+    "id": 314,
+    "district": "Kargil",
+    "state": "Ladakh",
+    "district_code": "006",
+    "population_2025": 121945
+  },
+  {
+    "id": 315,
+    "district": "Leh Ladakh",
+    "state": "Ladakh",
+    "district_code": "009",
+    "population_2025": 279122
+  },
+  {
+    "id": 316,
+    "district": "Ahmednagar",
+    "state": "Maharashtra",
+    "district_code": "466",
+    "population_2025": 10523752
+  },
+  {
+    "id": 317,
+    "district": "Akola",
+    "state": "Maharashtra",
+    "district_code": "467",
+    "population_2025": 1633135
+  },
+  {
+    "id": 318,
+    "district": "Amravati",
+    "state": "Maharashtra",
+    "district_code": "468",
+    "population_2025": 2876258
+  },
+  {
+    "id": 319,
+    "district": "Aurangabad",
+    "state": "Maharashtra",
+    "district_code": "469",
+    "population_2025": 4988043
+  },
+  {
+    "id": 320,
+    "district": "Beed",
+    "state": "Maharashtra",
+    "district_code": "470",
+    "population_2025": 3553040
+  },
+  {
+    "id": 321,
+    "district": "Bhandara",
+    "state": "Maharashtra",
+    "district_code": "471",
+    "population_2025": 1597889
+  },
+  {
+    "id": 322,
+    "district": "Buldhana",
+    "state": "Maharashtra",
+    "district_code": "472",
+    "population_2025": 2667206
+  },
+  {
+    "id": 323,
+    "district": "Chandrapur",
+    "state": "Maharashtra",
+    "district_code": "473",
+    "population_2025": 2695227
+  },
+  {
+    "id": 324,
+    "district": "Dhule",
+    "state": "Maharashtra",
+    "district_code": "474",
+    "population_2025": 2547705
+  },
+  {
+    "id": 325,
+    "district": "Gadchiroli",
+    "state": "Maharashtra",
+    "district_code": "475",
+    "population_2025": 1366785
+  },
+  {
+    "id": 326,
+    "district": "Gondia",
+    "state": "Maharashtra",
+    "district_code": "476",
+    "population_2025": 1737187
+  },
+  {
+    "id": 327,
+    "district": "Hingoli",
+    "state": "Maharashtra",
+    "district_code": "477",
+    "population_2025": 1043418
+  },
+  {
+    "id": 328,
+    "district": "Jalgaon",
+    "state": "Maharashtra",
+    "district_code": "478",
+    "population_2025": 3866858
+  },
+  {
+    "id": 329,
+    "district": "Jalna",
+    "state": "Maharashtra",
+    "district_code": "479",
+    "population_2025": 2443223
+  },
+  {
+    "id": 330,
+    "district": "Kolhapur",
+    "state": "Maharashtra",
+    "district_code": "480",
+    "population_2025": 3811085
+  },
+  {
+    "id": 331,
+    "district": "Latur",
+    "state": "Maharashtra",
+    "district_code": "481",
+    "population_2025": 2631590
+  },
+  {
+    "id": 332,
+    "district": "Mumbai Suburban",
+    "state": "Maharashtra",
+    "district_code": "483",
+    "population_2025": 3176166
+  },
+  {
+    "id": 333,
+    "district": "Nagpur",
+    "state": "Maharashtra",
+    "district_code": "484",
+    "population_2025": 5803522
+  },
+  {
+    "id": 334,
+    "district": "Nanded",
+    "state": "Maharashtra",
+    "district_code": "485",
+    "population_2025": 2575141
+  },
+  {
+    "id": 335,
+    "district": "Nandurbar",
+    "state": "Maharashtra",
+    "district_code": "486",
+    "population_2025": 1766791
+  },
+  {
+    "id": 336,
+    "district": "Nashik",
+    "state": "Maharashtra",
+    "district_code": "487",
+    "population_2025": 11358890
+  },
+  {
+    "id": 337,
+    "district": "Osmanabad",
+    "state": "Maharashtra",
+    "district_code": "488",
+    "population_2025": 2345883
+  },
+  {
+    "id": 338,
+    "district": "Parbhani",
+    "state": "Maharashtra",
+    "district_code": "489",
+    "population_2025": 1721097
+  },
+  {
+    "id": 339,
+    "district": "Pune",
+    "state": "Maharashtra",
+    "district_code": "490",
+    "population_2025": 15030293
+  },
+  {
+    "id": 340,
+    "district": "Raigad",
+    "state": "Maharashtra",
+    "district_code": "491",
+    "population_2025": 3420842
+  },
+  {
+    "id": 341,
+    "district": "Ratnagiri",
+    "state": "Maharashtra",
+    "district_code": "492",
+    "population_2025": 2331066
+  },
+  {
+    "id": 342,
+    "district": "Sangli",
+    "state": "Maharashtra",
+    "district_code": "493",
+    "population_2025": 4590128
+  },
+  {
+    "id": 343,
+    "district": "Satara",
+    "state": "Maharashtra",
+    "district_code": "494",
+    "population_2025": 4884104
+  },
+  {
+    "id": 344,
+    "district": "Sindhudurg",
+    "state": "Maharashtra",
+    "district_code": "495",
+    "population_2025": 1414608
+  },
+  {
+    "id": 345,
+    "district": "Solapur",
+    "state": "Maharashtra",
+    "district_code": "496",
+    "population_2025": 7707109
+  },
+  {
+    "id": 346,
+    "district": "Thane",
+    "state": "Maharashtra",
+    "district_code": "497",
+    "population_2025": 5076698
+  },
+  {
+    "id": 347,
+    "district": "Wardha",
+    "state": "Maharashtra",
+    "district_code": "498",
+    "population_2025": 1546512
+  },
+  {
+    "id": 348,
+    "district": "Washim",
+    "state": "Maharashtra",
+    "district_code": "499",
+    "population_2025": 1026787
+  },
+  {
+    "id": 349,
+    "district": "Yavatmal",
+    "state": "Maharashtra",
+    "district_code": "500",
+    "population_2025": 2482752
+  },
+  {
+    "id": 350,
+    "district": "Palghar",
+    "state": "Maharashtra",
+    "district_code": "665",
+    "population_2025": 3349486
+  },
+  {
+    "id": 351,
+    "district": "East Garo Hills",
+    "state": "Meghalaya",
+    "district_code": "273",
+    "population_2025": 244980
+  },
+  {
+    "id": 352,
+    "district": "East Khasi Hills",
+    "state": "Meghalaya",
+    "district_code": "274",
+    "population_2025": 830345
+  },
+  {
+    "id": 353,
+    "district": "West Jaintia Hills",
+    "state": "Meghalaya",
+    "district_code": "275",
+    "population_2025": 331672
+  },
+  {
+    "id": 354,
+    "district": "Ri Bhoi",
+    "state": "Meghalaya",
+    "district_code": "276",
+    "population_2025": 344410
+  },
+  {
+    "id": 355,
+    "district": "South Garo Hills",
+    "state": "Meghalaya",
+    "district_code": "277",
+    "population_2025": 187057
+  },
+  {
+    "id": 356,
+    "district": "West Garo Hills",
+    "state": "Meghalaya",
+    "district_code": "278",
+    "population_2025": 535006
+  },
+  {
+    "id": 357,
+    "district": "West Khasi Hills",
+    "state": "Meghalaya",
+    "district_code": "279",
+    "population_2025": 347807
+  },
+  {
+    "id": 358,
+    "district": "North Garo Hills",
+    "state": "Meghalaya",
+    "district_code": "656",
+    "population_2025": 180939
+  },
+  {
+    "id": 359,
+    "district": "East Jaintia Hills",
+    "state": "Meghalaya",
+    "district_code": "657",
+    "population_2025": 226124
+  },
+  {
+    "id": 360,
+    "district": "South West Khasi Hills",
+    "state": "Meghalaya",
+    "district_code": "658",
+    "population_2025": 120062
+  },
+  {
+    "id": 361,
+    "district": "South West Garo Hills",
+    "state": "Meghalaya",
+    "district_code": "663",
+    "population_2025": 151619
+  },
+  {
+    "id": 365,
+    "district": "Imphal East",
+    "state": "Manipur",
+    "district_code": "255",
+    "population_2025": 674375
+  },
+  {
+    "id": 366,
+    "district": "Imphal West",
+    "state": "Manipur",
+    "district_code": "256",
+    "population_2025": 672056
+  },
+  {
+    "id": 436,
+    "district": "Saiha",
+    "state": "Mizoram",
+    "district_code": "267",
+    "population_2025": 60882
+  },
+  {
+    "id": 437,
+    "district": "Serchhip",
+    "state": "Mizoram",
+    "district_code": "268",
+    "population_2025": 81798
+  },
+  {
+    "id": 438,
+    "district": "Dimapur",
+    "state": "Nagaland",
+    "district_code": "244",
+    "population_2025": 935762
+  },
+  {
+    "id": 439,
+    "district": "Kohima",
+    "state": "Nagaland",
+    "district_code": "245",
+    "population_2025": 279933
+  },
+  {
+    "id": 440,
+    "district": "Mokokchung",
+    "state": "Nagaland",
+    "district_code": "246",
+    "population_2025": 203331
+  },
+  {
+    "id": 441,
+    "district": "Mon",
+    "state": "Nagaland",
+    "district_code": "247",
+    "population_2025": 207584
+  },
+  {
+    "id": 442,
+    "district": "Phek",
+    "state": "Nagaland",
+    "district_code": "248",
+    "population_2025": 126831
+  },
+  {
+    "id": 362,
+    "district": "Bishnupur",
+    "state": "Manipur",
+    "district_code": "252",
+    "population_2025": 377175
+  },
+  {
+    "id": 363,
+    "district": "Chandel",
+    "state": "Manipur",
+    "district_code": "253",
+    "population_2025": 72761
+  },
+  {
+    "id": 364,
+    "district": "Churachandpur",
+    "state": "Manipur",
+    "district_code": "254",
+    "population_2025": 216037
+  },
+  {
+    "id": 367,
+    "district": "Senapati",
+    "state": "Manipur",
+    "district_code": "257",
+    "population_2025": 111837
+  },
+  {
+    "id": 368,
+    "district": "Tamenglong",
+    "state": "Manipur",
+    "district_code": "258",
+    "population_2025": 105256
+  },
+  {
+    "id": 374,
+    "district": "Noney",
+    "state": "Manipur",
+    "district_code": "714",
+    "population_2025": 34465
+  },
+  {
+    "id": 375,
+    "district": "Pherzawl",
+    "state": "Manipur",
+    "district_code": "715",
+    "population_2025": 19023
+  },
+  {
+    "id": 443,
+    "district": "Tuensang",
+    "state": "Nagaland",
+    "district_code": "249",
+    "population_2025": 107475
+  },
+  {
+    "id": 369,
+    "district": "Thoubal",
+    "state": "Manipur",
+    "district_code": "259",
+    "population_2025": 426948
+  },
+  {
+    "id": 370,
+    "district": "Ukhrul",
+    "state": "Manipur",
+    "district_code": "260",
+    "population_2025": 126350
+  },
+  {
+    "id": 410,
+    "district": "Rajgarh",
+    "state": "Madhya Pradesh",
+    "district_code": "422",
+    "population_2025": 1666802
+  },
+  {
+    "id": 411,
+    "district": "Ratlam",
+    "state": "Madhya Pradesh",
+    "district_code": "423",
+    "population_2025": 2025845
+  },
+  {
+    "id": 412,
+    "district": "Rewa",
+    "state": "Madhya Pradesh",
+    "district_code": "424",
+    "population_2025": 3256517
+  },
+  {
+    "id": 413,
+    "district": "Sagar",
+    "state": "Madhya Pradesh",
+    "district_code": "425",
+    "population_2025": 2223188
+  },
+  {
+    "id": 414,
+    "district": "Satna",
+    "state": "Madhya Pradesh",
+    "district_code": "426",
+    "population_2025": 2983031
+  },
+  {
+    "id": 415,
+    "district": "Sehore",
+    "state": "Madhya Pradesh",
+    "district_code": "427",
+    "population_2025": 1983740
+  },
+  {
+    "id": 416,
+    "district": "Seoni",
+    "state": "Madhya Pradesh",
+    "district_code": "428",
+    "population_2025": 2065756
+  },
+  {
+    "id": 417,
+    "district": "Shahdol",
+    "state": "Madhya Pradesh",
+    "district_code": "429",
+    "population_2025": 1950856
+  },
+  {
+    "id": 418,
+    "district": "Shajapur",
+    "state": "Madhya Pradesh",
+    "district_code": "430",
+    "population_2025": 1171272
+  },
+  {
+    "id": 371,
+    "district": "Kakching",
+    "state": "Manipur",
+    "district_code": "711",
+    "population_2025": 160669
+  },
+  {
+    "id": 372,
+    "district": "Kangpokpi",
+    "state": "Manipur",
+    "district_code": "712",
+    "population_2025": 238431
+  },
+  {
+    "id": 373,
+    "district": "Jiribam",
+    "state": "Manipur",
+    "district_code": "713",
+    "population_2025": 60952
+  },
+  {
+    "id": 419,
+    "district": "Sheopur",
+    "state": "Madhya Pradesh",
+    "district_code": "431",
+    "population_2025": 662758
+  },
+  {
+    "id": 420,
+    "district": "Shivpuri",
+    "state": "Madhya Pradesh",
+    "district_code": "432",
+    "population_2025": 1819313
+  },
+  {
+    "id": 421,
+    "district": "Sidhi",
+    "state": "Madhya Pradesh",
+    "district_code": "433",
+    "population_2025": 2139080
+  },
+  {
+    "id": 422,
+    "district": "Tikamgarh",
+    "state": "Madhya Pradesh",
+    "district_code": "434",
+    "population_2025": 1129327
+  },
+  {
+    "id": 423,
+    "district": "Ujjain",
+    "state": "Madhya Pradesh",
+    "district_code": "435",
+    "population_2025": 2776081
+  },
+  {
+    "id": 424,
+    "district": "Umaria",
+    "state": "Madhya Pradesh",
+    "district_code": "436",
+    "population_2025": 881224
+  },
+  {
+    "id": 425,
+    "district": "Vidisha",
+    "state": "Madhya Pradesh",
+    "district_code": "437",
+    "population_2025": 1602781
+  },
+  {
+    "id": 426,
+    "district": "Singrauli",
+    "state": "Madhya Pradesh",
+    "district_code": "638",
+    "population_2025": 2833396
+  },
+  {
+    "id": 427,
+    "district": "Alirajpur",
+    "state": "Madhya Pradesh",
+    "district_code": "639",
+    "population_2025": 1162234
+  },
+  {
+    "id": 428,
+    "district": "Agar Malwa",
+    "state": "Madhya Pradesh",
+    "district_code": "667",
+    "population_2025": 632068
+  },
+  {
+    "id": 429,
+    "district": "Niwari",
+    "state": "Madhya Pradesh",
+    "district_code": "722",
+    "population_2025": 536709
+  },
+  {
+    "id": 430,
+    "district": "Aizawl",
+    "state": "Mizoram",
+    "district_code": "261",
+    "population_2025": 372042
+  },
+  {
+    "id": 431,
+    "district": "Champhai",
+    "state": "Mizoram",
+    "district_code": "262",
+    "population_2025": 132746
+  },
+  {
+    "id": 432,
+    "district": "Kolasib",
+    "state": "Mizoram",
+    "district_code": "263",
+    "population_2025": 168269
+  },
+  {
+    "id": 433,
+    "district": "Lawngtlai",
+    "state": "Mizoram",
+    "district_code": "264",
+    "population_2025": 153082
+  },
+  {
+    "id": 434,
+    "district": "Lunglei",
+    "state": "Mizoram",
+    "district_code": "265",
+    "population_2025": 178838
+  },
+  {
+    "id": 435,
+    "district": "Mamit",
+    "state": "Mizoram",
+    "district_code": "266",
+    "population_2025": 138344
+  },
+  {
+    "id": 376,
+    "district": "Tengnoupal",
+    "state": "Manipur",
+    "district_code": "716",
+    "population_2025": 42761
+  },
+  {
+    "id": 381,
+    "district": "Barwani",
+    "state": "Madhya Pradesh",
+    "district_code": "393",
+    "population_2025": 1656830
+  },
+  {
+    "id": 382,
+    "district": "Betul",
+    "state": "Madhya Pradesh",
+    "district_code": "394",
+    "population_2025": 2069216
+  },
+  {
+    "id": 383,
+    "district": "Bhind",
+    "state": "Madhya Pradesh",
+    "district_code": "395",
+    "population_2025": 1345109
+  },
+  {
+    "id": 384,
+    "district": "Bhopal",
+    "state": "Madhya Pradesh",
+    "district_code": "396",
+    "population_2025": 3010529
+  },
+  {
+    "id": 385,
+    "district": "Burhanpur",
+    "state": "Madhya Pradesh",
+    "district_code": "397",
+    "population_2025": 651230
+  },
+  {
+    "id": 386,
+    "district": "Chhatarpur",
+    "state": "Madhya Pradesh",
+    "district_code": "398",
+    "population_2025": 1955603
+  },
+  {
+    "id": 387,
+    "district": "Chhindwara",
+    "state": "Madhya Pradesh",
+    "district_code": "399",
+    "population_2025": 2661712
+  },
+  {
+    "id": 388,
+    "district": "Damoh",
+    "state": "Madhya Pradesh",
+    "district_code": "400",
+    "population_2025": 1318419
+  },
+  {
+    "id": 389,
+    "district": "Datia",
+    "state": "Madhya Pradesh",
+    "district_code": "401",
+    "population_2025": 798721
+  },
+  {
+    "id": 390,
+    "district": "Dewas",
+    "state": "Madhya Pradesh",
+    "district_code": "402",
+    "population_2025": 2162114
+  },
+  {
+    "id": 391,
+    "district": "Dhar",
+    "state": "Madhya Pradesh",
+    "district_code": "403",
+    "population_2025": 3128742
+  },
+  {
+    "id": 392,
+    "district": "Dindori",
+    "state": "Madhya Pradesh",
+    "district_code": "404",
+    "population_2025": 750721
+  },
+  {
+    "id": 393,
+    "district": "East Nimar",
+    "state": "Madhya Pradesh",
+    "district_code": "405",
+    "population_2025": 1526303
+  },
+  {
+    "id": 394,
+    "district": "Guna",
+    "state": "Madhya Pradesh",
+    "district_code": "406",
+    "population_2025": 1399157
+  },
+  {
+    "id": 395,
+    "district": "Gwalior",
+    "state": "Madhya Pradesh",
+    "district_code": "407",
+    "population_2025": 2259391
+  },
+  {
+    "id": 404,
+    "district": "Mandsaur",
+    "state": "Madhya Pradesh",
+    "district_code": "416",
+    "population_2025": 1756521
+  },
+  {
+    "id": 405,
+    "district": "Morena",
+    "state": "Madhya Pradesh",
+    "district_code": "417",
+    "population_2025": 1652005
+  },
+  {
+    "id": 406,
+    "district": "Narsinghpur",
+    "state": "Madhya Pradesh",
+    "district_code": "418",
+    "population_2025": 1405422
+  },
+  {
+    "id": 407,
+    "district": "Neemuch",
+    "state": "Madhya Pradesh",
+    "district_code": "419",
+    "population_2025": 1133036
+  },
+  {
+    "id": 408,
+    "district": "Panna",
+    "state": "Madhya Pradesh",
+    "district_code": "420",
+    "population_2025": 1125770
+  },
+  {
+    "id": 409,
+    "district": "Raisen",
+    "state": "Madhya Pradesh",
+    "district_code": "421",
+    "population_2025": 1482014
+  },
+  {
+    "id": 444,
+    "district": "Wokha",
+    "state": "Nagaland",
+    "district_code": "250",
+    "population_2025": 114456
+  },
+  {
+    "id": 445,
+    "district": "Zunheboto",
+    "state": "Nagaland",
+    "district_code": "251",
+    "population_2025": 109379
+  },
+  {
+    "id": 446,
+    "district": "Peren",
+    "state": "Nagaland",
+    "district_code": "613",
+    "population_2025": 127277
+  },
+  {
+    "id": 447,
+    "district": "Kiphire",
+    "state": "Nagaland",
+    "district_code": "614",
+    "population_2025": 55629
+  },
+  {
+    "id": 448,
+    "district": "Longleng",
+    "state": "Nagaland",
+    "district_code": "615",
+    "population_2025": 48328
+  },
+  {
+    "id": 449,
+    "district": "Anugul",
+    "state": "Odisha",
+    "district_code": "344",
+    "population_2025": 2359600
+  },
+  {
+    "id": 450,
+    "district": "Balangir",
+    "state": "Odisha",
+    "district_code": "345",
+    "population_2025": 1961720
+  },
+  {
+    "id": 451,
+    "district": "Baleshwar",
+    "state": "Odisha",
+    "district_code": "346",
+    "population_2025": 2334724
+  },
+  {
+    "id": 452,
+    "district": "Bargarh",
+    "state": "Odisha",
+    "district_code": "347",
+    "population_2025": 1619233
+  },
+  {
+    "id": 453,
+    "district": "Bhadrak",
+    "state": "Odisha",
+    "district_code": "348",
+    "population_2025": 1307440
+  },
+  {
+    "id": 454,
+    "district": "Boudh",
+    "state": "Odisha",
+    "district_code": "349",
+    "population_2025": 547709
+  },
+  {
+    "id": 455,
+    "district": "Cuttack",
+    "state": "Odisha",
+    "district_code": "350",
+    "population_2025": 2578739
+  },
+  {
+    "id": 456,
+    "district": "Deogarh",
+    "state": "Odisha",
+    "district_code": "351",
+    "population_2025": 558514
+  },
+  {
+    "id": 457,
+    "district": "Dhenkanal",
+    "state": "Odisha",
+    "district_code": "352",
+    "population_2025": 1336628
+  },
+  {
+    "id": 458,
+    "district": "Gajapati",
+    "state": "Odisha",
+    "district_code": "353",
+    "population_2025": 476523
+  },
+  {
+    "id": 459,
+    "district": "Ganjam",
+    "state": "Odisha",
+    "district_code": "354",
+    "population_2025": 3001914
+  },
+  {
+    "id": 460,
+    "district": "Jagatsinghapur",
+    "state": "Odisha",
+    "district_code": "355",
+    "population_2025": 1100125
+  },
+  {
+    "id": 461,
+    "district": "Jajapur",
+    "state": "Odisha",
+    "district_code": "356",
+    "population_2025": 1702016
+  },
+  {
+    "id": 462,
+    "district": "Jharsuguda",
+    "state": "Odisha",
+    "district_code": "357",
+    "population_2025": 1187764
+  },
+  {
+    "id": 463,
+    "district": "Kalahandi",
+    "state": "Odisha",
+    "district_code": "358",
+    "population_2025": 1757209
+  },
+  {
+    "id": 464,
+    "district": "Kandhamal",
+    "state": "Odisha",
+    "district_code": "359",
+    "population_2025": 742503
+  },
+  {
+    "id": 465,
+    "district": "Kendrapara",
+    "state": "Odisha",
+    "district_code": "360",
+    "population_2025": 1168516
+  },
+  {
+    "id": 466,
+    "district": "Kendujhar",
+    "state": "Odisha",
+    "district_code": "361",
+    "population_2025": 2547348
+  },
+  {
+    "id": 467,
+    "district": "Khordha",
+    "state": "Odisha",
+    "district_code": "362",
+    "population_2025": 3208290
+  },
+  {
+    "id": 468,
+    "district": "Koraput",
+    "state": "Odisha",
+    "district_code": "363",
+    "population_2025": 1236825
+  },
+  {
+    "id": 469,
+    "district": "Malkangiri",
+    "state": "Odisha",
+    "district_code": "364",
+    "population_2025": 847332
+  },
+  {
+    "id": 470,
+    "district": "Mayurbhanj",
+    "state": "Odisha",
+    "district_code": "365",
+    "population_2025": 2879225
+  },
+  {
+    "id": 471,
+    "district": "Nabarangpur",
+    "state": "Odisha",
+    "district_code": "366",
+    "population_2025": 1248560
+  },
+  {
+    "id": 472,
+    "district": "Nayagarh",
+    "state": "Odisha",
+    "district_code": "367",
+    "population_2025": 850493
+  },
+  {
+    "id": 473,
+    "district": "Nuapada",
+    "state": "Odisha",
+    "district_code": "368",
+    "population_2025": 866452
+  },
+  {
+    "id": 474,
+    "district": "Puri",
+    "state": "Odisha",
+    "district_code": "369",
+    "population_2025": 1756100
+  },
+  {
+    "id": 475,
+    "district": "Rayagada",
+    "state": "Odisha",
+    "district_code": "370",
+    "population_2025": 908361
+  },
+  {
+    "id": 476,
+    "district": "Sambalpur",
+    "state": "Odisha",
+    "district_code": "371",
+    "population_2025": 1989042
+  },
+  {
+    "id": 477,
+    "district": "Sonepur",
+    "state": "Odisha",
+    "district_code": "372",
+    "population_2025": 658956
+  },
+  {
+    "id": 478,
+    "district": "Sundargarh",
+    "state": "Odisha",
+    "district_code": "373",
+    "population_2025": 3660798
+  },
+  {
+    "id": 479,
+    "district": "Amritsar",
+    "state": "Punjab",
+    "district_code": "027",
+    "population_2025": 2188648
+  },
+  {
+    "id": 480,
+    "district": "Bathinda",
+    "state": "Punjab",
+    "district_code": "028",
+    "population_2025": 1961331
+  },
+  {
+    "id": 481,
+    "district": "Faridkot",
+    "state": "Punjab",
+    "district_code": "029",
+    "population_2025": 736521
+  },
+  {
+    "id": 482,
+    "district": "Fatehgarh Sahib",
+    "state": "Punjab",
+    "district_code": "030",
+    "population_2025": 797985
+  },
+  {
+    "id": 483,
+    "district": "Ferozepur",
+    "state": "Punjab",
+    "district_code": "031",
+    "population_2025": 896381
+  },
+  {
+    "id": 484,
+    "district": "Gurdaspur",
+    "state": "Punjab",
+    "district_code": "032",
+    "population_2025": 1595610
+  },
+  {
+    "id": 485,
+    "district": "Hoshiarpur",
+    "state": "Punjab",
+    "district_code": "033",
+    "population_2025": 1763060
+  },
+  {
+    "id": 486,
+    "district": "Jalandhar",
+    "state": "Punjab",
+    "district_code": "034",
+    "population_2025": 2480672
+  },
+  {
+    "id": 487,
+    "district": "Kapurthala",
+    "state": "Punjab",
+    "district_code": "035",
+    "population_2025": 981093
+  },
+  {
+    "id": 488,
+    "district": "Ludhiana",
+    "state": "Punjab",
+    "district_code": "036",
+    "population_2025": 3927228
+  },
+  {
+    "id": 489,
+    "district": "Mansa",
+    "state": "Punjab",
+    "district_code": "037",
+    "population_2025": 972882
+  },
+  {
+    "id": 490,
+    "district": "Moga",
+    "state": "Punjab",
+    "district_code": "038",
+    "population_2025": 1194335
+  },
+  {
+    "id": 491,
+    "district": "Sri Muktsar Sahib",
+    "state": "Punjab",
+    "district_code": "039",
+    "population_2025": 1249443
+  },
+  {
+    "id": 492,
+    "district": "Shahid Bhagat Singh Nagar",
+    "state": "Punjab",
+    "district_code": "040",
+    "population_2025": 726011
+  },
+  {
+    "id": 493,
+    "district": "Patiala",
+    "state": "Punjab",
+    "district_code": "041",
+    "population_2025": 2158431
+  },
+  {
+    "id": 494,
+    "district": "Rupnagar",
+    "state": "Punjab",
+    "district_code": "042",
+    "population_2025": 889708
+  },
+  {
+    "id": 495,
+    "district": "Sangrur",
+    "state": "Punjab",
+    "district_code": "043",
+    "population_2025": 1915489
+  },
+  {
+    "id": 496,
+    "district": "Barnala",
+    "state": "Punjab",
+    "district_code": "605",
+    "population_2025": 777878
+  },
+  {
+    "id": 497,
+    "district": "S.A.S Nagar",
+    "state": "Punjab",
+    "district_code": "608",
+    "population_2025": 1542444
+  },
+  {
+    "id": 498,
+    "district": "Tarn Taran",
+    "state": "Punjab",
+    "district_code": "609",
+    "population_2025": 1301208
+  },
+  {
+    "id": 499,
+    "district": "Fazilka",
+    "state": "Punjab",
+    "district_code": "651",
+    "population_2025": 1457194
+  },
+  {
+    "id": 500,
+    "district": "Pathankot",
+    "state": "Punjab",
+    "district_code": "662",
+    "population_2025": 687846
+  },
+  {
+    "id": 501,
+    "district": "Karaikal",
+    "state": "Puducherry",
+    "district_code": "598",
+    "population_2025": 362590
+  },
+  {
+    "id": 502,
+    "district": "Mahe",
+    "state": "Puducherry",
+    "district_code": "599",
+    "population_2025": 53721
+  },
+  {
+    "id": 505,
+    "district": "Ajmer",
+    "state": "Rajasthan",
+    "district_code": "086",
+    "population_2025": 3083738
+  },
+  {
+    "id": 506,
+    "district": "Alwar",
+    "state": "Rajasthan",
+    "district_code": "087",
+    "population_2025": 4052771
+  },
+  {
+    "id": 507,
+    "district": "Banswara",
+    "state": "Rajasthan",
+    "district_code": "088",
+    "population_2025": 1896669
+  },
+  {
+    "id": 508,
+    "district": "Baran",
+    "state": "Rajasthan",
+    "district_code": "089",
+    "population_2025": 1191342
+  },
+  {
+    "id": 509,
+    "district": "Barmer",
+    "state": "Rajasthan",
+    "district_code": "090",
+    "population_2025": 3558776
+  },
+  {
+    "id": 510,
+    "district": "Bharatpur",
+    "state": "Rajasthan",
+    "district_code": "091",
+    "population_2025": 1825918
+  },
+  {
+    "id": 511,
+    "district": "Bhilwara",
+    "state": "Rajasthan",
+    "district_code": "092",
+    "population_2025": 2578718
+  },
+  {
+    "id": 512,
+    "district": "Bikaner",
+    "state": "Rajasthan",
+    "district_code": "093",
+    "population_2025": 3836398
+  },
+  {
+    "id": 513,
+    "district": "Bundi",
+    "state": "Rajasthan",
+    "district_code": "094",
+    "population_2025": 1344917
+  },
+  {
+    "id": 514,
+    "district": "Chittorgarh",
+    "state": "Rajasthan",
+    "district_code": "095",
+    "population_2025": 1800417
+  },
+  {
+    "id": 515,
+    "district": "Churu",
+    "state": "Rajasthan",
+    "district_code": "096",
+    "population_2025": 2602915
+  },
+  {
+    "id": 516,
+    "district": "Dausa",
+    "state": "Rajasthan",
+    "district_code": "097",
+    "population_2025": 1768279
+  },
+  {
+    "id": 517,
+    "district": "Dholpur",
+    "state": "Rajasthan",
+    "district_code": "098",
+    "population_2025": 756476
+  },
+  {
+    "id": 518,
+    "district": "Dungarpur",
+    "state": "Rajasthan",
+    "district_code": "099",
+    "population_2025": 1705882
+  },
+  {
+    "id": 519,
+    "district": "Ganganagar",
+    "state": "Rajasthan",
+    "district_code": "100",
+    "population_2025": 3035452
+  },
+  {
+    "id": 520,
+    "district": "Hanumangarh",
+    "state": "Rajasthan",
+    "district_code": "101",
+    "population_2025": 2342596
+  },
+  {
+    "id": 533,
+    "district": "Sikar",
+    "state": "Rajasthan",
+    "district_code": "114",
+    "population_2025": 4183679
+  },
+  {
+    "id": 534,
+    "district": "Sirohi",
+    "state": "Rajasthan",
+    "district_code": "115",
+    "population_2025": 1280083
+  },
+  {
+    "id": 535,
+    "district": "Tonk",
+    "state": "Rajasthan",
+    "district_code": "116",
+    "population_2025": 1552703
+  },
+  {
+    "id": 536,
+    "district": "Udaipur",
+    "state": "Rajasthan",
+    "district_code": "117",
+    "population_2025": 3543979
+  },
+  {
+    "id": 537,
+    "district": "Pratapgarh",
+    "state": "Rajasthan",
+    "district_code": "629",
+    "population_2025": 919255
+  },
+  {
+    "id": 538,
+    "district": "Gangtok",
+    "state": "Sikkim",
+    "district_code": "225",
+    "population_2025": 294859
+  },
+  {
+    "id": 539,
+    "district": "Mangan",
+    "state": "Sikkim",
+    "district_code": "226",
+    "population_2025": 53644
+  },
+  {
+    "id": 540,
+    "district": "Namchi",
+    "state": "Sikkim",
+    "district_code": "227",
+    "population_2025": 220956
+  },
+  {
+    "id": 541,
+    "district": "Gyalshing",
+    "state": "Sikkim",
+    "district_code": "228",
+    "population_2025": 150652
+  },
+  {
+    "id": 556,
+    "district": "Pudukkottai",
+    "state": "Tamil Nadu",
+    "district_code": "582",
+    "population_2025": 2312489
+  },
+  {
+    "id": 557,
+    "district": "Ramanathapuram",
+    "state": "Tamil Nadu",
+    "district_code": "583",
+    "population_2025": 1384341
+  },
+  {
+    "id": 558,
+    "district": "Salem",
+    "state": "Tamil Nadu",
+    "district_code": "584",
+    "population_2025": 4329771
+  },
+  {
+    "id": 559,
+    "district": "Sivaganga",
+    "state": "Tamil Nadu",
+    "district_code": "585",
+    "population_2025": 1540514
+  },
+  {
+    "id": 560,
+    "district": "Thanjavur",
+    "state": "Tamil Nadu",
+    "district_code": "586",
+    "population_2025": 2460998
+  },
+  {
+    "id": 561,
+    "district": "The Nilgiris",
+    "state": "Tamil Nadu",
+    "district_code": "587",
+    "population_2025": 576077
+  },
+  {
+    "id": 562,
+    "district": "Theni",
+    "state": "Tamil Nadu",
+    "district_code": "588",
+    "population_2025": 891943
+  },
+  {
+    "id": 563,
+    "district": "Thiruvallur",
+    "state": "Tamil Nadu",
+    "district_code": "589",
+    "population_2025": 4026194
+  },
+  {
+    "id": 564,
+    "district": "Thiruvarur",
+    "state": "Tamil Nadu",
+    "district_code": "590",
+    "population_2025": 1259018
+  },
+  {
+    "id": 542,
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "district_code": "568",
+    "population_2025": 1834867
+  },
+  {
+    "id": 543,
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "district_code": "569",
+    "population_2025": 5324595
+  },
+  {
+    "id": 544,
+    "district": "Cuddalore",
+    "state": "Tamil Nadu",
+    "district_code": "570",
+    "population_2025": 2427460
+  },
+  {
+    "id": 545,
+    "district": "Dharmapuri",
+    "state": "Tamil Nadu",
+    "district_code": "571",
+    "population_2025": 1918843
+  },
+  {
+    "id": 546,
+    "district": "Dindigul",
+    "state": "Tamil Nadu",
+    "district_code": "572",
+    "population_2025": 2592790
+  },
+  {
+    "id": 547,
+    "district": "Erode",
+    "state": "Tamil Nadu",
+    "district_code": "573",
+    "population_2025": 3883760
+  },
+  {
+    "id": 548,
+    "district": "Kanchipuram",
+    "state": "Tamil Nadu",
+    "district_code": "574",
+    "population_2025": 1601482
+  },
+  {
+    "id": 549,
+    "district": "Kanniyakumari",
+    "state": "Tamil Nadu",
+    "district_code": "575",
+    "population_2025": 1581778
+  },
+  {
+    "id": 550,
+    "district": "Karur",
+    "state": "Tamil Nadu",
+    "district_code": "576",
+    "population_2025": 1714714
+  },
+  {
+    "id": 551,
+    "district": "Krishnagiri",
+    "state": "Tamil Nadu",
+    "district_code": "577",
+    "population_2025": 2408702
+  },
+  {
+    "id": 552,
+    "district": "Madurai",
+    "state": "Tamil Nadu",
+    "district_code": "578",
+    "population_2025": 2408722
+  },
+  {
+    "id": 553,
+    "district": "Nagapattinam",
+    "state": "Tamil Nadu",
+    "district_code": "579",
+    "population_2025": 1678255
+  },
+  {
+    "id": 554,
+    "district": "Namakkal",
+    "state": "Tamil Nadu",
+    "district_code": "580",
+    "population_2025": 2872000
+  },
+  {
+    "id": 555,
+    "district": "Perambalur",
+    "state": "Tamil Nadu",
+    "district_code": "581",
+    "population_2025": 632318
+  },
+  {
+    "id": 565,
+    "district": "Tiruchirappalli",
+    "state": "Tamil Nadu",
+    "district_code": "591",
+    "population_2025": 2691832
+  },
+  {
+    "id": 566,
+    "district": "Tirunelveli",
+    "state": "Tamil Nadu",
+    "district_code": "592",
+    "population_2025": 1951468
+  },
+  {
+    "id": 567,
+    "district": "Tiruvannamalai",
+    "state": "Tamil Nadu",
+    "district_code": "593",
+    "population_2025": 2410044
+  },
+  {
+    "id": 568,
+    "district": "Tuticorin",
+    "state": "Tamil Nadu",
+    "district_code": "594",
+    "population_2025": 1972519
+  },
+  {
+    "id": 569,
+    "district": "Vellore",
+    "state": "Tamil Nadu",
+    "district_code": "595",
+    "population_2025": 1308787
+  },
+  {
+    "id": 570,
+    "district": "Villupuram",
+    "state": "Tamil Nadu",
+    "district_code": "596",
+    "population_2025": 1887752
+  },
+  {
+    "id": 571,
+    "district": "Virudhunagar",
+    "state": "Tamil Nadu",
+    "district_code": "597",
+    "population_2025": 2125658
+  },
+  {
+    "id": 572,
+    "district": "Ariyalur",
+    "state": "Tamil Nadu",
+    "district_code": "610",
+    "population_2025": 933881
+  },
+  {
+    "id": 573,
+    "district": "Tiruppur",
+    "state": "Tamil Nadu",
+    "district_code": "634",
+    "population_2025": 4846600
+  },
+  {
+    "id": 574,
+    "district": "Kallakurichi",
+    "state": "Tamil Nadu",
+    "district_code": "729",
+    "population_2025": 1439125
+  },
+  {
+    "id": 575,
+    "district": "Chengalpattu",
+    "state": "Tamil Nadu",
+    "district_code": "730",
+    "population_2025": 3377620
+  },
+  {
+    "id": 576,
+    "district": "Ranipet",
+    "state": "Tamil Nadu",
+    "district_code": "731",
+    "population_2025": 1153458
+  },
+  {
+    "id": 577,
+    "district": "Tirupathur",
+    "state": "Tamil Nadu",
+    "district_code": "732",
+    "population_2025": 1203376
+  },
+  {
+    "id": 578,
+    "district": "Tenkasi",
+    "state": "Tamil Nadu",
+    "district_code": "733",
+    "population_2025": 1299933
+  },
+  {
+    "id": 579,
+    "district": "Dhalai",
+    "state": "Tripura",
+    "district_code": "269",
+    "population_2025": 481496
+  },
+  {
+    "id": 580,
+    "district": "North Tripura",
+    "state": "Tripura",
+    "district_code": "270",
+    "population_2025": 486304
+  },
+  {
+    "id": 581,
+    "district": "South Tripura",
+    "state": "Tripura",
+    "district_code": "271",
+    "population_2025": 503194
+  },
+  {
+    "id": 582,
+    "district": "West Tripura",
+    "state": "Tripura",
+    "district_code": "272",
+    "population_2025": 973514
+  },
+  {
+    "id": 583,
+    "district": "Khowai",
+    "state": "Tripura",
+    "district_code": "652",
+    "population_2025": 415782
+  },
+  {
+    "id": 584,
+    "district": "Sepahijala",
+    "state": "Tripura",
+    "district_code": "653",
+    "population_2025": 605259
+  },
+  {
+    "id": 585,
+    "district": "Gomati",
+    "state": "Tripura",
+    "district_code": "654",
+    "population_2025": 546349
+  },
+  {
+    "id": 586,
+    "district": "Unakoti",
+    "state": "Tripura",
+    "district_code": "655",
+    "population_2025": 325687
+  },
+  {
+    "id": 587,
+    "district": "Adilabad",
+    "state": "Telangana",
+    "district_code": "501",
+    "population_2025": 639647
+  },
+  {
+    "id": 588,
+    "district": "Hyderabad",
+    "state": "Telangana",
+    "district_code": "507",
+    "population_2025": 2817650
+  },
+  {
+    "id": 589,
+    "district": "Karimnagar",
+    "state": "Telangana",
+    "district_code": "508",
+    "population_2025": 1521557
+  },
+  {
+    "id": 590,
+    "district": "Khammam",
+    "state": "Telangana",
+    "district_code": "509",
+    "population_2025": 1683782
+  },
+  {
+    "id": 591,
+    "district": "Mahabubnagar",
+    "state": "Telangana",
+    "district_code": "512",
+    "population_2025": 1047731
+  },
+  {
+    "id": 592,
+    "district": "Medak",
+    "state": "Telangana",
+    "district_code": "513",
+    "population_2025": 880323
+  },
+  {
+    "id": 593,
+    "district": "Nalgonda",
+    "state": "Telangana",
+    "district_code": "514",
+    "population_2025": 2186253
+  },
+  {
+    "id": 594,
+    "district": "Nizamabad",
+    "state": "Telangana",
+    "district_code": "516",
+    "population_2025": 1621581
+  },
+  {
+    "id": 595,
+    "district": "Ranga Reddy",
+    "state": "Telangana",
+    "district_code": "518",
+    "population_2025": 4770283
+  },
+  {
+    "id": 596,
+    "district": "Warangal",
+    "state": "Telangana",
+    "district_code": "522",
+    "population_2025": 891362
+  },
+  {
+    "id": 597,
+    "district": "Nirmal",
+    "state": "Telangana",
+    "district_code": "680",
+    "population_2025": 748659
+  },
+  {
+    "id": 598,
+    "district": "Jagitial",
+    "state": "Telangana",
+    "district_code": "681",
+    "population_2025": 1397220
+  },
+  {
+    "id": 599,
+    "district": "Peddapalli",
+    "state": "Telangana",
+    "district_code": "682",
+    "population_2025": 1191055
+  },
+  {
+    "id": 600,
+    "district": "Rajanna Sircilla",
+    "state": "Telangana",
+    "district_code": "683",
+    "population_2025": 696386
+  },
+  {
+    "id": 601,
+    "district": "Mancherial",
+    "state": "Telangana",
+    "district_code": "684",
+    "population_2025": 1077432
+  },
+  {
+    "id": 602,
+    "district": "Kamareddy",
+    "state": "Telangana",
+    "district_code": "685",
+    "population_2025": 924996
+  },
+  {
+    "id": 603,
+    "district": "Hanumakonda",
+    "state": "Telangana",
+    "district_code": "686",
+    "population_2025": 1420100
+  },
+  {
+    "id": 604,
+    "district": "Jayashankar Bhupalapally",
+    "state": "Telangana",
+    "district_code": "687",
+    "population_2025": 473853
+  },
+  {
+    "id": 605,
+    "district": "Mahabubabad",
+    "state": "Telangana",
+    "district_code": "688",
+    "population_2025": 851348
+  },
+  {
+    "id": 606,
+    "district": "Jangoan",
+    "state": "Telangana",
+    "district_code": "689",
+    "population_2025": 710473
+  },
+  {
+    "id": 607,
+    "district": "Bhadradri Kothagudem",
+    "state": "Telangana",
+    "district_code": "690",
+    "population_2025": 1354731
+  },
+  {
+    "id": 608,
+    "district": "Sangareddy",
+    "state": "Telangana",
+    "district_code": "691",
+    "population_2025": 1972862
+  },
+  {
+    "id": 609,
+    "district": "Siddipet",
+    "state": "Telangana",
+    "district_code": "692",
+    "population_2025": 1398668
+  },
+  {
+    "id": 610,
+    "district": "Wanaparthy",
+    "state": "Telangana",
+    "district_code": "693",
+    "population_2025": 593525
+  },
+  {
+    "id": 611,
+    "district": "Nagarkurnool",
+    "state": "Telangana",
+    "district_code": "694",
+    "population_2025": 871350
+  },
+  {
+    "id": 612,
+    "district": "Jogulamba Gadwal",
+    "state": "Telangana",
+    "district_code": "695",
+    "population_2025": 553623
+  },
+  {
+    "id": 613,
+    "district": "Suryapet",
+    "state": "Telangana",
+    "district_code": "696",
+    "population_2025": 1353952
+  },
+  {
+    "id": 614,
+    "district": "Yadadri Bhuvanagiri",
+    "state": "Telangana",
+    "district_code": "697",
+    "population_2025": 1255245
+  },
+  {
+    "id": 615,
+    "district": "Vikarabad",
+    "state": "Telangana",
+    "district_code": "698",
+    "population_2025": 1071928
+  },
+  {
+    "id": 616,
+    "district": "Kumuram Bheem Asifabad",
+    "state": "Telangana",
+    "district_code": "699",
+    "population_2025": 666864
+  },
+  {
+    "id": 617,
+    "district": "Medchal Malkajgiri",
+    "state": "Telangana",
+    "district_code": "700",
+    "population_2025": 3872034
+  },
+  {
+    "id": 618,
+    "district": "Mulugu",
+    "state": "Telangana",
+    "district_code": "720",
+    "population_2025": 355581
+  },
+  {
+    "id": 619,
+    "district": "Narayanpet",
+    "state": "Telangana",
+    "district_code": "721",
+    "population_2025": 536866
+  },
+  {
+    "id": 620,
+    "district": "Almora",
+    "state": "Uttarakhand",
+    "district_code": "045",
+    "population_2025": 789973
+  },
+  {
+    "id": 621,
+    "district": "Bageshwar",
+    "state": "Uttarakhand",
+    "district_code": "046",
+    "population_2025": 355845
+  },
+  {
+    "id": 622,
+    "district": "Chamoli",
+    "state": "Uttarakhand",
+    "district_code": "047",
+    "population_2025": 484212
+  },
+  {
+    "id": 623,
+    "district": "Champawat",
+    "state": "Uttarakhand",
+    "district_code": "048",
+    "population_2025": 325878
+  },
+  {
+    "id": 624,
+    "district": "Dehradun",
+    "state": "Uttarakhand",
+    "district_code": "049",
+    "population_2025": 2318487
+  },
+  {
+    "id": 625,
+    "district": "Haridwar",
+    "state": "Uttarakhand",
+    "district_code": "050",
+    "population_2025": 1640110
+  },
+  {
+    "id": 626,
+    "district": "Nainital",
+    "state": "Uttarakhand",
+    "district_code": "051",
+    "population_2025": 1373105
+  },
+  {
+    "id": 627,
+    "district": "Pauri Garhwal",
+    "state": "Uttarakhand",
+    "district_code": "052",
+    "population_2025": 846307
+  },
+  {
+    "id": 628,
+    "district": "Pithoragarh",
+    "state": "Uttarakhand",
+    "district_code": "053",
+    "population_2025": 582655
+  },
+  {
+    "id": 629,
+    "district": "Rudra Prayag",
+    "state": "Uttarakhand",
+    "district_code": "054",
+    "population_2025": 232401
+  },
+  {
+    "id": 630,
+    "district": "Tehri Garhwal",
+    "state": "Uttarakhand",
+    "district_code": "055",
+    "population_2025": 614095
+  },
+  {
+    "id": 631,
+    "district": "Udam Singh Nagar",
+    "state": "Uttarakhand",
+    "district_code": "056",
+    "population_2025": 2133419
+  },
+  {
+    "id": 632,
+    "district": "Uttar Kashi",
+    "state": "Uttarakhand",
+    "district_code": "057",
+    "population_2025": 294465
+  },
+  {
+    "id": 633,
+    "district": "Agra",
+    "state": "Uttar Pradesh",
+    "district_code": "118",
+    "population_2025": 6810646
+  },
+  {
+    "id": 634,
+    "district": "Aligarh",
+    "state": "Uttar Pradesh",
+    "district_code": "119",
+    "population_2025": 4156481
+  },
+  {
+    "id": 635,
+    "district": "Prayagraj",
+    "state": "Uttar Pradesh",
+    "district_code": "120",
+    "population_2025": 9046242
+  },
+  {
+    "id": 636,
+    "district": "Ambedkar Nagar",
+    "state": "Uttar Pradesh",
+    "district_code": "121",
+    "population_2025": 3060728
+  },
+  {
+    "id": 637,
+    "district": "Auraiya",
+    "state": "Uttar Pradesh",
+    "district_code": "122",
+    "population_2025": 1706757
+  },
+  {
+    "id": 638,
+    "district": "Azamgarh",
+    "state": "Uttar Pradesh",
+    "district_code": "123",
+    "population_2025": 6303340
+  },
+  {
+    "id": 639,
+    "district": "Baghpat",
+    "state": "Uttar Pradesh",
+    "district_code": "124",
+    "population_2025": 1397993
+  },
+  {
+    "id": 640,
+    "district": "Bahraich",
+    "state": "Uttar Pradesh",
+    "district_code": "125",
+    "population_2025": 3342287
+  },
+  {
+    "id": 641,
+    "district": "Ballia",
+    "state": "Uttar Pradesh",
+    "district_code": "126",
+    "population_2025": 3729081
+  },
+  {
+    "id": 642,
+    "district": "Balrampur",
+    "state": "Uttar Pradesh",
+    "district_code": "127",
+    "population_2025": 2201750
+  },
+  {
+    "id": 643,
+    "district": "Banda",
+    "state": "Uttar Pradesh",
+    "district_code": "128",
+    "population_2025": 2437272
+  },
+  {
+    "id": 644,
+    "district": "Barabanki",
+    "state": "Uttar Pradesh",
+    "district_code": "129",
+    "population_2025": 3704948
+  },
+  {
+    "id": 645,
+    "district": "Bareilly",
+    "state": "Uttar Pradesh",
+    "district_code": "130",
+    "population_2025": 4259504
+  },
+  {
+    "id": 646,
+    "district": "Basti",
+    "state": "Uttar Pradesh",
+    "district_code": "131",
+    "population_2025": 3261849
+  },
+  {
+    "id": 647,
+    "district": "Bijnor",
+    "state": "Uttar Pradesh",
+    "district_code": "132",
+    "population_2025": 3519124
+  },
+  {
+    "id": 648,
+    "district": "Budaun",
+    "state": "Uttar Pradesh",
+    "district_code": "133",
+    "population_2025": 2234432
+  },
+  {
+    "id": 649,
+    "district": "Bulandshahr",
+    "state": "Uttar Pradesh",
+    "district_code": "134",
+    "population_2025": 3285052
+  },
+  {
+    "id": 650,
+    "district": "Chandauli",
+    "state": "Uttar Pradesh",
+    "district_code": "135",
+    "population_2025": 2810160
+  },
+  {
+    "id": 651,
+    "district": "Chitrakoot",
+    "state": "Uttar Pradesh",
+    "district_code": "136",
+    "population_2025": 1801205
+  },
+  {
+    "id": 652,
+    "district": "Deoria",
+    "state": "Uttar Pradesh",
+    "district_code": "137",
+    "population_2025": 3735014
+  },
+  {
+    "id": 653,
+    "district": "Etah",
+    "state": "Uttar Pradesh",
+    "district_code": "138",
+    "population_2025": 1775324
+  },
+  {
+    "id": 654,
+    "district": "Etawah",
+    "state": "Uttar Pradesh",
+    "district_code": "139",
+    "population_2025": 2410322
+  },
+  {
+    "id": 655,
+    "district": "Ayodhya",
+    "state": "Uttar Pradesh",
+    "district_code": "140",
+    "population_2025": 3442414
+  },
+  {
+    "id": 656,
+    "district": "Farrukhabad",
+    "state": "Uttar Pradesh",
+    "district_code": "141",
+    "population_2025": 1599194
+  },
+  {
+    "id": 657,
+    "district": "Fatehpur",
+    "state": "Uttar Pradesh",
+    "district_code": "142",
+    "population_2025": 2457746
+  },
+  {
+    "id": 658,
+    "district": "Firozabad",
+    "state": "Uttar Pradesh",
+    "district_code": "143",
+    "population_2025": 2932680
+  },
+  {
+    "id": 659,
+    "district": "Gautam Buddha Nagar",
+    "state": "Uttar Pradesh",
+    "district_code": "144",
+    "population_2025": 6283922
+  },
+  {
+    "id": 660,
+    "district": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "district_code": "145",
+    "population_2025": 5481800
+  },
+  {
+    "id": 661,
+    "district": "Ghazipur",
+    "state": "Uttar Pradesh",
+    "district_code": "146",
+    "population_2025": 5069893
+  },
+  {
+    "id": 662,
+    "district": "Gonda",
+    "state": "Uttar Pradesh",
+    "district_code": "147",
+    "population_2025": 4078444
+  },
+  {
+    "id": 663,
+    "district": "Gorakhpur",
+    "state": "Uttar Pradesh",
+    "district_code": "148",
+    "population_2025": 6730901
+  },
+  {
+    "id": 664,
+    "district": "Hamirpur",
+    "state": "Uttar Pradesh",
+    "district_code": "149",
+    "population_2025": 1463735
+  },
+  {
+    "id": 665,
+    "district": "Hardoi",
+    "state": "Uttar Pradesh",
+    "district_code": "150",
+    "population_2025": 3002734
+  },
+  {
+    "id": 666,
+    "district": "Jalaun",
+    "state": "Uttar Pradesh",
+    "district_code": "151",
+    "population_2025": 2299891
+  },
+  {
+    "id": 667,
+    "district": "Jaunpur",
+    "state": "Uttar Pradesh",
+    "district_code": "152",
+    "population_2025": 6555682
+  },
+  {
+    "id": 668,
+    "district": "Jhansi",
+    "state": "Uttar Pradesh",
+    "district_code": "153",
+    "population_2025": 3708294
+  },
+  {
+    "id": 669,
+    "district": "Amroha",
+    "state": "Uttar Pradesh",
+    "district_code": "154",
+    "population_2025": 1775405
+  },
+  {
+    "id": 670,
+    "district": "Kannauj",
+    "state": "Uttar Pradesh",
+    "district_code": "155",
+    "population_2025": 1428666
+  },
+  {
+    "id": 671,
+    "district": "Kanpur Dehat",
+    "state": "Uttar Pradesh",
+    "district_code": "156",
+    "population_2025": 1650070
+  },
+  {
+    "id": 672,
+    "district": "Kanpur Nagar",
+    "state": "Uttar Pradesh",
+    "district_code": "157",
+    "population_2025": 5287636
+  },
+  {
+    "id": 673,
+    "district": "Kaushambi",
+    "state": "Uttar Pradesh",
+    "district_code": "158",
+    "population_2025": 2097620
+  },
+  {
+    "id": 674,
+    "district": "Kheri",
+    "state": "Uttar Pradesh",
+    "district_code": "159",
+    "population_2025": 3991668
+  },
+  {
+    "id": 675,
+    "district": "Kushi Nagar",
+    "state": "Uttar Pradesh",
+    "district_code": "160",
+    "population_2025": 3795222
+  },
+  {
+    "id": 676,
+    "district": "Lalitpur",
+    "state": "Uttar Pradesh",
+    "district_code": "161",
+    "population_2025": 2110131
+  },
+  {
+    "id": 677,
+    "district": "Lucknow",
+    "state": "Uttar Pradesh",
+    "district_code": "162",
+    "population_2025": 9341436
+  },
+  {
+    "id": 678,
+    "district": "Hathras",
+    "state": "Uttar Pradesh",
+    "district_code": "163",
+    "population_2025": 1781721
+  },
+  {
+    "id": 679,
+    "district": "Maharajganj",
+    "state": "Uttar Pradesh",
+    "district_code": "164",
+    "population_2025": 2851916
+  },
+  {
+    "id": 680,
+    "district": "Mahoba",
+    "state": "Uttar Pradesh",
+    "district_code": "165",
+    "population_2025": 1402976
+  },
+  {
+    "id": 681,
+    "district": "Mainpuri",
+    "state": "Uttar Pradesh",
+    "district_code": "166",
+    "population_2025": 2139448
+  },
+  {
+    "id": 682,
+    "district": "Mathura",
+    "state": "Uttar Pradesh",
+    "district_code": "167",
+    "population_2025": 4491685
+  },
+  {
+    "id": 683,
+    "district": "Mau",
+    "state": "Uttar Pradesh",
+    "district_code": "168",
+    "population_2025": 3284182
+  },
+  {
+    "id": 684,
+    "district": "Meerut",
+    "state": "Uttar Pradesh",
+    "district_code": "169",
+    "population_2025": 4446207
+  },
+  {
+    "id": 685,
+    "district": "Mirzapur",
+    "state": "Uttar Pradesh",
+    "district_code": "170",
+    "population_2025": 3833703
+  },
+  {
+    "id": 686,
+    "district": "Moradabad",
+    "state": "Uttar Pradesh",
+    "district_code": "171",
+    "population_2025": 2867108
+  },
+  {
+    "id": 687,
+    "district": "Muzaffarnagar",
+    "state": "Uttar Pradesh",
+    "district_code": "172",
+    "population_2025": 2857646
+  },
+  {
+    "id": 688,
+    "district": "Pilibhit",
+    "state": "Uttar Pradesh",
+    "district_code": "173",
+    "population_2025": 1966700
+  },
+  {
+    "id": 689,
+    "district": "Pratapgarh",
+    "state": "Uttar Pradesh",
+    "district_code": "174",
+    "population_2025": 4897824
+  },
+  {
+    "id": 690,
+    "district": "Rae Bareli",
+    "state": "Uttar Pradesh",
+    "district_code": "175",
+    "population_2025": 3616041
+  },
+  {
+    "id": 691,
+    "district": "Rampur",
+    "state": "Uttar Pradesh",
+    "district_code": "176",
+    "population_2025": 2620402
+  },
+  {
+    "id": 692,
+    "district": "Saharanpur",
+    "state": "Uttar Pradesh",
+    "district_code": "177",
+    "population_2025": 3895512
+  },
+  {
+    "id": 693,
+    "district": "Sant Kabeer Nagar",
+    "state": "Uttar Pradesh",
+    "district_code": "178",
+    "population_2025": 2027696
+  },
+  {
+    "id": 694,
+    "district": "Bhadohi",
+    "state": "Uttar Pradesh",
+    "district_code": "179",
+    "population_2025": 2278022
+  },
+  {
+    "id": 695,
+    "district": "Shahjahanpur",
+    "state": "Uttar Pradesh",
+    "district_code": "180",
+    "population_2025": 2783498
+  },
+  {
+    "id": 696,
+    "district": "Shravasti",
+    "state": "Uttar Pradesh",
+    "district_code": "181",
+    "population_2025": 1193995
+  },
+  {
+    "id": 716,
+    "district": "Dinajpur Uttar",
+    "state": "West Bengal",
+    "district_code": "311",
+    "population_2025": 3716050
+  },
+  {
+    "id": 717,
+    "district": "Hooghly",
+    "state": "West Bengal",
+    "district_code": "312",
+    "population_2025": 6660625
+  },
+  {
+    "id": 718,
+    "district": "Howrah",
+    "state": "West Bengal",
+    "district_code": "313",
+    "population_2025": 4769330
+  },
+  {
+    "id": 719,
+    "district": "Jalpaiguri",
+    "state": "West Bengal",
+    "district_code": "314",
+    "population_2025": 3715273
+  },
+  {
+    "id": 720,
+    "district": "Kolkata",
+    "state": "West Bengal",
+    "district_code": "315",
+    "population_2025": 3587344
+  },
+  {
+    "id": 721,
+    "district": "Maldah",
+    "state": "West Bengal",
+    "district_code": "316",
+    "population_2025": 4071174
+  },
+  {
+    "id": 722,
+    "district": "Medinipur East",
+    "state": "West Bengal",
+    "district_code": "317",
+    "population_2025": 5510901
+  },
+  {
+    "id": 723,
+    "district": "Medinipur West",
+    "state": "West Bengal",
+    "district_code": "318",
+    "population_2025": 6137426
+  },
+  {
+    "id": 724,
+    "district": "Murshidabad",
+    "state": "West Bengal",
+    "district_code": "319",
+    "population_2025": 6208266
+  },
+  {
+    "id": 725,
+    "district": "Nadia",
+    "state": "West Bengal",
+    "district_code": "320",
+    "population_2025": 5735000
+  },
+  {
+    "id": 726,
+    "district": "Purulia",
+    "state": "West Bengal",
+    "district_code": "321",
+    "population_2025": 3105300
+  },
+  {
+    "id": 727,
+    "district": "Alipurduar",
+    "state": "West Bengal",
+    "district_code": "664",
+    "population_2025": 1887888
+  },
+  {
+    "id": 728,
+    "district": "Kalimpong",
+    "state": "West Bengal",
+    "district_code": "702",
+    "population_2025": 369609
+  },
+  {
+    "id": 729,
+    "district": "Jhargram",
+    "state": "West Bengal",
+    "district_code": "703",
+    "population_2025": 1509771
+  },
+  {
+    "id": 730,
+    "district": "Paschim Bardhaman",
+    "state": "West Bengal",
+    "district_code": "704",
+    "population_2025": 4446233
+  },
+  {
+    "id": 731,
+    "district": "Mirpur",
+    "state": "Jammu & Kashmir",
+    "district_code": "999",
+    "population_2025": 805
+  },
+  {
+    "id": 732,
+    "district": "Muzaffarabad",
+    "state": "Jammu & Kashmir",
+    "district_code": "999",
+    "population_2025": 938
+  },
+  {
+    "id": 733,
+    "district": "Mumbai",
+    "state": "Maharashtra",
+    "district_code": "482",
+    "population_2025": 846208
+  }
+]

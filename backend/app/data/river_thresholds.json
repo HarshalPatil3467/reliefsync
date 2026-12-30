@@ -1,0 +1,16 @@
+{
+  "Konta": {
+    "station": "Konta",
+    "river": "Sabari",
+    "district": "Sukma",
+    "state": "Chhattisgarh",
+
+    "warning_level_m": 11.3,
+    "danger_level_m": 14.3,
+    "hfl_m": 50.13,
+
+    "source": "Central Water Commission flood monitoring documentation",
+    "source_date": "2023-08-22",
+    "threshold_status": "REFERENCE"
+  }
+}

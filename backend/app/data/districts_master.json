@@ -1,0 +1,7332 @@
+[
+  {
+    "id": 377,
+    "objectid": 377,
+    "district": "Kamjong",
+    "state": "Manipur",
+    "state_code": "14",
+    "district_code": "717",
+    "latitude": 24.813454,
+    "longitude": 94.388823
+  },
+  {
+    "id": 378,
+    "objectid": 378,
+    "district": "Anuppur",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "390",
+    "latitude": 23.041202,
+    "longitude": 81.38797
+  },
+  {
+    "id": 379,
+    "objectid": 379,
+    "district": "Ashoknagar",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "391",
+    "latitude": 24.618657,
+    "longitude": 77.876509
+  },
+  {
+    "id": 380,
+    "objectid": 380,
+    "district": "Balaghat",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "392",
+    "latitude": 21.862332,
+    "longitude": 80.325207
+  },
+  {
+    "id": 396,
+    "objectid": 396,
+    "district": "Harda",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "408",
+    "latitude": 22.241139,
+    "longitude": 77.10567
+  },
+  {
+    "id": 397,
+    "objectid": 397,
+    "district": "Narmadapuram",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "409",
+    "latitude": 22.600818,
+    "longitude": 77.925381
+  },
+  {
+    "id": 398,
+    "objectid": 398,
+    "district": "Indore",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "410",
+    "latitude": 22.715477,
+    "longitude": 75.806379
+  },
+  {
+    "id": 399,
+    "objectid": 399,
+    "district": "Jabalpur",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "411",
+    "latitude": 23.223337,
+    "longitude": 79.982097
+  },
+  {
+    "id": 400,
+    "objectid": 400,
+    "district": "Jhabua",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "412",
+    "latitude": 22.890628,
+    "longitude": 74.729129
+  },
+  {
+    "id": 401,
+    "objectid": 401,
+    "district": "Katni",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "413",
+    "latitude": 23.718498,
+    "longitude": 80.260965
+  },
+  {
+    "id": 402,
+    "objectid": 402,
+    "district": "Khargone",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "414",
+    "latitude": 21.946263,
+    "longitude": 75.747213
+  },
+  {
+    "id": 403,
+    "objectid": 403,
+    "district": "Mandla",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "415",
+    "latitude": 22.687135,
+    "longitude": 80.583077
+  },
+  {
+    "id": 503,
+    "objectid": 503,
+    "district": "Pondicherry",
+    "state": "Puducherry",
+    "state_code": "34",
+    "district_code": "600",
+    "latitude": 11.921899,
+    "longitude": 79.794878
+  },
+  {
+    "id": 504,
+    "objectid": 504,
+    "district": "Yanam",
+    "state": "Puducherry",
+    "state_code": "34",
+    "district_code": "601",
+    "latitude": 16.734369,
+    "longitude": 82.204453
+  },
+  {
+    "id": 521,
+    "objectid": 521,
+    "district": "Jaipur",
+    "state": "Rajasthan",
+    "state_code": "08",
+    "district_code": "102",
+    "latitude": 27.14859,
+    "longitude": 75.752348
+  },
+  {
+    "id": 522,
+    "objectid": 522,
+    "district": "Jaisalmer",
+    "state": "Rajasthan",
+    "state_code": "08",
+    "district_code": "103",
+    "latitude": 27.028607,
+    "longitude": 70.772942
+  },
+  {
+    "id": 523,
+    "objectid": 523,
+    "district": "Jalore",
+    "state": "Rajasthan",
+    "state_code": "08",
+    "district_code": "104",
+    "latitude": 25.203108,
+    "longitude": 72.311128
+  },
+  {
+    "id": 524,
+    "objectid": 524,
+    "district": "Jhalawar",
+    "state": "Rajasthan",
+    "state_code": "08",
+    "district_code": "105",
+    "latitude": 24.325233,
+    "longitude": 76.515226
+  },
+  {
+    "id": 525,
+    "objectid": 525,
+    "district": "Jhunjhunu",
+    "state": "Rajasthan",
+    "state_code": "08",
+    "district_code": "106",
+    "latitude": 28.079394,
+    "longitude": 75.519866
+  },
+  {
+    "id": 526,
+    "objectid": 526,
+    "district": "Jodhpur",
+    "state": "Rajasthan",
+    "state_code": "08",
+    "district_code": "107",
+    "latitude": 26.757513,
+    "longitude": 72.873224
+  },
+  {
+    "id": 527,
+    "objectid": 527,
+    "district": "Karauli",
+    "state": "Rajasthan",
+    "state_code": "08",
+    "district_code": "108",
+    "latitude": 26.520393,
+    "longitude": 77.057682
+  },
+  {
+    "id": 528,
+    "objectid": 528,
+    "district": "Kota",
+    "state": "Rajasthan",
+    "state_code": "08",
+    "district_code": "109",
+    "latitude": 25.18934,
+    "longitude": 75.990191
+  },
+  {
+    "id": 529,
+    "objectid": 529,
+    "district": "Nagaur",
+    "state": "Rajasthan",
+    "state_code": "08",
+    "district_code": "110",
+    "latitude": 27.053463,
+    "longitude": 74.21876
+  },
+  {
+    "id": 530,
+    "objectid": 530,
+    "district": "Pali",
+    "state": "Rajasthan",
+    "state_code": "08",
+    "district_code": "111",
+    "latitude": 25.596161,
+    "longitude": 73.439884
+  },
+  {
+    "id": 531,
+    "objectid": 531,
+    "district": "Rajsamand",
+    "state": "Rajasthan",
+    "state_code": "08",
+    "district_code": "112",
+    "latitude": 25.284795,
+    "longitude": 73.824221
+  },
+  {
+    "id": 532,
+    "objectid": 532,
+    "district": "Sawai Madhopur",
+    "state": "Rajasthan",
+    "state_code": "08",
+    "district_code": "113",
+    "latitude": 26.226729,
+    "longitude": 76.286207
+  },
+  {
+    "id": 697,
+    "objectid": 697,
+    "district": "Siddharth Nagar",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "182",
+    "latitude": 27.251364,
+    "longitude": 82.871294
+  },
+  {
+    "id": 698,
+    "objectid": 698,
+    "district": "Sitapur",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "183",
+    "latitude": 27.503345,
+    "longitude": 80.832865
+  },
+  {
+    "id": 699,
+    "objectid": 699,
+    "district": "Sonbhadra",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "184",
+    "latitude": 24.414114,
+    "longitude": 83.066205
+  },
+  {
+    "id": 700,
+    "objectid": 700,
+    "district": "Sultanpur",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "185",
+    "latitude": 26.259079,
+    "longitude": 82.252524
+  },
+  {
+    "id": 701,
+    "objectid": 701,
+    "district": "Unnao",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "186",
+    "latitude": 26.567251,
+    "longitude": 80.627061
+  },
+  {
+    "id": 702,
+    "objectid": 702,
+    "district": "Varanasi",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "187",
+    "latitude": 25.370866,
+    "longitude": 82.941796
+  },
+  {
+    "id": 703,
+    "objectid": 703,
+    "district": "Kasganj",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "633",
+    "latitude": 27.789553,
+    "longitude": 78.822217
+  },
+  {
+    "id": 704,
+    "objectid": 704,
+    "district": "Amethi",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "640",
+    "latitude": 26.347343,
+    "longitude": 81.621798
+  },
+  {
+    "id": 705,
+    "objectid": 705,
+    "district": "Sambhal",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "659",
+    "latitude": 28.427246,
+    "longitude": 78.556248
+  },
+  {
+    "id": 706,
+    "objectid": 706,
+    "district": "Shamli",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "660",
+    "latitude": 29.477597,
+    "longitude": 77.287739
+  },
+  {
+    "id": 707,
+    "objectid": 707,
+    "district": "Hapur",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "661",
+    "latitude": 28.716795,
+    "longitude": 77.885391
+  },
+  {
+    "id": 708,
+    "objectid": 708,
+    "district": "24 Paraganas North",
+    "state": "West Bengal",
+    "state_code": "19",
+    "district_code": "303",
+    "latitude": 22.704148,
+    "longitude": 88.659567
+  },
+  {
+    "id": 709,
+    "objectid": 709,
+    "district": "24 Paraganas South",
+    "state": "West Bengal",
+    "state_code": "19",
+    "district_code": "304",
+    "latitude": 22.079184,
+    "longitude": 88.634274
+  },
+  {
+    "id": 710,
+    "objectid": 710,
+    "district": "Bankura",
+    "state": "West Bengal",
+    "state_code": "19",
+    "district_code": "305",
+    "latitude": 23.117631,
+    "longitude": 87.24343
+  },
+  {
+    "id": 711,
+    "objectid": 711,
+    "district": "Purba Bardhaman",
+    "state": "West Bengal",
+    "state_code": "19",
+    "district_code": "306",
+    "latitude": 23.392597,
+    "longitude": 87.88618
+  },
+  {
+    "id": 712,
+    "objectid": 712,
+    "district": "Birbhum",
+    "state": "West Bengal",
+    "state_code": "19",
+    "district_code": "307",
+    "latitude": 24.07073,
+    "longitude": 87.702925
+  },
+  {
+    "id": 713,
+    "objectid": 713,
+    "district": "Coochbehar",
+    "state": "West Bengal",
+    "state_code": "19",
+    "district_code": "308",
+    "latitude": 26.246774,
+    "longitude": 89.3992
+  },
+  {
+    "id": 714,
+    "objectid": 714,
+    "district": "Darjeeling",
+    "state": "West Bengal",
+    "state_code": "19",
+    "district_code": "309",
+    "latitude": 26.83082,
+    "longitude": 88.301953
+  },
+  {
+    "id": 715,
+    "objectid": 715,
+    "district": "Dinajpur Dakshin",
+    "state": "West Bengal",
+    "state_code": "19",
+    "district_code": "310",
+    "latitude": 25.389351,
+    "longitude": 88.524773
+  },
+  {
+    "id": 1,
+    "objectid": 1,
+    "district": "South Andamans",
+    "state": "Andaman & Nicobar Island",
+    "state_code": "35",
+    "district_code": "602",
+    "latitude": 10.705918,
+    "longitude": 92.489489
+  },
+  {
+    "id": 2,
+    "objectid": 2,
+    "district": "Nicobars",
+    "state": "Andaman & Nicobar Island",
+    "state_code": "35",
+    "district_code": "603",
+    "latitude": 7.002668,
+    "longitude": 93.809615
+  },
+  {
+    "id": 3,
+    "objectid": 3,
+    "district": "North And Middle Andaman",
+    "state": "Andaman & Nicobar Island",
+    "state_code": "35",
+    "district_code": "632",
+    "latitude": 12.610711,
+    "longitude": 92.834194
+  },
+  {
+    "id": 4,
+    "objectid": 4,
+    "district": "Anantapur",
+    "state": "Andhra Pradesh",
+    "state_code": "28",
+    "district_code": "502",
+    "latitude": 14.456218,
+    "longitude": 77.488086
+  },
+  {
+    "id": 5,
+    "objectid": 5,
+    "district": "Chittoor",
+    "state": "Andhra Pradesh",
+    "state_code": "28",
+    "district_code": "503",
+    "latitude": 13.313236,
+    "longitude": 78.976798
+  },
+  {
+    "id": 6,
+    "objectid": 6,
+    "district": "Y.S.R.",
+    "state": "Andhra Pradesh",
+    "state_code": "28",
+    "district_code": "504",
+    "latitude": 14.472972,
+    "longitude": 78.672074
+  },
+  {
+    "id": 7,
+    "objectid": 7,
+    "district": "East Godavari",
+    "state": "Andhra Pradesh",
+    "state_code": "28",
+    "district_code": "505",
+    "latitude": 17.157671,
+    "longitude": 82.039084
+  },
+  {
+    "id": 8,
+    "objectid": 8,
+    "district": "Guntur",
+    "state": "Andhra Pradesh",
+    "state_code": "28",
+    "district_code": "506",
+    "latitude": 16.267583,
+    "longitude": 80.18206
+  },
+  {
+    "id": 9,
+    "objectid": 9,
+    "district": "Krishna",
+    "state": "Andhra Pradesh",
+    "state_code": "28",
+    "district_code": "510",
+    "latitude": 16.429338,
+    "longitude": 81.039571
+  },
+  {
+    "id": 10,
+    "objectid": 10,
+    "district": "Kurnool",
+    "state": "Andhra Pradesh",
+    "state_code": "28",
+    "district_code": "511",
+    "latitude": 15.51494,
+    "longitude": 77.874702
+  },
+  {
+    "id": 11,
+    "objectid": 11,
+    "district": "Spsr Nellore",
+    "state": "Andhra Pradesh",
+    "state_code": "28",
+    "district_code": "515",
+    "latitude": 14.293312,
+    "longitude": 79.779775
+  },
+  {
+    "id": 12,
+    "objectid": 12,
+    "district": "Prakasam",
+    "state": "Andhra Pradesh",
+    "state_code": "28",
+    "district_code": "517",
+    "latitude": 15.633762,
+    "longitude": 79.510885
+  },
+  {
+    "id": 13,
+    "objectid": 13,
+    "district": "Srikakulam",
+    "state": "Andhra Pradesh",
+    "state_code": "28",
+    "district_code": "519",
+    "latitude": 18.628152,
+    "longitude": 83.9737
+  },
+  {
+    "id": 14,
+    "objectid": 14,
+    "district": "Visakhapatanam",
+    "state": "Andhra Pradesh",
+    "state_code": "28",
+    "district_code": "520",
+    "latitude": 17.898136,
+    "longitude": 82.566217
+  },
+  {
+    "id": 15,
+    "objectid": 15,
+    "district": "Vizianagaram",
+    "state": "Andhra Pradesh",
+    "state_code": "28",
+    "district_code": "521",
+    "latitude": 18.502757,
+    "longitude": 83.323288
+  },
+  {
+    "id": 16,
+    "objectid": 16,
+    "district": "West Godavari",
+    "state": "Andhra Pradesh",
+    "state_code": "28",
+    "district_code": "523",
+    "latitude": 16.979323,
+    "longitude": 81.34087
+  },
+  {
+    "id": 17,
+    "objectid": 17,
+    "district": "Changlang",
+    "state": "Arunanchal Pradesh",
+    "state_code": "12",
+    "district_code": "229",
+    "latitude": 27.283872,
+    "longitude": 96.073316
+  },
+  {
+    "id": 18,
+    "objectid": 18,
+    "district": "Dibang Valley",
+    "state": "Arunanchal Pradesh",
+    "state_code": "12",
+    "district_code": "230",
+    "latitude": 28.873837,
+    "longitude": 95.950139
+  },
+  {
+    "id": 19,
+    "objectid": 19,
+    "district": "East Kameng",
+    "state": "Arunanchal Pradesh",
+    "state_code": "12",
+    "district_code": "231",
+    "latitude": 27.541672,
+    "longitude": 92.962669
+  },
+  {
+    "id": 22,
+    "objectid": 22,
+    "district": "Lohit",
+    "state": "Arunanchal Pradesh",
+    "state_code": "12",
+    "district_code": "234",
+    "latitude": 27.966581,
+    "longitude": 96.295456
+  },
+  {
+    "id": 23,
+    "objectid": 23,
+    "district": "Lower Dibang Valley",
+    "state": "Arunanchal Pradesh",
+    "state_code": "12",
+    "district_code": "235",
+    "latitude": 28.231733,
+    "longitude": 95.866794
+  },
+  {
+    "id": 24,
+    "objectid": 24,
+    "district": "Lower Subansiri",
+    "state": "Arunanchal Pradesh",
+    "state_code": "12",
+    "district_code": "236",
+    "latitude": 27.538955,
+    "longitude": 93.796344
+  },
+  {
+    "id": 20,
+    "objectid": 20,
+    "district": "East Siang",
+    "state": "Arunanchal Pradesh",
+    "state_code": "12",
+    "district_code": "232",
+    "latitude": 28.058251,
+    "longitude": 95.388274
+  },
+  {
+    "id": 21,
+    "objectid": 21,
+    "district": "Kurung Kumey",
+    "state": "Arunanchal Pradesh",
+    "state_code": "12",
+    "district_code": "233",
+    "latitude": 27.989745,
+    "longitude": 93.170606
+  },
+  {
+    "id": 25,
+    "objectid": 25,
+    "district": "Papum Pare",
+    "state": "Arunanchal Pradesh",
+    "state_code": "12",
+    "district_code": "237",
+    "latitude": 27.270779,
+    "longitude": 93.59994
+  },
+  {
+    "id": 26,
+    "objectid": 26,
+    "district": "Tawang",
+    "state": "Arunanchal Pradesh",
+    "state_code": "12",
+    "district_code": "238",
+    "latitude": 27.675156,
+    "longitude": 91.933082
+  },
+  {
+    "id": 27,
+    "objectid": 27,
+    "district": "Tirap",
+    "state": "Arunanchal Pradesh",
+    "state_code": "12",
+    "district_code": "239",
+    "latitude": 27.035398,
+    "longitude": 95.515673
+  },
+  {
+    "id": 28,
+    "objectid": 28,
+    "district": "Upper Siang",
+    "state": "Arunanchal Pradesh",
+    "state_code": "12",
+    "district_code": "240",
+    "latitude": 28.746232,
+    "longitude": 94.998106
+  },
+  {
+    "id": 29,
+    "objectid": 29,
+    "district": "Upper Subansiri",
+    "state": "Arunanchal Pradesh",
+    "state_code": "12",
+    "district_code": "241",
+    "latitude": 28.240032,
+    "longitude": 94.068551
+  },
+  {
+    "id": 30,
+    "objectid": 30,
+    "district": "West Kameng",
+    "state": "Arunanchal Pradesh",
+    "state_code": "12",
+    "district_code": "242",
+    "latitude": 27.304996,
+    "longitude": 92.434686
+  },
+  {
+    "id": 31,
+    "objectid": 31,
+    "district": "West Siang",
+    "state": "Arunanchal Pradesh",
+    "state_code": "12",
+    "district_code": "243",
+    "latitude": 28.180609,
+    "longitude": 94.775719
+  },
+  {
+    "id": 32,
+    "objectid": 32,
+    "district": "Anjaw",
+    "state": "Arunanchal Pradesh",
+    "state_code": "12",
+    "district_code": "628",
+    "latitude": 28.023488,
+    "longitude": 96.82916
+  },
+  {
+    "id": 33,
+    "objectid": 33,
+    "district": "Longding",
+    "state": "Arunanchal Pradesh",
+    "state_code": "12",
+    "district_code": "666",
+    "latitude": 26.882199,
+    "longitude": 95.301228
+  },
+  {
+    "id": 34,
+    "objectid": 34,
+    "district": "Kra Daadi",
+    "state": "Arunanchal Pradesh",
+    "state_code": "12",
+    "district_code": "677",
+    "latitude": 27.932462,
+    "longitude": 93.758293
+  },
+  {
+    "id": 35,
+    "objectid": 35,
+    "district": "Namsai",
+    "state": "Arunanchal Pradesh",
+    "state_code": "12",
+    "district_code": "678",
+    "latitude": 27.711374,
+    "longitude": 96.019214
+  },
+  {
+    "id": 36,
+    "objectid": 36,
+    "district": "Siang",
+    "state": "Arunanchal Pradesh",
+    "state_code": "12",
+    "district_code": "679",
+    "latitude": 28.469409,
+    "longitude": 94.825416
+  },
+  {
+    "id": 75,
+    "objectid": 75,
+    "district": "Araria",
+    "state": "Bihar",
+    "state_code": "10",
+    "district_code": "188",
+    "latitude": 26.252753,
+    "longitude": 87.371452
+  },
+  {
+    "id": 76,
+    "objectid": 76,
+    "district": "Aurangabad",
+    "state": "Bihar",
+    "state_code": "10",
+    "district_code": "189",
+    "latitude": 24.798381,
+    "longitude": 84.429743
+  },
+  {
+    "id": 37,
+    "objectid": 37,
+    "district": "Kamle",
+    "state": "Arunanchal Pradesh",
+    "state_code": "12",
+    "district_code": "718",
+    "latitude": 27.726669,
+    "longitude": 94.117692
+  },
+  {
+    "id": 38,
+    "objectid": 38,
+    "district": "Lower Siang",
+    "state": "Arunanchal Pradesh",
+    "state_code": "12",
+    "district_code": "719",
+    "latitude": 27.813959,
+    "longitude": 94.592487
+  },
+  {
+    "id": 77,
+    "objectid": 77,
+    "district": "Banka",
+    "state": "Bihar",
+    "state_code": "10",
+    "district_code": "190",
+    "latitude": 24.834088,
+    "longitude": 86.805052
+  },
+  {
+    "id": 78,
+    "objectid": 78,
+    "district": "Begusarai",
+    "state": "Bihar",
+    "state_code": "10",
+    "district_code": "191",
+    "latitude": 25.515802,
+    "longitude": 86.086057
+  },
+  {
+    "id": 79,
+    "objectid": 79,
+    "district": "Bhagalpur",
+    "state": "Bihar",
+    "state_code": "10",
+    "district_code": "192",
+    "latitude": 25.283287,
+    "longitude": 87.140022
+  },
+  {
+    "id": 80,
+    "objectid": 80,
+    "district": "Bhojpur",
+    "state": "Bihar",
+    "state_code": "10",
+    "district_code": "193",
+    "latitude": 25.461437,
+    "longitude": 84.569893
+  },
+  {
+    "id": 81,
+    "objectid": 81,
+    "district": "Buxar",
+    "state": "Bihar",
+    "state_code": "10",
+    "district_code": "194",
+    "latitude": 25.507329,
+    "longitude": 84.107358
+  },
+  {
+    "id": 82,
+    "objectid": 82,
+    "district": "Darbhanga",
+    "state": "Bihar",
+    "state_code": "10",
+    "district_code": "195",
+    "latitude": 26.083904,
+    "longitude": 86.037368
+  },
+  {
+    "id": 83,
+    "objectid": 83,
+    "district": "Gaya",
+    "state": "Bihar",
+    "state_code": "10",
+    "district_code": "196",
+    "latitude": 24.674704,
+    "longitude": 84.996867
+  },
+  {
+    "id": 84,
+    "objectid": 84,
+    "district": "Gopalganj",
+    "state": "Bihar",
+    "state_code": "10",
+    "district_code": "197",
+    "latitude": 26.427272,
+    "longitude": 84.369825
+  },
+  {
+    "id": 39,
+    "objectid": 39,
+    "district": "Pakke Kessang",
+    "state": "Arunanchal Pradesh",
+    "state_code": "12",
+    "district_code": "723",
+    "latitude": 27.157656,
+    "longitude": 93.14667
+  },
+  {
+    "id": 85,
+    "objectid": 85,
+    "district": "Jamui",
+    "state": "Bihar",
+    "state_code": "10",
+    "district_code": "198",
+    "latitude": 24.76018,
+    "longitude": 86.306792
+  },
+  {
+    "id": 86,
+    "objectid": 86,
+    "district": "Jehanabad",
+    "state": "Bihar",
+    "state_code": "10",
+    "district_code": "199",
+    "latitude": 25.152206,
+    "longitude": 85.00027
+  },
+  {
+    "id": 40,
+    "objectid": 40,
+    "district": "Leparada",
+    "state": "Arunanchal Pradesh",
+    "state_code": "12",
+    "district_code": "724",
+    "latitude": 27.914713,
+    "longitude": 94.708483
+  },
+  {
+    "id": 87,
+    "objectid": 87,
+    "district": "Kaimur (Bhabua)",
+    "state": "Bihar",
+    "state_code": "10",
+    "district_code": "200",
+    "latitude": 24.978539,
+    "longitude": 83.576779
+  },
+  {
+    "id": 88,
+    "objectid": 88,
+    "district": "Katihar",
+    "state": "Bihar",
+    "state_code": "10",
+    "district_code": "201",
+    "latitude": 25.556016,
+    "longitude": 87.661114
+  },
+  {
+    "id": 41,
+    "objectid": 41,
+    "district": "Shi Yomi",
+    "state": "Arunanchal Pradesh",
+    "state_code": "12",
+    "district_code": "725",
+    "latitude": 28.690547,
+    "longitude": 94.225702
+  },
+  {
+    "id": 42,
+    "objectid": 42,
+    "district": "Barpeta",
+    "state": "Assam",
+    "state_code": "18",
+    "district_code": "280",
+    "latitude": 26.373126,
+    "longitude": 91.062656
+  },
+  {
+    "id": 43,
+    "objectid": 43,
+    "district": "Bongaigaon",
+    "state": "Assam",
+    "state_code": "18",
+    "district_code": "281",
+    "latitude": 26.34085,
+    "longitude": 90.622637
+  },
+  {
+    "id": 44,
+    "objectid": 44,
+    "district": "Cachar",
+    "state": "Assam",
+    "state_code": "18",
+    "district_code": "282",
+    "latitude": 24.750098,
+    "longitude": 92.880299
+  },
+  {
+    "id": 45,
+    "objectid": 45,
+    "district": "Darrang",
+    "state": "Assam",
+    "state_code": "18",
+    "district_code": "283",
+    "latitude": 26.439181,
+    "longitude": 91.996513
+  },
+  {
+    "id": 46,
+    "objectid": 46,
+    "district": "Dhemaji",
+    "state": "Assam",
+    "state_code": "18",
+    "district_code": "284",
+    "latitude": 27.604174,
+    "longitude": 94.75481
+  },
+  {
+    "id": 47,
+    "objectid": 47,
+    "district": "Dhubri",
+    "state": "Assam",
+    "state_code": "18",
+    "district_code": "285",
+    "latitude": 26.123672,
+    "longitude": 90.109818
+  },
+  {
+    "id": 48,
+    "objectid": 48,
+    "district": "Dibrugarh",
+    "state": "Assam",
+    "state_code": "18",
+    "district_code": "286",
+    "latitude": 27.390714,
+    "longitude": 95.092195
+  },
+  {
+    "id": 49,
+    "objectid": 49,
+    "district": "Goalpara",
+    "state": "Assam",
+    "state_code": "18",
+    "district_code": "287",
+    "latitude": 26.064466,
+    "longitude": 90.627667
+  },
+  {
+    "id": 50,
+    "objectid": 50,
+    "district": "Golaghat",
+    "state": "Assam",
+    "state_code": "18",
+    "district_code": "288",
+    "latitude": 26.308962,
+    "longitude": 93.994679
+  },
+  {
+    "id": 51,
+    "objectid": 51,
+    "district": "Hailakandi",
+    "state": "Assam",
+    "state_code": "18",
+    "district_code": "289",
+    "latitude": 24.500048,
+    "longitude": 92.628303
+  },
+  {
+    "id": 52,
+    "objectid": 52,
+    "district": "Jorhat",
+    "state": "Assam",
+    "state_code": "18",
+    "district_code": "290",
+    "latitude": 26.652197,
+    "longitude": 94.252918
+  },
+  {
+    "id": 53,
+    "objectid": 53,
+    "district": "Kamrup",
+    "state": "Assam",
+    "state_code": "18",
+    "district_code": "291",
+    "latitude": 26.130775,
+    "longitude": 91.315098
+  },
+  {
+    "id": 54,
+    "objectid": 54,
+    "district": "Karbi Anglong",
+    "state": "Assam",
+    "state_code": "18",
+    "district_code": "292",
+    "latitude": 26.075536,
+    "longitude": 93.416096
+  },
+  {
+    "id": 55,
+    "objectid": 55,
+    "district": "Karimganj",
+    "state": "Assam",
+    "state_code": "18",
+    "district_code": "293",
+    "latitude": 24.573489,
+    "longitude": 92.374862
+  },
+  {
+    "id": 56,
+    "objectid": 56,
+    "district": "Kokrajhar",
+    "state": "Assam",
+    "state_code": "18",
+    "district_code": "294",
+    "latitude": 26.494858,
+    "longitude": 90.115836
+  },
+  {
+    "id": 57,
+    "objectid": 57,
+    "district": "Lakhimpur",
+    "state": "Assam",
+    "state_code": "18",
+    "district_code": "295",
+    "latitude": 27.15992,
+    "longitude": 94.164208
+  },
+  {
+    "id": 58,
+    "objectid": 58,
+    "district": "Marigaon",
+    "state": "Assam",
+    "state_code": "18",
+    "district_code": "296",
+    "latitude": 26.294484,
+    "longitude": 92.265838
+  },
+  {
+    "id": 59,
+    "objectid": 59,
+    "district": "Nagaon",
+    "state": "Assam",
+    "state_code": "18",
+    "district_code": "297",
+    "latitude": 26.34564,
+    "longitude": 92.761652
+  },
+  {
+    "id": 60,
+    "objectid": 60,
+    "district": "Nalbari",
+    "state": "Assam",
+    "state_code": "18",
+    "district_code": "298",
+    "latitude": 26.361523,
+    "longitude": 91.398068
+  },
+  {
+    "id": 61,
+    "objectid": 61,
+    "district": "Dima Hasao",
+    "state": "Assam",
+    "state_code": "18",
+    "district_code": "299",
+    "latitude": 25.406088,
+    "longitude": 93.036602
+  },
+  {
+    "id": 62,
+    "objectid": 62,
+    "district": "Sivasagar",
+    "state": "Assam",
+    "state_code": "18",
+    "district_code": "300",
+    "latitude": 26.999001,
+    "longitude": 94.622161
+  },
+  {
+    "id": 63,
+    "objectid": 63,
+    "district": "Sonitpur",
+    "state": "Assam",
+    "state_code": "18",
+    "district_code": "301",
+    "latitude": 26.753737,
+    "longitude": 92.706769
+  },
+  {
+    "id": 64,
+    "objectid": 64,
+    "district": "Tinsukia",
+    "state": "Assam",
+    "state_code": "18",
+    "district_code": "302",
+    "latitude": 27.6127,
+    "longitude": 95.556276
+  },
+  {
+    "id": 65,
+    "objectid": 65,
+    "district": "Chirang",
+    "state": "Assam",
+    "state_code": "18",
+    "district_code": "612",
+    "latitude": 26.633745,
+    "longitude": 90.628008
+  },
+  {
+    "id": 66,
+    "objectid": 66,
+    "district": "Baksa",
+    "state": "Assam",
+    "state_code": "18",
+    "district_code": "616",
+    "latitude": 26.614394,
+    "longitude": 91.452824
+  },
+  {
+    "id": 67,
+    "objectid": 67,
+    "district": "Udalguri",
+    "state": "Assam",
+    "state_code": "18",
+    "district_code": "617",
+    "latitude": 26.717054,
+    "longitude": 92.034779
+  },
+  {
+    "id": 68,
+    "objectid": 68,
+    "district": "Kamrup Metro",
+    "state": "Assam",
+    "state_code": "18",
+    "district_code": "618",
+    "latitude": 26.130607,
+    "longitude": 91.875405
+  },
+  {
+    "id": 69,
+    "objectid": 69,
+    "district": "Biswanath",
+    "state": "Assam",
+    "state_code": "18",
+    "district_code": "705",
+    "latitude": 26.798922,
+    "longitude": 93.356114
+  },
+  {
+    "id": 70,
+    "objectid": 70,
+    "district": "Majuli",
+    "state": "Assam",
+    "state_code": "18",
+    "district_code": "706",
+    "latitude": 26.967679,
+    "longitude": 94.266781
+  },
+  {
+    "id": 71,
+    "objectid": 71,
+    "district": "South Salmara Mancachar",
+    "state": "Assam",
+    "state_code": "18",
+    "district_code": "707",
+    "latitude": 25.766562,
+    "longitude": 89.894757
+  },
+  {
+    "id": 72,
+    "objectid": 72,
+    "district": "Charaideo",
+    "state": "Assam",
+    "state_code": "18",
+    "district_code": "708",
+    "latitude": 27.059253,
+    "longitude": 95.031818
+  },
+  {
+    "id": 73,
+    "objectid": 73,
+    "district": "Hojai",
+    "state": "Assam",
+    "state_code": "18",
+    "district_code": "709",
+    "latitude": 25.967009,
+    "longitude": 92.967449
+  },
+  {
+    "id": 74,
+    "objectid": 74,
+    "district": "West Karbi Anglong",
+    "state": "Assam",
+    "state_code": "18",
+    "district_code": "710",
+    "latitude": 25.850141,
+    "longitude": 92.589892
+  },
+  {
+    "id": 89,
+    "objectid": 89,
+    "district": "Khagaria",
+    "state": "Bihar",
+    "state_code": "10",
+    "district_code": "202",
+    "latitude": 25.487307,
+    "longitude": 86.700431
+  },
+  {
+    "id": 90,
+    "objectid": 90,
+    "district": "Kishanganj",
+    "state": "Bihar",
+    "state_code": "10",
+    "district_code": "203",
+    "latitude": 26.309816,
+    "longitude": 87.927164
+  },
+  {
+    "id": 91,
+    "objectid": 91,
+    "district": "Lakhisarai",
+    "state": "Bihar",
+    "state_code": "10",
+    "district_code": "204",
+    "latitude": 25.15222,
+    "longitude": 86.175047
+  },
+  {
+    "id": 92,
+    "objectid": 92,
+    "district": "Madhepura",
+    "state": "Bihar",
+    "state_code": "10",
+    "district_code": "205",
+    "latitude": 25.773677,
+    "longitude": 86.934728
+  },
+  {
+    "id": 93,
+    "objectid": 93,
+    "district": "Madhubani",
+    "state": "Bihar",
+    "state_code": "10",
+    "district_code": "206",
+    "latitude": 26.350258,
+    "longitude": 86.212948
+  },
+  {
+    "id": 94,
+    "objectid": 94,
+    "district": "Munger",
+    "state": "Bihar",
+    "state_code": "10",
+    "district_code": "207",
+    "latitude": 25.22298,
+    "longitude": 86.520452
+  },
+  {
+    "id": 95,
+    "objectid": 95,
+    "district": "Muzaffarpur",
+    "state": "Bihar",
+    "state_code": "10",
+    "district_code": "208",
+    "latitude": 26.154722,
+    "longitude": 85.34203
+  },
+  {
+    "id": 96,
+    "objectid": 96,
+    "district": "Nalanda",
+    "state": "Bihar",
+    "state_code": "10",
+    "district_code": "209",
+    "latitude": 25.208248,
+    "longitude": 85.450906
+  },
+  {
+    "id": 97,
+    "objectid": 97,
+    "district": "Nawada",
+    "state": "Bihar",
+    "state_code": "10",
+    "district_code": "210",
+    "latitude": 24.82023,
+    "longitude": 85.517575
+  },
+  {
+    "id": 98,
+    "objectid": 98,
+    "district": "Pashchim Champaran",
+    "state": "Bihar",
+    "state_code": "10",
+    "district_code": "211",
+    "latitude": 27.050878,
+    "longitude": 84.331454
+  },
+  {
+    "id": 99,
+    "objectid": 99,
+    "district": "Patna",
+    "state": "Bihar",
+    "state_code": "10",
+    "district_code": "212",
+    "latitude": 25.460266,
+    "longitude": 85.084014
+  },
+  {
+    "id": 100,
+    "objectid": 100,
+    "district": "Purbi Champaran",
+    "state": "Bihar",
+    "state_code": "10",
+    "district_code": "213",
+    "latitude": 26.637168,
+    "longitude": 84.905843
+  },
+  {
+    "id": 101,
+    "objectid": 101,
+    "district": "Purnia",
+    "state": "Bihar",
+    "state_code": "10",
+    "district_code": "214",
+    "latitude": 25.777638,
+    "longitude": 87.364864
+  },
+  {
+    "id": 102,
+    "objectid": 102,
+    "district": "Rohtas",
+    "state": "Bihar",
+    "state_code": "10",
+    "district_code": "215",
+    "latitude": 24.935981,
+    "longitude": 84.017913
+  },
+  {
+    "id": 103,
+    "objectid": 103,
+    "district": "Saharsa",
+    "state": "Bihar",
+    "state_code": "10",
+    "district_code": "216",
+    "latitude": 25.827521,
+    "longitude": 86.620595
+  },
+  {
+    "id": 104,
+    "objectid": 104,
+    "district": "Samastipur",
+    "state": "Bihar",
+    "state_code": "10",
+    "district_code": "217",
+    "latitude": 25.767634,
+    "longitude": 85.867652
+  },
+  {
+    "id": 105,
+    "objectid": 105,
+    "district": "Saran",
+    "state": "Bihar",
+    "state_code": "10",
+    "district_code": "218",
+    "latitude": 25.918652,
+    "longitude": 84.780205
+  },
+  {
+    "id": 106,
+    "objectid": 106,
+    "district": "Sheikhpura",
+    "state": "Bihar",
+    "state_code": "10",
+    "district_code": "219",
+    "latitude": 25.12431,
+    "longitude": 85.814252
+  },
+  {
+    "id": 107,
+    "objectid": 107,
+    "district": "Sheohar",
+    "state": "Bihar",
+    "state_code": "10",
+    "district_code": "220",
+    "latitude": 26.495804,
+    "longitude": 85.272578
+  },
+  {
+    "id": 108,
+    "objectid": 108,
+    "district": "Sitamarhi",
+    "state": "Bihar",
+    "state_code": "10",
+    "district_code": "221",
+    "latitude": 26.56925,
+    "longitude": 85.597289
+  },
+  {
+    "id": 109,
+    "objectid": 109,
+    "district": "Siwan",
+    "state": "Bihar",
+    "state_code": "10",
+    "district_code": "222",
+    "latitude": 26.132834,
+    "longitude": 84.372415
+  },
+  {
+    "id": 110,
+    "objectid": 110,
+    "district": "Supaul",
+    "state": "Bihar",
+    "state_code": "10",
+    "district_code": "223",
+    "latitude": 26.276485,
+    "longitude": 86.798664
+  },
+  {
+    "id": 111,
+    "objectid": 111,
+    "district": "Vaishali",
+    "state": "Bihar",
+    "state_code": "10",
+    "district_code": "224",
+    "latitude": 25.753065,
+    "longitude": 85.395281
+  },
+  {
+    "id": 112,
+    "objectid": 112,
+    "district": "Arwal",
+    "state": "Bihar",
+    "state_code": "10",
+    "district_code": "611",
+    "latitude": 25.183671,
+    "longitude": 84.666446
+  },
+  {
+    "id": 113,
+    "objectid": 113,
+    "district": "Bastar",
+    "state": "Chhattisgarh",
+    "state_code": "22",
+    "district_code": "374",
+    "latitude": 19.125457,
+    "longitude": 81.831428
+  },
+  {
+    "id": 114,
+    "objectid": 114,
+    "district": "Bilaspur",
+    "state": "Chhattisgarh",
+    "state_code": "22",
+    "district_code": "375",
+    "latitude": 22.170243,
+    "longitude": 82.130176
+  },
+  {
+    "id": 115,
+    "objectid": 115,
+    "district": "Dantewada",
+    "state": "Chhattisgarh",
+    "state_code": "22",
+    "district_code": "376",
+    "latitude": 18.784307,
+    "longitude": 81.480413
+  },
+  {
+    "id": 116,
+    "objectid": 116,
+    "district": "Dhamtari",
+    "state": "Chhattisgarh",
+    "state_code": "22",
+    "district_code": "377",
+    "latitude": 20.535557,
+    "longitude": 81.716048
+  },
+  {
+    "id": 117,
+    "objectid": 117,
+    "district": "Durg",
+    "state": "Chhattisgarh",
+    "state_code": "22",
+    "district_code": "378",
+    "latitude": 21.196544,
+    "longitude": 81.400678
+  },
+  {
+    "id": 118,
+    "objectid": 118,
+    "district": "Janjgir-Champa",
+    "state": "Chhattisgarh",
+    "state_code": "22",
+    "district_code": "379",
+    "latitude": 21.978181,
+    "longitude": 82.66157
+  },
+  {
+    "id": 119,
+    "objectid": 119,
+    "district": "Jashpur",
+    "state": "Chhattisgarh",
+    "state_code": "22",
+    "district_code": "380",
+    "latitude": 22.766279,
+    "longitude": 83.953423
+  },
+  {
+    "id": 120,
+    "objectid": 120,
+    "district": "Kanker",
+    "state": "Chhattisgarh",
+    "state_code": "22",
+    "district_code": "381",
+    "latitude": 20.132637,
+    "longitude": 80.986261
+  },
+  {
+    "id": 121,
+    "objectid": 121,
+    "district": "Kabirdham",
+    "state": "Chhattisgarh",
+    "state_code": "22",
+    "district_code": "382",
+    "latitude": 22.114932,
+    "longitude": 81.246502
+  },
+  {
+    "id": 122,
+    "objectid": 122,
+    "district": "Korba",
+    "state": "Chhattisgarh",
+    "state_code": "22",
+    "district_code": "383",
+    "latitude": 22.518129,
+    "longitude": 82.635037
+  },
+  {
+    "id": 123,
+    "objectid": 123,
+    "district": "Korea",
+    "state": "Chhattisgarh",
+    "state_code": "22",
+    "district_code": "384",
+    "latitude": 23.426758,
+    "longitude": 82.318914
+  },
+  {
+    "id": 124,
+    "objectid": 124,
+    "district": "Mahasamund",
+    "state": "Chhattisgarh",
+    "state_code": "22",
+    "district_code": "385",
+    "latitude": 21.194502,
+    "longitude": 82.485075
+  },
+  {
+    "id": 125,
+    "objectid": 125,
+    "district": "Raigarh",
+    "state": "Chhattisgarh",
+    "state_code": "22",
+    "district_code": "386",
+    "latitude": 22.066791,
+    "longitude": 83.308654
+  },
+  {
+    "id": 126,
+    "objectid": 126,
+    "district": "Raipur",
+    "state": "Chhattisgarh",
+    "state_code": "22",
+    "district_code": "387",
+    "latitude": 21.283518,
+    "longitude": 81.812814
+  },
+  {
+    "id": 127,
+    "objectid": 127,
+    "district": "Rajnandgaon",
+    "state": "Chhattisgarh",
+    "state_code": "22",
+    "district_code": "388",
+    "latitude": 20.976366,
+    "longitude": 80.692732
+  },
+  {
+    "id": 128,
+    "objectid": 128,
+    "district": "Surguja",
+    "state": "Chhattisgarh",
+    "state_code": "22",
+    "district_code": "389",
+    "latitude": 22.954446,
+    "longitude": 83.168978
+  },
+  {
+    "id": 129,
+    "objectid": 129,
+    "district": "Bijapur",
+    "state": "Chhattisgarh",
+    "state_code": "22",
+    "district_code": "636",
+    "latitude": 18.770254,
+    "longitude": 80.741137
+  },
+  {
+    "id": 130,
+    "objectid": 130,
+    "district": "Narayanpur",
+    "state": "Chhattisgarh",
+    "state_code": "22",
+    "district_code": "637",
+    "latitude": 19.523654,
+    "longitude": 81.167003
+  },
+  {
+    "id": 131,
+    "objectid": 131,
+    "district": "Sukma",
+    "state": "Chhattisgarh",
+    "state_code": "22",
+    "district_code": "642",
+    "latitude": 18.266881,
+    "longitude": 81.291632
+  },
+  {
+    "id": 132,
+    "objectid": 132,
+    "district": "Kondagaon",
+    "state": "Chhattisgarh",
+    "state_code": "22",
+    "district_code": "643",
+    "latitude": 19.707192,
+    "longitude": 81.740959
+  },
+  {
+    "id": 133,
+    "objectid": 133,
+    "district": "Baloda Bazar",
+    "state": "Chhattisgarh",
+    "state_code": "22",
+    "district_code": "644",
+    "latitude": 21.569831,
+    "longitude": 82.429366
+  },
+  {
+    "id": 134,
+    "objectid": 134,
+    "district": "Gariyaband",
+    "state": "Chhattisgarh",
+    "state_code": "22",
+    "district_code": "645",
+    "latitude": 20.429856,
+    "longitude": 82.250015
+  },
+  {
+    "id": 135,
+    "objectid": 135,
+    "district": "Balod",
+    "state": "Chhattisgarh",
+    "state_code": "22",
+    "district_code": "646",
+    "latitude": 20.727651,
+    "longitude": 81.147168
+  },
+  {
+    "id": 136,
+    "objectid": 136,
+    "district": "Mungeli",
+    "state": "Chhattisgarh",
+    "state_code": "22",
+    "district_code": "647",
+    "latitude": 22.245968,
+    "longitude": 81.653042
+  },
+  {
+    "id": 137,
+    "objectid": 137,
+    "district": "Surajpur",
+    "state": "Chhattisgarh",
+    "state_code": "22",
+    "district_code": "648",
+    "latitude": 23.353418,
+    "longitude": 82.974375
+  },
+  {
+    "id": 138,
+    "objectid": 138,
+    "district": "Balrampur",
+    "state": "Chhattisgarh",
+    "state_code": "22",
+    "district_code": "649",
+    "latitude": 23.631887,
+    "longitude": 83.483656
+  },
+  {
+    "id": 139,
+    "objectid": 139,
+    "district": "Bemetara",
+    "state": "Chhattisgarh",
+    "state_code": "22",
+    "district_code": "650",
+    "latitude": 21.679579,
+    "longitude": 81.432969
+  },
+  {
+    "id": 140,
+    "objectid": 140,
+    "district": "Gaurella Pendra Marwahi",
+    "state": "Chhattisgarh",
+    "state_code": "22",
+    "district_code": "734",
+    "latitude": 22.833604,
+    "longitude": 81.961389
+  },
+  {
+    "id": 141,
+    "objectid": 141,
+    "district": "Chandigarh",
+    "state": "Chandigarh",
+    "state_code": "04",
+    "district_code": "044",
+    "latitude": 30.730906,
+    "longitude": 76.782065
+  },
+  {
+    "id": 142,
+    "objectid": 142,
+    "district": "Daman",
+    "state": "Dadra & Nagar Havelli and Daman & Diu",
+    "state_code": "38",
+    "district_code": "463",
+    "latitude": 20.418447,
+    "longitude": 72.842769
+  },
+  {
+    "id": 146,
+    "objectid": 146,
+    "district": "New Delhi",
+    "state": "Delhi",
+    "state_code": "07",
+    "district_code": "079",
+    "latitude": 28.563634,
+    "longitude": 77.121184
+  },
+  {
+    "id": 147,
+    "objectid": 147,
+    "district": "North",
+    "state": "Delhi",
+    "state_code": "07",
+    "district_code": "080",
+    "latitude": 28.783403,
+    "longitude": 77.104343
+  },
+  {
+    "id": 148,
+    "objectid": 148,
+    "district": "North East",
+    "state": "Delhi",
+    "state_code": "07",
+    "district_code": "081",
+    "latitude": 28.726831,
+    "longitude": 77.261143
+  },
+  {
+    "id": 149,
+    "objectid": 149,
+    "district": "North West",
+    "state": "Delhi",
+    "state_code": "07",
+    "district_code": "082",
+    "latitude": 28.736432,
+    "longitude": 77.012843
+  },
+  {
+    "id": 150,
+    "objectid": 150,
+    "district": "South",
+    "state": "Delhi",
+    "state_code": "07",
+    "district_code": "083",
+    "latitude": 28.493681,
+    "longitude": 77.197233
+  },
+  {
+    "id": 151,
+    "objectid": 151,
+    "district": "South West",
+    "state": "Delhi",
+    "state_code": "07",
+    "district_code": "084",
+    "latitude": 28.586297,
+    "longitude": 76.969849
+  },
+  {
+    "id": 152,
+    "objectid": 152,
+    "district": "West",
+    "state": "Delhi",
+    "state_code": "07",
+    "district_code": "085",
+    "latitude": 28.649966,
+    "longitude": 77.089882
+  },
+  {
+    "id": 153,
+    "objectid": 153,
+    "district": "South East",
+    "state": "Delhi",
+    "state_code": "07",
+    "district_code": "670",
+    "latitude": 28.545026,
+    "longitude": 77.273816
+  },
+  {
+    "id": 154,
+    "objectid": 154,
+    "district": "Shahdara",
+    "state": "Delhi",
+    "state_code": "07",
+    "district_code": "671",
+    "latitude": 28.676654,
+    "longitude": 77.296567
+  },
+  {
+    "id": 143,
+    "objectid": 143,
+    "district": "Diu",
+    "state": "Dadra & Nagar Havelli and Daman & Diu",
+    "state_code": "38",
+    "district_code": "464",
+    "latitude": 20.721121,
+    "longitude": 70.925853
+  },
+  {
+    "id": 144,
+    "objectid": 144,
+    "district": "Central",
+    "state": "Delhi",
+    "state_code": "07",
+    "district_code": "077",
+    "latitude": 28.700424,
+    "longitude": 77.220912
+  },
+  {
+    "id": 155,
+    "objectid": 155,
+    "district": "Dadra And Nagar Haveli",
+    "state": "Dadra & Nagar Havelli and Daman & Diu",
+    "state_code": "38",
+    "district_code": "465",
+    "latitude": 20.197733,
+    "longitude": 73.004956
+  },
+  {
+    "id": 156,
+    "objectid": 156,
+    "district": "North Goa",
+    "state": "Goa",
+    "state_code": "30",
+    "district_code": "551",
+    "latitude": 15.536149,
+    "longitude": 74.018783
+  },
+  {
+    "id": 157,
+    "objectid": 157,
+    "district": "South Goa",
+    "state": "Goa",
+    "state_code": "30",
+    "district_code": "552",
+    "latitude": 15.193955,
+    "longitude": 74.12307
+  },
+  {
+    "id": 158,
+    "objectid": 158,
+    "district": "Ahmadabad",
+    "state": "Gujarat",
+    "state_code": "24",
+    "district_code": "438",
+    "latitude": 22.704291,
+    "longitude": 72.318577
+  },
+  {
+    "id": 159,
+    "objectid": 159,
+    "district": "Amreli",
+    "state": "Gujarat",
+    "state_code": "24",
+    "district_code": "439",
+    "latitude": 21.419834,
+    "longitude": 71.281028
+  },
+  {
+    "id": 145,
+    "objectid": 145,
+    "district": "East",
+    "state": "Delhi",
+    "state_code": "07",
+    "district_code": "078",
+    "latitude": 28.614482,
+    "longitude": 77.298552
+  },
+  {
+    "id": 160,
+    "objectid": 160,
+    "district": "Anand",
+    "state": "Gujarat",
+    "state_code": "24",
+    "district_code": "440",
+    "latitude": 22.434085,
+    "longitude": 72.728564
+  },
+  {
+    "id": 161,
+    "objectid": 161,
+    "district": "Banas Kantha",
+    "state": "Gujarat",
+    "state_code": "24",
+    "district_code": "441",
+    "latitude": 24.281036,
+    "longitude": 72.12132
+  },
+  {
+    "id": 162,
+    "objectid": 162,
+    "district": "Bharuch",
+    "state": "Gujarat",
+    "state_code": "24",
+    "district_code": "442",
+    "latitude": 21.818202,
+    "longitude": 72.868123
+  },
+  {
+    "id": 163,
+    "objectid": 163,
+    "district": "Bhavnagar",
+    "state": "Gujarat",
+    "state_code": "24",
+    "district_code": "443",
+    "latitude": 21.562045,
+    "longitude": 71.887897
+  },
+  {
+    "id": 164,
+    "objectid": 164,
+    "district": "Dang",
+    "state": "Gujarat",
+    "state_code": "24",
+    "district_code": "444",
+    "latitude": 20.791792,
+    "longitude": 73.711656
+  },
+  {
+    "id": 165,
+    "objectid": 165,
+    "district": "Dohad",
+    "state": "Gujarat",
+    "state_code": "24",
+    "district_code": "445",
+    "latitude": 22.926486,
+    "longitude": 74.125281
+  },
+  {
+    "id": 166,
+    "objectid": 166,
+    "district": "Gandhinagar",
+    "state": "Gujarat",
+    "state_code": "24",
+    "district_code": "446",
+    "latitude": 23.277489,
+    "longitude": 72.652095
+  },
+  {
+    "id": 167,
+    "objectid": 167,
+    "district": "Jamnagar",
+    "state": "Gujarat",
+    "state_code": "24",
+    "district_code": "447",
+    "latitude": 22.322991,
+    "longitude": 70.089194
+  },
+  {
+    "id": 168,
+    "objectid": 168,
+    "district": "Junagadh",
+    "state": "Gujarat",
+    "state_code": "24",
+    "district_code": "448",
+    "latitude": 21.356753,
+    "longitude": 70.430288
+  },
+  {
+    "id": 169,
+    "objectid": 169,
+    "district": "Kachchh",
+    "state": "Gujarat",
+    "state_code": "24",
+    "district_code": "449",
+    "latitude": 23.668965,
+    "longitude": 69.751687
+  },
+  {
+    "id": 170,
+    "objectid": 170,
+    "district": "Kheda",
+    "state": "Gujarat",
+    "state_code": "24",
+    "district_code": "450",
+    "latitude": 22.857796,
+    "longitude": 72.990613
+  },
+  {
+    "id": 171,
+    "objectid": 171,
+    "district": "Mahesana",
+    "state": "Gujarat",
+    "state_code": "24",
+    "district_code": "451",
+    "latitude": 23.563859,
+    "longitude": 72.386277
+  },
+  {
+    "id": 172,
+    "objectid": 172,
+    "district": "Narmada",
+    "state": "Gujarat",
+    "state_code": "24",
+    "district_code": "452",
+    "latitude": 21.737288,
+    "longitude": 73.61887
+  },
+  {
+    "id": 173,
+    "objectid": 173,
+    "district": "Navsari",
+    "state": "Gujarat",
+    "state_code": "24",
+    "district_code": "453",
+    "latitude": 20.827218,
+    "longitude": 73.034478
+  },
+  {
+    "id": 174,
+    "objectid": 174,
+    "district": "Panch Mahals",
+    "state": "Gujarat",
+    "state_code": "24",
+    "district_code": "454",
+    "latitude": 22.692462,
+    "longitude": 73.61549
+  },
+  {
+    "id": 175,
+    "objectid": 175,
+    "district": "Patan",
+    "state": "Gujarat",
+    "state_code": "24",
+    "district_code": "455",
+    "latitude": 23.763014,
+    "longitude": 71.757812
+  },
+  {
+    "id": 176,
+    "objectid": 176,
+    "district": "Porbandar",
+    "state": "Gujarat",
+    "state_code": "24",
+    "district_code": "456",
+    "latitude": 21.604355,
+    "longitude": 69.844862
+  },
+  {
+    "id": 177,
+    "objectid": 177,
+    "district": "Rajkot",
+    "state": "Gujarat",
+    "state_code": "24",
+    "district_code": "457",
+    "latitude": 22.107016,
+    "longitude": 71.026959
+  },
+  {
+    "id": 178,
+    "objectid": 178,
+    "district": "Sabar Kantha",
+    "state": "Gujarat",
+    "state_code": "24",
+    "district_code": "458",
+    "latitude": 23.868735,
+    "longitude": 73.012184
+  },
+  {
+    "id": 179,
+    "objectid": 179,
+    "district": "Surat",
+    "state": "Gujarat",
+    "state_code": "24",
+    "district_code": "459",
+    "latitude": 21.182496,
+    "longitude": 72.960193
+  },
+  {
+    "id": 180,
+    "objectid": 180,
+    "district": "Surendranagar",
+    "state": "Gujarat",
+    "state_code": "24",
+    "district_code": "460",
+    "latitude": 22.826051,
+    "longitude": 71.555994
+  },
+  {
+    "id": 181,
+    "objectid": 181,
+    "district": "Vadodara",
+    "state": "Gujarat",
+    "state_code": "24",
+    "district_code": "461",
+    "latitude": 22.318136,
+    "longitude": 73.299879
+  },
+  {
+    "id": 182,
+    "objectid": 182,
+    "district": "Valsad",
+    "state": "Gujarat",
+    "state_code": "24",
+    "district_code": "462",
+    "latitude": 20.440683,
+    "longitude": 73.146113
+  },
+  {
+    "id": 183,
+    "objectid": 183,
+    "district": "Tapi",
+    "state": "Gujarat",
+    "state_code": "24",
+    "district_code": "641",
+    "latitude": 21.174163,
+    "longitude": 73.442441
+  },
+  {
+    "id": 184,
+    "objectid": 184,
+    "district": "Chhotaudepur",
+    "state": "Gujarat",
+    "state_code": "24",
+    "district_code": "668",
+    "latitude": 22.2148,
+    "longitude": 73.786396
+  },
+  {
+    "id": 185,
+    "objectid": 185,
+    "district": "Mahisagar",
+    "state": "Gujarat",
+    "state_code": "24",
+    "district_code": "669",
+    "latitude": 23.197237,
+    "longitude": 73.655127
+  },
+  {
+    "id": 186,
+    "objectid": 186,
+    "district": "Arvalli",
+    "state": "Gujarat",
+    "state_code": "24",
+    "district_code": "672",
+    "latitude": 23.488256,
+    "longitude": 73.403537
+  },
+  {
+    "id": 187,
+    "objectid": 187,
+    "district": "Morbi",
+    "state": "Gujarat",
+    "state_code": "24",
+    "district_code": "673",
+    "latitude": 22.796345,
+    "longitude": 70.876071
+  },
+  {
+    "id": 188,
+    "objectid": 188,
+    "district": "Devbhumi Dwarka",
+    "state": "Gujarat",
+    "state_code": "24",
+    "district_code": "674",
+    "latitude": 22.141297,
+    "longitude": 69.441257
+  },
+  {
+    "id": 189,
+    "objectid": 189,
+    "district": "Gir Somnath",
+    "state": "Gujarat",
+    "state_code": "24",
+    "district_code": "675",
+    "latitude": 20.996062,
+    "longitude": 70.702492
+  },
+  {
+    "id": 190,
+    "objectid": 190,
+    "district": "Botad",
+    "state": "Gujarat",
+    "state_code": "24",
+    "district_code": "676",
+    "latitude": 22.047946,
+    "longitude": 71.651809
+  },
+  {
+    "id": 191,
+    "objectid": 191,
+    "district": "Bilaspur",
+    "state": "Himachal Pradesh",
+    "state_code": "02",
+    "district_code": "015",
+    "latitude": 31.401641,
+    "longitude": 76.641456
+  },
+  {
+    "id": 192,
+    "objectid": 192,
+    "district": "Chamba",
+    "state": "Himachal Pradesh",
+    "state_code": "02",
+    "district_code": "016",
+    "latitude": 32.683415,
+    "longitude": 76.162482
+  },
+  {
+    "id": 193,
+    "objectid": 193,
+    "district": "Hamirpur",
+    "state": "Himachal Pradesh",
+    "state_code": "02",
+    "district_code": "017",
+    "latitude": 31.65316,
+    "longitude": 76.542675
+  },
+  {
+    "id": 194,
+    "objectid": 194,
+    "district": "Kangra",
+    "state": "Himachal Pradesh",
+    "state_code": "02",
+    "district_code": "018",
+    "latitude": 32.070722,
+    "longitude": 76.319542
+  },
+  {
+    "id": 195,
+    "objectid": 195,
+    "district": "Kinnaur",
+    "state": "Himachal Pradesh",
+    "state_code": "02",
+    "district_code": "019",
+    "latitude": 31.58795,
+    "longitude": 78.337198
+  },
+  {
+    "id": 196,
+    "objectid": 196,
+    "district": "Kullu",
+    "state": "Himachal Pradesh",
+    "state_code": "02",
+    "district_code": "020",
+    "latitude": 31.880554,
+    "longitude": 77.456932
+  },
+  {
+    "id": 197,
+    "objectid": 197,
+    "district": "Lahul And Spiti",
+    "state": "Himachal Pradesh",
+    "state_code": "02",
+    "district_code": "021",
+    "latitude": 32.507052,
+    "longitude": 77.581341
+  },
+  {
+    "id": 198,
+    "objectid": 198,
+    "district": "Mandi",
+    "state": "Himachal Pradesh",
+    "state_code": "02",
+    "district_code": "022",
+    "latitude": 31.652922,
+    "longitude": 77.010546
+  },
+  {
+    "id": 199,
+    "objectid": 199,
+    "district": "Shimla",
+    "state": "Himachal Pradesh",
+    "state_code": "02",
+    "district_code": "023",
+    "latitude": 31.23979,
+    "longitude": 77.701528
+  },
+  {
+    "id": 200,
+    "objectid": 200,
+    "district": "Sirmaur",
+    "state": "Himachal Pradesh",
+    "state_code": "02",
+    "district_code": "024",
+    "latitude": 30.699041,
+    "longitude": 77.452762
+  },
+  {
+    "id": 201,
+    "objectid": 201,
+    "district": "Solan",
+    "state": "Himachal Pradesh",
+    "state_code": "02",
+    "district_code": "025",
+    "latitude": 31.054298,
+    "longitude": 76.847281
+  },
+  {
+    "id": 202,
+    "objectid": 202,
+    "district": "Una",
+    "state": "Himachal Pradesh",
+    "state_code": "02",
+    "district_code": "026",
+    "latitude": 31.58574,
+    "longitude": 76.233959
+  },
+  {
+    "id": 203,
+    "objectid": 203,
+    "district": "Ambala",
+    "state": "Haryana",
+    "state_code": "06",
+    "district_code": "058",
+    "latitude": 30.341056,
+    "longitude": 76.949265
+  },
+  {
+    "id": 204,
+    "objectid": 204,
+    "district": "Bhiwani",
+    "state": "Haryana",
+    "state_code": "06",
+    "district_code": "059",
+    "latitude": 28.731356,
+    "longitude": 75.897124
+  },
+  {
+    "id": 205,
+    "objectid": 205,
+    "district": "Faridabad",
+    "state": "Haryana",
+    "state_code": "06",
+    "district_code": "060",
+    "latitude": 28.35624,
+    "longitude": 77.327138
+  },
+  {
+    "id": 206,
+    "objectid": 206,
+    "district": "Fatehabad",
+    "state": "Haryana",
+    "state_code": "06",
+    "district_code": "061",
+    "latitude": 29.537034,
+    "longitude": 75.575162
+  },
+  {
+    "id": 207,
+    "objectid": 207,
+    "district": "Gurugram",
+    "state": "Haryana",
+    "state_code": "06",
+    "district_code": "062",
+    "latitude": 28.367565,
+    "longitude": 76.940417
+  },
+  {
+    "id": 208,
+    "objectid": 208,
+    "district": "Hisar",
+    "state": "Haryana",
+    "state_code": "06",
+    "district_code": "063",
+    "latitude": 29.238388,
+    "longitude": 75.806863
+  },
+  {
+    "id": 209,
+    "objectid": 209,
+    "district": "Jhajjar",
+    "state": "Haryana",
+    "state_code": "06",
+    "district_code": "064",
+    "latitude": 28.59673,
+    "longitude": 76.649955
+  },
+  {
+    "id": 210,
+    "objectid": 210,
+    "district": "Jind",
+    "state": "Haryana",
+    "state_code": "06",
+    "district_code": "065",
+    "latitude": 29.448516,
+    "longitude": 76.240435
+  },
+  {
+    "id": 211,
+    "objectid": 211,
+    "district": "Kaithal",
+    "state": "Haryana",
+    "state_code": "06",
+    "district_code": "066",
+    "latitude": 29.853476,
+    "longitude": 76.455525
+  },
+  {
+    "id": 212,
+    "objectid": 212,
+    "district": "Karnal",
+    "state": "Haryana",
+    "state_code": "06",
+    "district_code": "067",
+    "latitude": 29.707243,
+    "longitude": 76.91575
+  },
+  {
+    "id": 213,
+    "objectid": 213,
+    "district": "Kurukshetra",
+    "state": "Haryana",
+    "state_code": "06",
+    "district_code": "068",
+    "latitude": 30.059972,
+    "longitude": 76.759
+  },
+  {
+    "id": 214,
+    "objectid": 214,
+    "district": "Mahendragarh",
+    "state": "Haryana",
+    "state_code": "06",
+    "district_code": "069",
+    "latitude": 28.132427,
+    "longitude": 76.167676
+  },
+  {
+    "id": 215,
+    "objectid": 215,
+    "district": "Panchkula",
+    "state": "Haryana",
+    "state_code": "06",
+    "district_code": "070",
+    "latitude": 30.701016,
+    "longitude": 76.985118
+  },
+  {
+    "id": 216,
+    "objectid": 216,
+    "district": "Panipat",
+    "state": "Haryana",
+    "state_code": "06",
+    "district_code": "071",
+    "latitude": 29.345731,
+    "longitude": 76.887057
+  },
+  {
+    "id": 217,
+    "objectid": 217,
+    "district": "Rewari",
+    "state": "Haryana",
+    "state_code": "06",
+    "district_code": "072",
+    "latitude": 28.220011,
+    "longitude": 76.551703
+  },
+  {
+    "id": 218,
+    "objectid": 218,
+    "district": "Rohtak",
+    "state": "Haryana",
+    "state_code": "06",
+    "district_code": "073",
+    "latitude": 28.893194,
+    "longitude": 76.590583
+  },
+  {
+    "id": 219,
+    "objectid": 219,
+    "district": "Sirsa",
+    "state": "Haryana",
+    "state_code": "06",
+    "district_code": "074",
+    "latitude": 29.605805,
+    "longitude": 74.898524
+  },
+  {
+    "id": 220,
+    "objectid": 220,
+    "district": "Sonipat",
+    "state": "Haryana",
+    "state_code": "06",
+    "district_code": "075",
+    "latitude": 29.044746,
+    "longitude": 76.924664
+  },
+  {
+    "id": 221,
+    "objectid": 221,
+    "district": "Yamunanagar",
+    "state": "Haryana",
+    "state_code": "06",
+    "district_code": "076",
+    "latitude": 30.214288,
+    "longitude": 77.28762
+  },
+  {
+    "id": 222,
+    "objectid": 222,
+    "district": "Nuh",
+    "state": "Haryana",
+    "state_code": "06",
+    "district_code": "604",
+    "latitude": 27.995249,
+    "longitude": 77.040535
+  },
+  {
+    "id": 223,
+    "objectid": 223,
+    "district": "Palwal",
+    "state": "Haryana",
+    "state_code": "06",
+    "district_code": "619",
+    "latitude": 28.059979,
+    "longitude": 77.323719
+  },
+  {
+    "id": 224,
+    "objectid": 224,
+    "district": "Charki Dadri",
+    "state": "Haryana",
+    "state_code": "06",
+    "district_code": "701",
+    "latitude": 28.598897,
+    "longitude": 76.10403
+  },
+  {
+    "id": 225,
+    "objectid": 225,
+    "district": "Bokaro",
+    "state": "Jharkhand",
+    "state_code": "20",
+    "district_code": "322",
+    "latitude": 23.69789,
+    "longitude": 86.000589
+  },
+  {
+    "id": 226,
+    "objectid": 226,
+    "district": "Chatra",
+    "state": "Jharkhand",
+    "state_code": "20",
+    "district_code": "323",
+    "latitude": 24.099354,
+    "longitude": 84.879939
+  },
+  {
+    "id": 227,
+    "objectid": 227,
+    "district": "Deoghar",
+    "state": "Jharkhand",
+    "state_code": "20",
+    "district_code": "324",
+    "latitude": 24.336265,
+    "longitude": 86.716302
+  },
+  {
+    "id": 228,
+    "objectid": 228,
+    "district": "Dhanbad",
+    "state": "Jharkhand",
+    "state_code": "20",
+    "district_code": "325",
+    "latitude": 23.84385,
+    "longitude": 86.471715
+  },
+  {
+    "id": 229,
+    "objectid": 229,
+    "district": "Dumka",
+    "state": "Jharkhand",
+    "state_code": "20",
+    "district_code": "326",
+    "latitude": 24.31305,
+    "longitude": 87.275713
+  },
+  {
+    "id": 230,
+    "objectid": 230,
+    "district": "East Singhbum",
+    "state": "Jharkhand",
+    "state_code": "20",
+    "district_code": "327",
+    "latitude": 22.61983,
+    "longitude": 86.393068
+  },
+  {
+    "id": 231,
+    "objectid": 231,
+    "district": "Garhwa",
+    "state": "Jharkhand",
+    "state_code": "20",
+    "district_code": "328",
+    "latitude": 24.059123,
+    "longitude": 83.649853
+  },
+  {
+    "id": 232,
+    "objectid": 232,
+    "district": "Giridih",
+    "state": "Jharkhand",
+    "state_code": "20",
+    "district_code": "329",
+    "latitude": 24.328785,
+    "longitude": 86.158105
+  },
+  {
+    "id": 233,
+    "objectid": 233,
+    "district": "Godda",
+    "state": "Jharkhand",
+    "state_code": "20",
+    "district_code": "330",
+    "latitude": 24.868573,
+    "longitude": 87.308543
+  },
+  {
+    "id": 234,
+    "objectid": 234,
+    "district": "Gumla",
+    "state": "Jharkhand",
+    "state_code": "20",
+    "district_code": "331",
+    "latitude": 23.161808,
+    "longitude": 84.463261
+  },
+  {
+    "id": 235,
+    "objectid": 235,
+    "district": "Hazaribagh",
+    "state": "Jharkhand",
+    "state_code": "20",
+    "district_code": "332",
+    "latitude": 24.083845,
+    "longitude": 85.494921
+  },
+  {
+    "id": 236,
+    "objectid": 236,
+    "district": "Jamtara",
+    "state": "Jharkhand",
+    "state_code": "20",
+    "district_code": "333",
+    "latitude": 23.982047,
+    "longitude": 86.887935
+  },
+  {
+    "id": 237,
+    "objectid": 237,
+    "district": "Koderma",
+    "state": "Jharkhand",
+    "state_code": "20",
+    "district_code": "334",
+    "latitude": 24.54516,
+    "longitude": 85.696513
+  },
+  {
+    "id": 238,
+    "objectid": 238,
+    "district": "Latehar",
+    "state": "Jharkhand",
+    "state_code": "20",
+    "district_code": "335",
+    "latitude": 23.686661,
+    "longitude": 84.493081
+  },
+  {
+    "id": 239,
+    "objectid": 239,
+    "district": "Lohardaga",
+    "state": "Jharkhand",
+    "state_code": "20",
+    "district_code": "336",
+    "latitude": 23.475935,
+    "longitude": 84.696334
+  },
+  {
+    "id": 240,
+    "objectid": 240,
+    "district": "Pakur",
+    "state": "Jharkhand",
+    "state_code": "20",
+    "district_code": "337",
+    "latitude": 24.532725,
+    "longitude": 87.60682
+  },
+  {
+    "id": 241,
+    "objectid": 241,
+    "district": "Palamu",
+    "state": "Jharkhand",
+    "state_code": "20",
+    "district_code": "338",
+    "latitude": 24.213297,
+    "longitude": 84.175711
+  },
+  {
+    "id": 242,
+    "objectid": 242,
+    "district": "Ranchi",
+    "state": "Jharkhand",
+    "state_code": "20",
+    "district_code": "339",
+    "latitude": 23.302589,
+    "longitude": 85.375775
+  },
+  {
+    "id": 243,
+    "objectid": 243,
+    "district": "Sahebganj",
+    "state": "Jharkhand",
+    "state_code": "20",
+    "district_code": "340",
+    "latitude": 25.031942,
+    "longitude": 87.699506
+  },
+  {
+    "id": 244,
+    "objectid": 244,
+    "district": "Saraikela Kharsawan",
+    "state": "Jharkhand",
+    "state_code": "20",
+    "district_code": "341",
+    "latitude": 22.82513,
+    "longitude": 85.906452
+  },
+  {
+    "id": 245,
+    "objectid": 245,
+    "district": "Simdega",
+    "state": "Jharkhand",
+    "state_code": "20",
+    "district_code": "342",
+    "latitude": 22.584435,
+    "longitude": 84.563551
+  },
+  {
+    "id": 246,
+    "objectid": 246,
+    "district": "West Singhbhum",
+    "state": "Jharkhand",
+    "state_code": "20",
+    "district_code": "343",
+    "latitude": 22.431258,
+    "longitude": 85.540167
+  },
+  {
+    "id": 247,
+    "objectid": 247,
+    "district": "Khunti",
+    "state": "Jharkhand",
+    "state_code": "20",
+    "district_code": "606",
+    "latitude": 22.923235,
+    "longitude": 85.292211
+  },
+  {
+    "id": 248,
+    "objectid": 248,
+    "district": "Ramgarh",
+    "state": "Jharkhand",
+    "state_code": "20",
+    "district_code": "607",
+    "latitude": 23.700544,
+    "longitude": 85.519957
+  },
+  {
+    "id": 249,
+    "objectid": 249,
+    "district": "Anantnag",
+    "state": "Jammu & Kashmir",
+    "state_code": "01",
+    "district_code": "001",
+    "latitude": 33.80795,
+    "longitude": 75.253891
+  },
+  {
+    "id": 250,
+    "objectid": 250,
+    "district": "Budgam",
+    "state": "Jammu & Kashmir",
+    "state_code": "01",
+    "district_code": "002",
+    "latitude": 33.905789,
+    "longitude": 74.624141
+  },
+  {
+    "id": 251,
+    "objectid": 251,
+    "district": "Baramulla",
+    "state": "Jammu & Kashmir",
+    "state_code": "01",
+    "district_code": "003",
+    "latitude": 34.164955,
+    "longitude": 74.286321
+  },
+  {
+    "id": 252,
+    "objectid": 252,
+    "district": "Doda",
+    "state": "Jammu & Kashmir",
+    "state_code": "01",
+    "district_code": "004",
+    "latitude": 33.136283,
+    "longitude": 75.598834
+  },
+  {
+    "id": 253,
+    "objectid": 253,
+    "district": "Jammu",
+    "state": "Jammu & Kashmir",
+    "state_code": "01",
+    "district_code": "005",
+    "latitude": 32.77528,
+    "longitude": 74.917451
+  },
+  {
+    "id": 254,
+    "objectid": 254,
+    "district": "Kathua",
+    "state": "Jammu & Kashmir",
+    "state_code": "01",
+    "district_code": "007",
+    "latitude": 32.582091,
+    "longitude": 75.601087
+  },
+  {
+    "id": 255,
+    "objectid": 255,
+    "district": "Kupwara",
+    "state": "Jammu & Kashmir",
+    "state_code": "01",
+    "district_code": "008",
+    "latitude": 34.521038,
+    "longitude": 74.213325
+  },
+  {
+    "id": 256,
+    "objectid": 256,
+    "district": "Poonch",
+    "state": "Jammu & Kashmir",
+    "state_code": "01",
+    "district_code": "010",
+    "latitude": 33.776517,
+    "longitude": 74.022393
+  },
+  {
+    "id": 257,
+    "objectid": 257,
+    "district": "Pulwama",
+    "state": "Jammu & Kashmir",
+    "state_code": "01",
+    "district_code": "011",
+    "latitude": 33.943188,
+    "longitude": 75.035626
+  },
+  {
+    "id": 258,
+    "objectid": 258,
+    "district": "Rajouri",
+    "state": "Jammu & Kashmir",
+    "state_code": "01",
+    "district_code": "012",
+    "latitude": 33.266001,
+    "longitude": 74.332222
+  },
+  {
+    "id": 259,
+    "objectid": 259,
+    "district": "Srinagar",
+    "state": "Jammu & Kashmir",
+    "state_code": "01",
+    "district_code": "013",
+    "latitude": 34.115094,
+    "longitude": 74.789746
+  },
+  {
+    "id": 260,
+    "objectid": 260,
+    "district": "Udhampur",
+    "state": "Jammu & Kashmir",
+    "state_code": "01",
+    "district_code": "014",
+    "latitude": 32.913836,
+    "longitude": 75.33105
+  },
+  {
+    "id": 261,
+    "objectid": 261,
+    "district": "Kishtwar",
+    "state": "Jammu & Kashmir",
+    "state_code": "01",
+    "district_code": "620",
+    "latitude": 33.615996,
+    "longitude": 75.88181
+  },
+  {
+    "id": 262,
+    "objectid": 262,
+    "district": "Ramban",
+    "state": "Jammu & Kashmir",
+    "state_code": "01",
+    "district_code": "621",
+    "latitude": 33.312702,
+    "longitude": 75.196003
+  },
+  {
+    "id": 263,
+    "objectid": 263,
+    "district": "Kulgam",
+    "state": "Jammu & Kashmir",
+    "state_code": "01",
+    "district_code": "622",
+    "latitude": 33.6169,
+    "longitude": 74.818508
+  },
+  {
+    "id": 264,
+    "objectid": 264,
+    "district": "Bandipora",
+    "state": "Jammu & Kashmir",
+    "state_code": "01",
+    "district_code": "623",
+    "latitude": 34.451368,
+    "longitude": 74.704453
+  },
+  {
+    "id": 265,
+    "objectid": 265,
+    "district": "Samba",
+    "state": "Jammu & Kashmir",
+    "state_code": "01",
+    "district_code": "624",
+    "latitude": 32.577502,
+    "longitude": 75.144877
+  },
+  {
+    "id": 266,
+    "objectid": 266,
+    "district": "Shopian",
+    "state": "Jammu & Kashmir",
+    "state_code": "01",
+    "district_code": "625",
+    "latitude": 33.721405,
+    "longitude": 74.76746
+  },
+  {
+    "id": 267,
+    "objectid": 267,
+    "district": "Ganderbal",
+    "state": "Jammu & Kashmir",
+    "state_code": "01",
+    "district_code": "626",
+    "latitude": 34.25855,
+    "longitude": 75.07852
+  },
+  {
+    "id": 268,
+    "objectid": 268,
+    "district": "Reasi",
+    "state": "Jammu & Kashmir",
+    "state_code": "01",
+    "district_code": "627",
+    "latitude": 33.207892,
+    "longitude": 74.85512
+  },
+  {
+    "id": 269,
+    "objectid": 269,
+    "district": "Bagalkote",
+    "state": "Karnataka",
+    "state_code": "29",
+    "district_code": "524",
+    "latitude": 16.289435,
+    "longitude": 75.561605
+  },
+  {
+    "id": 270,
+    "objectid": 270,
+    "district": "Bengaluru Urban",
+    "state": "Karnataka",
+    "state_code": "29",
+    "district_code": "525",
+    "latitude": 12.944593,
+    "longitude": 77.553464
+  },
+  {
+    "id": 271,
+    "objectid": 271,
+    "district": "Bengaluru Rural",
+    "state": "Karnataka",
+    "state_code": "29",
+    "district_code": "526",
+    "latitude": 13.177896,
+    "longitude": 77.339781
+  },
+  {
+    "id": 272,
+    "objectid": 272,
+    "district": "Belagavi",
+    "state": "Karnataka",
+    "state_code": "29",
+    "district_code": "527",
+    "latitude": 16.157969,
+    "longitude": 74.887712
+  },
+  {
+    "id": 273,
+    "objectid": 273,
+    "district": "Ballari",
+    "state": "Karnataka",
+    "state_code": "29",
+    "district_code": "528",
+    "latitude": 15.194933,
+    "longitude": 76.631247
+  },
+  {
+    "id": 274,
+    "objectid": 274,
+    "district": "Bidar",
+    "state": "Karnataka",
+    "state_code": "29",
+    "district_code": "529",
+    "latitude": 18.014608,
+    "longitude": 77.244923
+  },
+  {
+    "id": 275,
+    "objectid": 275,
+    "district": "Vijayapura",
+    "state": "Karnataka",
+    "state_code": "29",
+    "district_code": "530",
+    "latitude": 16.811451,
+    "longitude": 75.866933
+  },
+  {
+    "id": 276,
+    "objectid": 276,
+    "district": "Chamarajanagara",
+    "state": "Karnataka",
+    "state_code": "29",
+    "district_code": "531",
+    "latitude": 11.95538,
+    "longitude": 77.120127
+  },
+  {
+    "id": 277,
+    "objectid": 277,
+    "district": "Chikkamagaluru",
+    "state": "Karnataka",
+    "state_code": "29",
+    "district_code": "532",
+    "latitude": 13.401246,
+    "longitude": 75.632929
+  },
+  {
+    "id": 278,
+    "objectid": 278,
+    "district": "Chitradurga",
+    "state": "Karnataka",
+    "state_code": "29",
+    "district_code": "533",
+    "latitude": 14.30528,
+    "longitude": 76.523887
+  },
+  {
+    "id": 279,
+    "objectid": 279,
+    "district": "Dakshina Kannada",
+    "state": "Karnataka",
+    "state_code": "29",
+    "district_code": "534",
+    "latitude": 12.816396,
+    "longitude": 75.229487
+  },
+  {
+    "id": 280,
+    "objectid": 280,
+    "district": "Davangere",
+    "state": "Karnataka",
+    "state_code": "29",
+    "district_code": "535",
+    "latitude": 14.366248,
+    "longitude": 75.887359
+  },
+  {
+    "id": 281,
+    "objectid": 281,
+    "district": "Dharwad",
+    "state": "Karnataka",
+    "state_code": "29",
+    "district_code": "536",
+    "latitude": 15.366821,
+    "longitude": 75.134473
+  },
+  {
+    "id": 282,
+    "objectid": 282,
+    "district": "Gadag",
+    "state": "Karnataka",
+    "state_code": "29",
+    "district_code": "537",
+    "latitude": 15.417399,
+    "longitude": 75.681158
+  },
+  {
+    "id": 283,
+    "objectid": 283,
+    "district": "Kalaburagi",
+    "state": "Karnataka",
+    "state_code": "29",
+    "district_code": "538",
+    "latitude": 17.245884,
+    "longitude": 76.788575
+  },
+  {
+    "id": 284,
+    "objectid": 284,
+    "district": "Hassan",
+    "state": "Karnataka",
+    "state_code": "29",
+    "district_code": "539",
+    "latitude": 13.026791,
+    "longitude": 76.121311
+  },
+  {
+    "id": 285,
+    "objectid": 285,
+    "district": "Haveri",
+    "state": "Karnataka",
+    "state_code": "29",
+    "district_code": "540",
+    "latitude": 14.718447,
+    "longitude": 75.367186
+  },
+  {
+    "id": 286,
+    "objectid": 286,
+    "district": "Kodagu",
+    "state": "Karnataka",
+    "state_code": "29",
+    "district_code": "541",
+    "latitude": 12.374744,
+    "longitude": 75.676915
+  },
+  {
+    "id": 287,
+    "objectid": 287,
+    "district": "Kolar",
+    "state": "Karnataka",
+    "state_code": "29",
+    "district_code": "542",
+    "latitude": 13.179719,
+    "longitude": 78.265363
+  },
+  {
+    "id": 288,
+    "objectid": 288,
+    "district": "Koppal",
+    "state": "Karnataka",
+    "state_code": "29",
+    "district_code": "543",
+    "latitude": 15.581949,
+    "longitude": 76.282824
+  },
+  {
+    "id": 289,
+    "objectid": 289,
+    "district": "Mandya",
+    "state": "Karnataka",
+    "state_code": "29",
+    "district_code": "544",
+    "latitude": 12.633486,
+    "longitude": 76.731702
+  },
+  {
+    "id": 290,
+    "objectid": 290,
+    "district": "Mysuru",
+    "state": "Karnataka",
+    "state_code": "29",
+    "district_code": "545",
+    "latitude": 12.203523,
+    "longitude": 76.632408
+  },
+  {
+    "id": 291,
+    "objectid": 291,
+    "district": "Raichur",
+    "state": "Karnataka",
+    "state_code": "29",
+    "district_code": "546",
+    "latitude": 16.054602,
+    "longitude": 76.903542
+  },
+  {
+    "id": 292,
+    "objectid": 292,
+    "district": "Shivamogga",
+    "state": "Karnataka",
+    "state_code": "29",
+    "district_code": "547",
+    "latitude": 14.056038,
+    "longitude": 75.108569
+  },
+  {
+    "id": 293,
+    "objectid": 293,
+    "district": "Tumakuru",
+    "state": "Karnataka",
+    "state_code": "29",
+    "district_code": "548",
+    "latitude": 13.415195,
+    "longitude": 76.87984
+  },
+  {
+    "id": 294,
+    "objectid": 294,
+    "district": "Udupi",
+    "state": "Karnataka",
+    "state_code": "29",
+    "district_code": "549",
+    "latitude": 13.531703,
+    "longitude": 74.866371
+  },
+  {
+    "id": 295,
+    "objectid": 295,
+    "district": "Uttara Kannada",
+    "state": "Karnataka",
+    "state_code": "29",
+    "district_code": "550",
+    "latitude": 14.732703,
+    "longitude": 74.654714
+  },
+  {
+    "id": 296,
+    "objectid": 296,
+    "district": "Chikkaballapura",
+    "state": "Karnataka",
+    "state_code": "29",
+    "district_code": "630",
+    "latitude": 13.587756,
+    "longitude": 77.78568
+  },
+  {
+    "id": 297,
+    "objectid": 297,
+    "district": "Ramanagara",
+    "state": "Karnataka",
+    "state_code": "29",
+    "district_code": "631",
+    "latitude": 12.71988,
+    "longitude": 77.316882
+  },
+  {
+    "id": 298,
+    "objectid": 298,
+    "district": "Yadgir",
+    "state": "Karnataka",
+    "state_code": "29",
+    "district_code": "635",
+    "latitude": 16.579496,
+    "longitude": 76.944004
+  },
+  {
+    "id": 299,
+    "objectid": 299,
+    "district": "Alappuzha",
+    "state": "Kerala",
+    "state_code": "32",
+    "district_code": "554",
+    "latitude": 9.499801,
+    "longitude": 76.407901
+  },
+  {
+    "id": 300,
+    "objectid": 300,
+    "district": "Ernakulam",
+    "state": "Kerala",
+    "state_code": "32",
+    "district_code": "555",
+    "latitude": 10.047356,
+    "longitude": 76.495592
+  },
+  {
+    "id": 301,
+    "objectid": 301,
+    "district": "Idukki",
+    "state": "Kerala",
+    "state_code": "32",
+    "district_code": "556",
+    "latitude": 9.810844,
+    "longitude": 77.011351
+  },
+  {
+    "id": 302,
+    "objectid": 302,
+    "district": "Kannur",
+    "state": "Kerala",
+    "state_code": "32",
+    "district_code": "557",
+    "latitude": 11.985945,
+    "longitude": 75.548932
+  },
+  {
+    "id": 303,
+    "objectid": 303,
+    "district": "Kasaragod",
+    "state": "Kerala",
+    "state_code": "32",
+    "district_code": "558",
+    "latitude": 12.423493,
+    "longitude": 75.191536
+  },
+  {
+    "id": 304,
+    "objectid": 304,
+    "district": "Kollam",
+    "state": "Kerala",
+    "state_code": "32",
+    "district_code": "559",
+    "latitude": 8.964549,
+    "longitude": 76.85435
+  },
+  {
+    "id": 305,
+    "objectid": 305,
+    "district": "Kottayam",
+    "state": "Kerala",
+    "state_code": "32",
+    "district_code": "560",
+    "latitude": 9.630825,
+    "longitude": 76.659831
+  },
+  {
+    "id": 306,
+    "objectid": 306,
+    "district": "Kozhikode",
+    "state": "Kerala",
+    "state_code": "32",
+    "district_code": "561",
+    "latitude": 11.467271,
+    "longitude": 75.893205
+  },
+  {
+    "id": 307,
+    "objectid": 307,
+    "district": "Malappuram",
+    "state": "Kerala",
+    "state_code": "32",
+    "district_code": "562",
+    "latitude": 11.106895,
+    "longitude": 76.117565
+  },
+  {
+    "id": 308,
+    "objectid": 308,
+    "district": "Palakkad",
+    "state": "Kerala",
+    "state_code": "32",
+    "district_code": "563",
+    "latitude": 10.782643,
+    "longitude": 76.566535
+  },
+  {
+    "id": 309,
+    "objectid": 309,
+    "district": "Pathanamthitta",
+    "state": "Kerala",
+    "state_code": "32",
+    "district_code": "564",
+    "latitude": 9.277915,
+    "longitude": 76.95732
+  },
+  {
+    "id": 310,
+    "objectid": 310,
+    "district": "Thiruvananthapuram",
+    "state": "Kerala",
+    "state_code": "32",
+    "district_code": "565",
+    "latitude": 8.578933,
+    "longitude": 77.049846
+  },
+  {
+    "id": 311,
+    "objectid": 311,
+    "district": "Thrissur",
+    "state": "Kerala",
+    "state_code": "32",
+    "district_code": "566",
+    "latitude": 10.478553,
+    "longitude": 76.272218
+  },
+  {
+    "id": 312,
+    "objectid": 312,
+    "district": "Wayanad",
+    "state": "Kerala",
+    "state_code": "32",
+    "district_code": "567",
+    "latitude": 11.714728,
+    "longitude": 76.135021
+  },
+  {
+    "id": 313,
+    "objectid": 313,
+    "district": "Lakshadweep District",
+    "state": "Lakshadweep",
+    "state_code": "31",
+    "district_code": "553",
+    "latitude": 11.275996,
+    "longitude": 74.044188
+  },
+  {
+    "id": 314,
+    "objectid": 314,
+    "district": "Kargil",
+    "state": "Ladakh",
+    "state_code": "37",
+    "district_code": "006",
+    "latitude": 33.801159,
+    "longitude": 76.45371
+  },
+  {
+    "id": 315,
+    "objectid": 315,
+    "district": "Leh Ladakh",
+    "state": "Ladakh",
+    "state_code": "37",
+    "district_code": "009",
+    "latitude": 34.755047,
+    "longitude": 78.244549
+  },
+  {
+    "id": 316,
+    "objectid": 316,
+    "district": "Ahmednagar",
+    "state": "Maharashtra",
+    "state_code": "27",
+    "district_code": "466",
+    "latitude": 19.168094,
+    "longitude": 74.830921
+  },
+  {
+    "id": 317,
+    "objectid": 317,
+    "district": "Akola",
+    "state": "Maharashtra",
+    "state_code": "27",
+    "district_code": "467",
+    "latitude": 20.765715,
+    "longitude": 77.190653
+  },
+  {
+    "id": 318,
+    "objectid": 318,
+    "district": "Amravati",
+    "state": "Maharashtra",
+    "state_code": "27",
+    "district_code": "468",
+    "latitude": 21.154465,
+    "longitude": 77.638162
+  },
+  {
+    "id": 319,
+    "objectid": 319,
+    "district": "Aurangabad",
+    "state": "Maharashtra",
+    "state_code": "27",
+    "district_code": "469",
+    "latitude": 20.008402,
+    "longitude": 75.137216
+  },
+  {
+    "id": 320,
+    "objectid": 320,
+    "district": "Beed",
+    "state": "Maharashtra",
+    "state_code": "27",
+    "district_code": "470",
+    "latitude": 18.985801,
+    "longitude": 75.689498
+  },
+  {
+    "id": 321,
+    "objectid": 321,
+    "district": "Bhandara",
+    "state": "Maharashtra",
+    "state_code": "27",
+    "district_code": "471",
+    "latitude": 21.122748,
+    "longitude": 79.792555
+  },
+  {
+    "id": 322,
+    "objectid": 322,
+    "district": "Buldhana",
+    "state": "Maharashtra",
+    "state_code": "27",
+    "district_code": "472",
+    "latitude": 20.557511,
+    "longitude": 76.397979
+  },
+  {
+    "id": 323,
+    "objectid": 323,
+    "district": "Chandrapur",
+    "state": "Maharashtra",
+    "state_code": "27",
+    "district_code": "473",
+    "latitude": 20.096751,
+    "longitude": 79.50436
+  },
+  {
+    "id": 324,
+    "objectid": 324,
+    "district": "Dhule",
+    "state": "Maharashtra",
+    "state_code": "27",
+    "district_code": "474",
+    "latitude": 21.116026,
+    "longitude": 74.426023
+  },
+  {
+    "id": 325,
+    "objectid": 325,
+    "district": "Gadchiroli",
+    "state": "Maharashtra",
+    "state_code": "27",
+    "district_code": "475",
+    "latitude": 19.757154,
+    "longitude": 80.163368
+  },
+  {
+    "id": 326,
+    "objectid": 326,
+    "district": "Gondia",
+    "state": "Maharashtra",
+    "state_code": "27",
+    "district_code": "476",
+    "latitude": 21.145428,
+    "longitude": 80.268319
+  },
+  {
+    "id": 327,
+    "objectid": 327,
+    "district": "Hingoli",
+    "state": "Maharashtra",
+    "state_code": "27",
+    "district_code": "477",
+    "latitude": 19.624395,
+    "longitude": 77.192984
+  },
+  {
+    "id": 328,
+    "objectid": 328,
+    "district": "Jalgaon",
+    "state": "Maharashtra",
+    "state_code": "27",
+    "district_code": "478",
+    "latitude": 20.856821,
+    "longitude": 75.53862
+  },
+  {
+    "id": 329,
+    "objectid": 329,
+    "district": "Jalna",
+    "state": "Maharashtra",
+    "state_code": "27",
+    "district_code": "479",
+    "latitude": 19.912698,
+    "longitude": 75.857178
+  },
+  {
+    "id": 330,
+    "objectid": 330,
+    "district": "Kolhapur",
+    "state": "Maharashtra",
+    "state_code": "27",
+    "district_code": "480",
+    "latitude": 16.463895,
+    "longitude": 74.087752
+  },
+  {
+    "id": 331,
+    "objectid": 331,
+    "district": "Latur",
+    "state": "Maharashtra",
+    "state_code": "27",
+    "district_code": "481",
+    "latitude": 18.351876,
+    "longitude": 76.755215
+  },
+  {
+    "id": 332,
+    "objectid": 332,
+    "district": "Mumbai Suburban",
+    "state": "Maharashtra",
+    "state_code": "27",
+    "district_code": "483",
+    "latitude": 19.129488,
+    "longitude": 72.895175
+  },
+  {
+    "id": 333,
+    "objectid": 333,
+    "district": "Nagpur",
+    "state": "Maharashtra",
+    "state_code": "27",
+    "district_code": "484",
+    "latitude": 21.151147,
+    "longitude": 79.016926
+  },
+  {
+    "id": 334,
+    "objectid": 334,
+    "district": "Nanded",
+    "state": "Maharashtra",
+    "state_code": "27",
+    "district_code": "485",
+    "latitude": 19.088877,
+    "longitude": 77.479907
+  },
+  {
+    "id": 335,
+    "objectid": 335,
+    "district": "Nandurbar",
+    "state": "Maharashtra",
+    "state_code": "27",
+    "district_code": "486",
+    "latitude": 21.532921,
+    "longitude": 74.540103
+  },
+  {
+    "id": 336,
+    "objectid": 336,
+    "district": "Nashik",
+    "state": "Maharashtra",
+    "state_code": "27",
+    "district_code": "487",
+    "latitude": 20.235578,
+    "longitude": 74.176732
+  },
+  {
+    "id": 337,
+    "objectid": 337,
+    "district": "Osmanabad",
+    "state": "Maharashtra",
+    "state_code": "27",
+    "district_code": "488",
+    "latitude": 18.172567,
+    "longitude": 76.118017
+  },
+  {
+    "id": 338,
+    "objectid": 338,
+    "district": "Parbhani",
+    "state": "Maharashtra",
+    "state_code": "27",
+    "district_code": "489",
+    "latitude": 19.287048,
+    "longitude": 76.622668
+  },
+  {
+    "id": 339,
+    "objectid": 339,
+    "district": "Pune",
+    "state": "Maharashtra",
+    "state_code": "27",
+    "district_code": "490",
+    "latitude": 18.625661,
+    "longitude": 73.903176
+  },
+  {
+    "id": 340,
+    "objectid": 340,
+    "district": "Raigad",
+    "state": "Maharashtra",
+    "state_code": "27",
+    "district_code": "491",
+    "latitude": 18.480054,
+    "longitude": 73.134142
+  },
+  {
+    "id": 341,
+    "objectid": 341,
+    "district": "Ratnagiri",
+    "state": "Maharashtra",
+    "state_code": "27",
+    "district_code": "492",
+    "latitude": 17.285595,
+    "longitude": 73.440103
+  },
+  {
+    "id": 342,
+    "objectid": 342,
+    "district": "Sangli",
+    "state": "Maharashtra",
+    "state_code": "27",
+    "district_code": "493",
+    "latitude": 17.163542,
+    "longitude": 74.57619
+  },
+  {
+    "id": 343,
+    "objectid": 343,
+    "district": "Satara",
+    "state": "Maharashtra",
+    "state_code": "27",
+    "district_code": "494",
+    "latitude": 17.649606,
+    "longitude": 74.2995
+  },
+  {
+    "id": 344,
+    "objectid": 344,
+    "district": "Sindhudurg",
+    "state": "Maharashtra",
+    "state_code": "27",
+    "district_code": "495",
+    "latitude": 16.12498,
+    "longitude": 73.653521
+  },
+  {
+    "id": 345,
+    "objectid": 345,
+    "district": "Solapur",
+    "state": "Maharashtra",
+    "state_code": "27",
+    "district_code": "496",
+    "latitude": 17.849828,
+    "longitude": 75.275632
+  },
+  {
+    "id": 346,
+    "objectid": 346,
+    "district": "Thane",
+    "state": "Maharashtra",
+    "state_code": "27",
+    "district_code": "497",
+    "latitude": 19.365957,
+    "longitude": 73.362207
+  },
+  {
+    "id": 347,
+    "objectid": 347,
+    "district": "Wardha",
+    "state": "Maharashtra",
+    "state_code": "27",
+    "district_code": "498",
+    "latitude": 20.828343,
+    "longitude": 78.593701
+  },
+  {
+    "id": 348,
+    "objectid": 348,
+    "district": "Washim",
+    "state": "Maharashtra",
+    "state_code": "27",
+    "district_code": "499",
+    "latitude": 20.289759,
+    "longitude": 77.237868
+  },
+  {
+    "id": 349,
+    "objectid": 349,
+    "district": "Yavatmal",
+    "state": "Maharashtra",
+    "state_code": "27",
+    "district_code": "500",
+    "latitude": 20.067839,
+    "longitude": 78.340755
+  },
+  {
+    "id": 350,
+    "objectid": 350,
+    "district": "Palghar",
+    "state": "Maharashtra",
+    "state_code": "27",
+    "district_code": "665",
+    "latitude": 19.76521,
+    "longitude": 73.059865
+  },
+  {
+    "id": 351,
+    "objectid": 351,
+    "district": "East Garo Hills",
+    "state": "Meghalaya",
+    "state_code": "17",
+    "district_code": "273",
+    "latitude": 25.63663,
+    "longitude": 90.642214
+  },
+  {
+    "id": 352,
+    "objectid": 352,
+    "district": "East Khasi Hills",
+    "state": "Meghalaya",
+    "state_code": "17",
+    "district_code": "274",
+    "latitude": 25.403773,
+    "longitude": 91.830806
+  },
+  {
+    "id": 353,
+    "objectid": 353,
+    "district": "West Jaintia Hills",
+    "state": "Meghalaya",
+    "state_code": "17",
+    "district_code": "275",
+    "latitude": 25.444616,
+    "longitude": 92.179276
+  },
+  {
+    "id": 354,
+    "objectid": 354,
+    "district": "Ri Bhoi",
+    "state": "Meghalaya",
+    "state_code": "17",
+    "district_code": "276",
+    "latitude": 25.857609,
+    "longitude": 91.847305
+  },
+  {
+    "id": 355,
+    "objectid": 355,
+    "district": "South Garo Hills",
+    "state": "Meghalaya",
+    "state_code": "17",
+    "district_code": "277",
+    "latitude": 25.351468,
+    "longitude": 90.578691
+  },
+  {
+    "id": 356,
+    "objectid": 356,
+    "district": "West Garo Hills",
+    "state": "Meghalaya",
+    "state_code": "17",
+    "district_code": "278",
+    "latitude": 25.61543,
+    "longitude": 90.184601
+  },
+  {
+    "id": 357,
+    "objectid": 357,
+    "district": "West Khasi Hills",
+    "state": "Meghalaya",
+    "state_code": "17",
+    "district_code": "279",
+    "latitude": 25.564369,
+    "longitude": 91.280654
+  },
+  {
+    "id": 358,
+    "objectid": 358,
+    "district": "North Garo Hills",
+    "state": "Meghalaya",
+    "state_code": "17",
+    "district_code": "656",
+    "latitude": 25.869998,
+    "longitude": 90.713494
+  },
+  {
+    "id": 359,
+    "objectid": 359,
+    "district": "East Jaintia Hills",
+    "state": "Meghalaya",
+    "state_code": "17",
+    "district_code": "657",
+    "latitude": 25.250897,
+    "longitude": 92.492011
+  },
+  {
+    "id": 360,
+    "objectid": 360,
+    "district": "South West Khasi Hills",
+    "state": "Meghalaya",
+    "state_code": "17",
+    "district_code": "658",
+    "latitude": 25.327701,
+    "longitude": 91.323171
+  },
+  {
+    "id": 361,
+    "objectid": 361,
+    "district": "South West Garo Hills",
+    "state": "Meghalaya",
+    "state_code": "17",
+    "district_code": "663",
+    "latitude": 25.441172,
+    "longitude": 89.972174
+  },
+  {
+    "id": 365,
+    "objectid": 365,
+    "district": "Imphal East",
+    "state": "Manipur",
+    "state_code": "14",
+    "district_code": "255",
+    "latitude": 24.877443,
+    "longitude": 94.021353
+  },
+  {
+    "id": 366,
+    "objectid": 366,
+    "district": "Imphal West",
+    "state": "Manipur",
+    "state_code": "14",
+    "district_code": "256",
+    "latitude": 24.764457,
+    "longitude": 93.863216
+  },
+  {
+    "id": 436,
+    "objectid": 436,
+    "district": "Saiha",
+    "state": "Mizoram",
+    "state_code": "15",
+    "district_code": "267",
+    "latitude": 22.281043,
+    "longitude": 93.01684
+  },
+  {
+    "id": 437,
+    "objectid": 437,
+    "district": "Serchhip",
+    "state": "Mizoram",
+    "state_code": "15",
+    "district_code": "268",
+    "latitude": 23.30642,
+    "longitude": 92.844484
+  },
+  {
+    "id": 438,
+    "objectid": 438,
+    "district": "Dimapur",
+    "state": "Nagaland",
+    "state_code": "13",
+    "district_code": "244",
+    "latitude": 25.812975,
+    "longitude": 93.905516
+  },
+  {
+    "id": 439,
+    "objectid": 439,
+    "district": "Kohima",
+    "state": "Nagaland",
+    "state_code": "13",
+    "district_code": "245",
+    "latitude": 25.775118,
+    "longitude": 94.126415
+  },
+  {
+    "id": 440,
+    "objectid": 440,
+    "district": "Mokokchung",
+    "state": "Nagaland",
+    "state_code": "13",
+    "district_code": "246",
+    "latitude": 26.481293,
+    "longitude": 94.524912
+  },
+  {
+    "id": 441,
+    "objectid": 441,
+    "district": "Mon",
+    "state": "Nagaland",
+    "state_code": "13",
+    "district_code": "247",
+    "latitude": 26.669622,
+    "longitude": 94.999717
+  },
+  {
+    "id": 442,
+    "objectid": 442,
+    "district": "Phek",
+    "state": "Nagaland",
+    "state_code": "13",
+    "district_code": "248",
+    "latitude": 25.666135,
+    "longitude": 94.378601
+  },
+  {
+    "id": 362,
+    "objectid": 362,
+    "district": "Bishnupur",
+    "state": "Manipur",
+    "state_code": "14",
+    "district_code": "252",
+    "latitude": 24.534561,
+    "longitude": 93.790075
+  },
+  {
+    "id": 363,
+    "objectid": 363,
+    "district": "Chandel",
+    "state": "Manipur",
+    "state_code": "14",
+    "district_code": "253",
+    "latitude": 24.165176,
+    "longitude": 94.013073
+  },
+  {
+    "id": 364,
+    "objectid": 364,
+    "district": "Churachandpur",
+    "state": "Manipur",
+    "state_code": "14",
+    "district_code": "254",
+    "latitude": 24.271673,
+    "longitude": 93.673729
+  },
+  {
+    "id": 367,
+    "objectid": 367,
+    "district": "Senapati",
+    "state": "Manipur",
+    "state_code": "14",
+    "district_code": "257",
+    "latitude": 25.408144,
+    "longitude": 94.101991
+  },
+  {
+    "id": 368,
+    "objectid": 368,
+    "district": "Tamenglong",
+    "state": "Manipur",
+    "state_code": "14",
+    "district_code": "258",
+    "latitude": 25.059001,
+    "longitude": 93.550969
+  },
+  {
+    "id": 374,
+    "objectid": 374,
+    "district": "Noney",
+    "state": "Manipur",
+    "state_code": "14",
+    "district_code": "714",
+    "latitude": 24.654675,
+    "longitude": 93.495245
+  },
+  {
+    "id": 375,
+    "objectid": 375,
+    "district": "Pherzawl",
+    "state": "Manipur",
+    "state_code": "14",
+    "district_code": "715",
+    "latitude": 24.361855,
+    "longitude": 93.254047
+  },
+  {
+    "id": 443,
+    "objectid": 443,
+    "district": "Tuensang",
+    "state": "Nagaland",
+    "state_code": "13",
+    "district_code": "249",
+    "latitude": 26.150311,
+    "longitude": 94.915193
+  },
+  {
+    "id": 369,
+    "objectid": 369,
+    "district": "Thoubal",
+    "state": "Manipur",
+    "state_code": "14",
+    "district_code": "259",
+    "latitude": 24.634055,
+    "longitude": 94.011821
+  },
+  {
+    "id": 370,
+    "objectid": 370,
+    "district": "Ukhrul",
+    "state": "Manipur",
+    "state_code": "14",
+    "district_code": "260",
+    "latitude": 25.300826,
+    "longitude": 94.46892
+  },
+  {
+    "id": 410,
+    "objectid": 410,
+    "district": "Rajgarh",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "422",
+    "latitude": 23.871342,
+    "longitude": 76.779574
+  },
+  {
+    "id": 411,
+    "objectid": 411,
+    "district": "Ratlam",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "423",
+    "latitude": 23.489472,
+    "longitude": 74.921838
+  },
+  {
+    "id": 412,
+    "objectid": 412,
+    "district": "Rewa",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "424",
+    "latitude": 24.753987,
+    "longitude": 81.651204
+  },
+  {
+    "id": 413,
+    "objectid": 413,
+    "district": "Sagar",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "425",
+    "latitude": 23.809472,
+    "longitude": 78.76066
+  },
+  {
+    "id": 414,
+    "objectid": 414,
+    "district": "Satna",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "426",
+    "latitude": 24.576947,
+    "longitude": 80.809829
+  },
+  {
+    "id": 415,
+    "objectid": 415,
+    "district": "Sehore",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "427",
+    "latitude": 23.113261,
+    "longitude": 77.066995
+  },
+  {
+    "id": 416,
+    "objectid": 416,
+    "district": "Seoni",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "428",
+    "latitude": 22.275308,
+    "longitude": 79.721115
+  },
+  {
+    "id": 417,
+    "objectid": 417,
+    "district": "Shahdol",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "429",
+    "latitude": 23.654098,
+    "longitude": 81.43066
+  },
+  {
+    "id": 418,
+    "objectid": 418,
+    "district": "Shajapur",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "430",
+    "latitude": 23.416888,
+    "longitude": 76.610779
+  },
+  {
+    "id": 371,
+    "objectid": 371,
+    "district": "Kakching",
+    "state": "Manipur",
+    "state_code": "14",
+    "district_code": "711",
+    "latitude": 24.395408,
+    "longitude": 93.885999
+  },
+  {
+    "id": 372,
+    "objectid": 372,
+    "district": "Kangpokpi",
+    "state": "Manipur",
+    "state_code": "14",
+    "district_code": "712",
+    "latitude": 24.969174,
+    "longitude": 94.083412
+  },
+  {
+    "id": 373,
+    "objectid": 373,
+    "district": "Jiribam",
+    "state": "Manipur",
+    "state_code": "14",
+    "district_code": "713",
+    "latitude": 24.713755,
+    "longitude": 93.116349
+  },
+  {
+    "id": 419,
+    "objectid": 419,
+    "district": "Sheopur",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "431",
+    "latitude": 25.747918,
+    "longitude": 76.921261
+  },
+  {
+    "id": 420,
+    "objectid": 420,
+    "district": "Shivpuri",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "432",
+    "latitude": 25.373792,
+    "longitude": 77.833676
+  },
+  {
+    "id": 421,
+    "objectid": 421,
+    "district": "Sidhi",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "433",
+    "latitude": 24.215058,
+    "longitude": 81.699886
+  },
+  {
+    "id": 422,
+    "objectid": 422,
+    "district": "Tikamgarh",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "434",
+    "latitude": 24.855751,
+    "longitude": 79.048345
+  },
+  {
+    "id": 423,
+    "objectid": 423,
+    "district": "Ujjain",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "435",
+    "latitude": 23.296469,
+    "longitude": 75.634427
+  },
+  {
+    "id": 424,
+    "objectid": 424,
+    "district": "Umaria",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "436",
+    "latitude": 23.643638,
+    "longitude": 80.940708
+  },
+  {
+    "id": 425,
+    "objectid": 425,
+    "district": "Vidisha",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "437",
+    "latitude": 23.848654,
+    "longitude": 77.831291
+  },
+  {
+    "id": 426,
+    "objectid": 426,
+    "district": "Singrauli",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "638",
+    "latitude": 24.24473,
+    "longitude": 82.386301
+  },
+  {
+    "id": 427,
+    "objectid": 427,
+    "district": "Alirajpur",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "639",
+    "latitude": 22.290461,
+    "longitude": 74.358547
+  },
+  {
+    "id": 428,
+    "objectid": 428,
+    "district": "Agar Malwa",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "667",
+    "latitude": 23.935069,
+    "longitude": 76.145476
+  },
+  {
+    "id": 429,
+    "objectid": 429,
+    "district": "Niwari",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "722",
+    "latitude": 25.30528,
+    "longitude": 78.663159
+  },
+  {
+    "id": 430,
+    "objectid": 430,
+    "district": "Aizawl",
+    "state": "Mizoram",
+    "state_code": "15",
+    "district_code": "261",
+    "latitude": 23.852591,
+    "longitude": 92.969731
+  },
+  {
+    "id": 431,
+    "objectid": 431,
+    "district": "Champhai",
+    "state": "Mizoram",
+    "state_code": "15",
+    "district_code": "262",
+    "latitude": 23.546663,
+    "longitude": 93.223441
+  },
+  {
+    "id": 432,
+    "objectid": 432,
+    "district": "Kolasib",
+    "state": "Mizoram",
+    "state_code": "15",
+    "district_code": "263",
+    "latitude": 24.187153,
+    "longitude": 92.712568
+  },
+  {
+    "id": 433,
+    "objectid": 433,
+    "district": "Lawngtlai",
+    "state": "Mizoram",
+    "state_code": "15",
+    "district_code": "264",
+    "latitude": 22.357167,
+    "longitude": 92.71918
+  },
+  {
+    "id": 434,
+    "objectid": 434,
+    "district": "Lunglei",
+    "state": "Mizoram",
+    "state_code": "15",
+    "district_code": "265",
+    "latitude": 22.94505,
+    "longitude": 92.759097
+  },
+  {
+    "id": 435,
+    "objectid": 435,
+    "district": "Mamit",
+    "state": "Mizoram",
+    "state_code": "15",
+    "district_code": "266",
+    "latitude": 23.753012,
+    "longitude": 92.453103
+  },
+  {
+    "id": 376,
+    "objectid": 376,
+    "district": "Tengnoupal",
+    "state": "Manipur",
+    "state_code": "14",
+    "district_code": "716",
+    "latitude": 24.373679,
+    "longitude": 94.258027
+  },
+  {
+    "id": 381,
+    "objectid": 381,
+    "district": "Barwani",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "393",
+    "latitude": 21.733949,
+    "longitude": 74.892937
+  },
+  {
+    "id": 382,
+    "objectid": 382,
+    "district": "Betul",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "394",
+    "latitude": 21.878393,
+    "longitude": 77.875756
+  },
+  {
+    "id": 383,
+    "objectid": 383,
+    "district": "Bhind",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "395",
+    "latitude": 26.350738,
+    "longitude": 78.698462
+  },
+  {
+    "id": 384,
+    "objectid": 384,
+    "district": "Bhopal",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "396",
+    "latitude": 23.484802,
+    "longitude": 77.394025
+  },
+  {
+    "id": 385,
+    "objectid": 385,
+    "district": "Burhanpur",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "397",
+    "latitude": 21.335753,
+    "longitude": 76.375305
+  },
+  {
+    "id": 386,
+    "objectid": 386,
+    "district": "Chhatarpur",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "398",
+    "latitude": 24.761425,
+    "longitude": 79.679077
+  },
+  {
+    "id": 387,
+    "objectid": 387,
+    "district": "Chhindwara",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "399",
+    "latitude": 22.138449,
+    "longitude": 78.813763
+  },
+  {
+    "id": 388,
+    "objectid": 388,
+    "district": "Damoh",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "400",
+    "latitude": 23.798624,
+    "longitude": 79.541405
+  },
+  {
+    "id": 389,
+    "objectid": 389,
+    "district": "Datia",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "401",
+    "latitude": 25.86409,
+    "longitude": 78.633758
+  },
+  {
+    "id": 390,
+    "objectid": 390,
+    "district": "Dewas",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "402",
+    "latitude": 22.805818,
+    "longitude": 76.294537
+  },
+  {
+    "id": 391,
+    "objectid": 391,
+    "district": "Dhar",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "403",
+    "latitude": 22.590223,
+    "longitude": 75.237942
+  },
+  {
+    "id": 392,
+    "objectid": 392,
+    "district": "Dindori",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "404",
+    "latitude": 22.908488,
+    "longitude": 80.88985
+  },
+  {
+    "id": 393,
+    "objectid": 393,
+    "district": "East Nimar",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "405",
+    "latitude": 21.980651,
+    "longitude": 76.515989
+  },
+  {
+    "id": 394,
+    "objectid": 394,
+    "district": "Guna",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "406",
+    "latitude": 24.499489,
+    "longitude": 77.258294
+  },
+  {
+    "id": 395,
+    "objectid": 395,
+    "district": "Gwalior",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "407",
+    "latitude": 26.028325,
+    "longitude": 78.156765
+  },
+  {
+    "id": 404,
+    "objectid": 404,
+    "district": "Mandsaur",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "416",
+    "latitude": 24.264679,
+    "longitude": 75.377258
+  },
+  {
+    "id": 405,
+    "objectid": 405,
+    "district": "Morena",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "417",
+    "latitude": 26.383405,
+    "longitude": 77.864866
+  },
+  {
+    "id": 406,
+    "objectid": 406,
+    "district": "Narsinghpur",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "418",
+    "latitude": 22.935243,
+    "longitude": 79.087072
+  },
+  {
+    "id": 407,
+    "objectid": 407,
+    "district": "Neemuch",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "419",
+    "latitude": 24.634668,
+    "longitude": 75.199478
+  },
+  {
+    "id": 408,
+    "objectid": 408,
+    "district": "Panna",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "420",
+    "latitude": 24.450144,
+    "longitude": 80.146153
+  },
+  {
+    "id": 409,
+    "objectid": 409,
+    "district": "Raisen",
+    "state": "Madhya Pradesh",
+    "state_code": "23",
+    "district_code": "421",
+    "latitude": 23.266783,
+    "longitude": 78.179434
+  },
+  {
+    "id": 444,
+    "objectid": 444,
+    "district": "Wokha",
+    "state": "Nagaland",
+    "state_code": "13",
+    "district_code": "250",
+    "latitude": 26.248839,
+    "longitude": 94.217802
+  },
+  {
+    "id": 445,
+    "objectid": 445,
+    "district": "Zunheboto",
+    "state": "Nagaland",
+    "state_code": "13",
+    "district_code": "251",
+    "latitude": 26.009863,
+    "longitude": 94.505615
+  },
+  {
+    "id": 446,
+    "objectid": 446,
+    "district": "Peren",
+    "state": "Nagaland",
+    "state_code": "13",
+    "district_code": "613",
+    "latitude": 25.455323,
+    "longitude": 93.587478
+  },
+  {
+    "id": 447,
+    "objectid": 447,
+    "district": "Kiphire",
+    "state": "Nagaland",
+    "state_code": "13",
+    "district_code": "614",
+    "latitude": 25.80754,
+    "longitude": 94.826623
+  },
+  {
+    "id": 448,
+    "objectid": 448,
+    "district": "Longleng",
+    "state": "Nagaland",
+    "state_code": "13",
+    "district_code": "615",
+    "latitude": 26.585797,
+    "longitude": 94.806839
+  },
+  {
+    "id": 449,
+    "objectid": 449,
+    "district": "Anugul",
+    "state": "Odisha",
+    "state_code": "21",
+    "district_code": "344",
+    "latitude": 21.106339,
+    "longitude": 84.953694
+  },
+  {
+    "id": 450,
+    "objectid": 450,
+    "district": "Balangir",
+    "state": "Odisha",
+    "state_code": "21",
+    "district_code": "345",
+    "latitude": 20.608454,
+    "longitude": 83.166497
+  },
+  {
+    "id": 451,
+    "objectid": 451,
+    "district": "Baleshwar",
+    "state": "Odisha",
+    "state_code": "21",
+    "district_code": "346",
+    "latitude": 21.521449,
+    "longitude": 86.875143
+  },
+  {
+    "id": 452,
+    "objectid": 452,
+    "district": "Bargarh",
+    "state": "Odisha",
+    "state_code": "21",
+    "district_code": "347",
+    "latitude": 21.222848,
+    "longitude": 83.563706
+  },
+  {
+    "id": 453,
+    "objectid": 453,
+    "district": "Bhadrak",
+    "state": "Odisha",
+    "state_code": "21",
+    "district_code": "348",
+    "latitude": 20.989011,
+    "longitude": 86.600999
+  },
+  {
+    "id": 454,
+    "objectid": 454,
+    "district": "Boudh",
+    "state": "Odisha",
+    "state_code": "21",
+    "district_code": "349",
+    "latitude": 20.649846,
+    "longitude": 84.003117
+  },
+  {
+    "id": 455,
+    "objectid": 455,
+    "district": "Cuttack",
+    "state": "Odisha",
+    "state_code": "21",
+    "district_code": "350",
+    "latitude": 20.393391,
+    "longitude": 85.411387
+  },
+  {
+    "id": 456,
+    "objectid": 456,
+    "district": "Deogarh",
+    "state": "Odisha",
+    "state_code": "21",
+    "district_code": "351",
+    "latitude": 21.448112,
+    "longitude": 84.707117
+  },
+  {
+    "id": 457,
+    "objectid": 457,
+    "district": "Dhenkanal",
+    "state": "Odisha",
+    "state_code": "21",
+    "district_code": "352",
+    "latitude": 20.833494,
+    "longitude": 85.618264
+  },
+  {
+    "id": 458,
+    "objectid": 458,
+    "district": "Gajapati",
+    "state": "Odisha",
+    "state_code": "21",
+    "district_code": "353",
+    "latitude": 19.194506,
+    "longitude": 84.174283
+  },
+  {
+    "id": 459,
+    "objectid": 459,
+    "district": "Ganjam",
+    "state": "Odisha",
+    "state_code": "21",
+    "district_code": "354",
+    "latitude": 19.605651,
+    "longitude": 84.701417
+  },
+  {
+    "id": 460,
+    "objectid": 460,
+    "district": "Jagatsinghapur",
+    "state": "Odisha",
+    "state_code": "21",
+    "district_code": "355",
+    "latitude": 20.174758,
+    "longitude": 86.335567
+  },
+  {
+    "id": 461,
+    "objectid": 461,
+    "district": "Jajapur",
+    "state": "Odisha",
+    "state_code": "21",
+    "district_code": "356",
+    "latitude": 20.876943,
+    "longitude": 86.12111
+  },
+  {
+    "id": 462,
+    "objectid": 462,
+    "district": "Jharsuguda",
+    "state": "Odisha",
+    "state_code": "21",
+    "district_code": "357",
+    "latitude": 21.802465,
+    "longitude": 84.016337
+  },
+  {
+    "id": 463,
+    "objectid": 463,
+    "district": "Kalahandi",
+    "state": "Odisha",
+    "state_code": "21",
+    "district_code": "358",
+    "latitude": 19.828553,
+    "longitude": 83.070647
+  },
+  {
+    "id": 464,
+    "objectid": 464,
+    "district": "Kandhamal",
+    "state": "Odisha",
+    "state_code": "21",
+    "district_code": "359",
+    "latitude": 20.136683,
+    "longitude": 84.080794
+  },
+  {
+    "id": 465,
+    "objectid": 465,
+    "district": "Kendrapara",
+    "state": "Odisha",
+    "state_code": "21",
+    "district_code": "360",
+    "latitude": 20.553135,
+    "longitude": 86.532402
+  },
+  {
+    "id": 466,
+    "objectid": 466,
+    "district": "Kendujhar",
+    "state": "Odisha",
+    "state_code": "21",
+    "district_code": "361",
+    "latitude": 21.592556,
+    "longitude": 85.665465
+  },
+  {
+    "id": 467,
+    "objectid": 467,
+    "district": "Khordha",
+    "state": "Odisha",
+    "state_code": "21",
+    "district_code": "362",
+    "latitude": 20.053612,
+    "longitude": 85.501284
+  },
+  {
+    "id": 468,
+    "objectid": 468,
+    "district": "Koraput",
+    "state": "Odisha",
+    "state_code": "21",
+    "district_code": "363",
+    "latitude": 18.724971,
+    "longitude": 82.591842
+  },
+  {
+    "id": 469,
+    "objectid": 469,
+    "district": "Malkangiri",
+    "state": "Odisha",
+    "state_code": "21",
+    "district_code": "364",
+    "latitude": 18.273676,
+    "longitude": 81.953337
+  },
+  {
+    "id": 470,
+    "objectid": 470,
+    "district": "Mayurbhanj",
+    "state": "Odisha",
+    "state_code": "21",
+    "district_code": "365",
+    "latitude": 21.902041,
+    "longitude": 86.413038
+  },
+  {
+    "id": 471,
+    "objectid": 471,
+    "district": "Nabarangpur",
+    "state": "Odisha",
+    "state_code": "21",
+    "district_code": "366",
+    "latitude": 19.60649,
+    "longitude": 82.297624
+  },
+  {
+    "id": 472,
+    "objectid": 472,
+    "district": "Nayagarh",
+    "state": "Odisha",
+    "state_code": "21",
+    "district_code": "367",
+    "latitude": 20.23427,
+    "longitude": 85.014783
+  },
+  {
+    "id": 473,
+    "objectid": 473,
+    "district": "Nuapada",
+    "state": "Odisha",
+    "state_code": "21",
+    "district_code": "368",
+    "latitude": 20.540432,
+    "longitude": 82.527732
+  },
+  {
+    "id": 474,
+    "objectid": 474,
+    "district": "Puri",
+    "state": "Odisha",
+    "state_code": "21",
+    "district_code": "369",
+    "latitude": 19.829806,
+    "longitude": 85.657159
+  },
+  {
+    "id": 475,
+    "objectid": 475,
+    "district": "Rayagada",
+    "state": "Odisha",
+    "state_code": "21",
+    "district_code": "370",
+    "latitude": 19.44329,
+    "longitude": 83.577662
+  },
+  {
+    "id": 476,
+    "objectid": 476,
+    "district": "Sambalpur",
+    "state": "Odisha",
+    "state_code": "21",
+    "district_code": "371",
+    "latitude": 21.561864,
+    "longitude": 84.153602
+  },
+  {
+    "id": 477,
+    "objectid": 477,
+    "district": "Sonepur",
+    "state": "Odisha",
+    "state_code": "21",
+    "district_code": "372",
+    "latitude": 20.850115,
+    "longitude": 83.846013
+  },
+  {
+    "id": 478,
+    "objectid": 478,
+    "district": "Sundargarh",
+    "state": "Odisha",
+    "state_code": "21",
+    "district_code": "373",
+    "latitude": 22.051062,
+    "longitude": 84.865008
+  },
+  {
+    "id": 479,
+    "objectid": 479,
+    "district": "Amritsar",
+    "state": "Punjab",
+    "state_code": "03",
+    "district_code": "027",
+    "latitude": 31.765411,
+    "longitude": 74.833224
+  },
+  {
+    "id": 480,
+    "objectid": 480,
+    "district": "Bathinda",
+    "state": "Punjab",
+    "state_code": "03",
+    "district_code": "028",
+    "latitude": 30.175684,
+    "longitude": 75.034948
+  },
+  {
+    "id": 481,
+    "objectid": 481,
+    "district": "Faridkot",
+    "state": "Punjab",
+    "state_code": "03",
+    "district_code": "029",
+    "latitude": 30.602562,
+    "longitude": 74.795913
+  },
+  {
+    "id": 482,
+    "objectid": 482,
+    "district": "Fatehgarh Sahib",
+    "state": "Punjab",
+    "state_code": "03",
+    "district_code": "030",
+    "latitude": 30.660721,
+    "longitude": 76.37271
+  },
+  {
+    "id": 483,
+    "objectid": 483,
+    "district": "Ferozepur",
+    "state": "Punjab",
+    "state_code": "03",
+    "district_code": "031",
+    "latitude": 30.944857,
+    "longitude": 74.746704
+  },
+  {
+    "id": 484,
+    "objectid": 484,
+    "district": "Gurdaspur",
+    "state": "Punjab",
+    "state_code": "03",
+    "district_code": "032",
+    "latitude": 31.900241,
+    "longitude": 75.233832
+  },
+  {
+    "id": 485,
+    "objectid": 485,
+    "district": "Hoshiarpur",
+    "state": "Punjab",
+    "state_code": "03",
+    "district_code": "033",
+    "latitude": 31.608921,
+    "longitude": 75.853884
+  },
+  {
+    "id": 486,
+    "objectid": 486,
+    "district": "Jalandhar",
+    "state": "Punjab",
+    "state_code": "03",
+    "district_code": "034",
+    "latitude": 31.291904,
+    "longitude": 75.5692
+  },
+  {
+    "id": 487,
+    "objectid": 487,
+    "district": "Kapurthala",
+    "state": "Punjab",
+    "state_code": "03",
+    "district_code": "035",
+    "latitude": 31.387774,
+    "longitude": 75.304265
+  },
+  {
+    "id": 488,
+    "objectid": 488,
+    "district": "Ludhiana",
+    "state": "Punjab",
+    "state_code": "03",
+    "district_code": "036",
+    "latitude": 30.784622,
+    "longitude": 75.82772
+  },
+  {
+    "id": 489,
+    "objectid": 489,
+    "district": "Mansa",
+    "state": "Punjab",
+    "state_code": "03",
+    "district_code": "037",
+    "latitude": 29.881001,
+    "longitude": 75.488503
+  },
+  {
+    "id": 490,
+    "objectid": 490,
+    "district": "Moga",
+    "state": "Punjab",
+    "state_code": "03",
+    "district_code": "038",
+    "latitude": 30.790585,
+    "longitude": 75.155872
+  },
+  {
+    "id": 491,
+    "objectid": 491,
+    "district": "Sri Muktsar Sahib",
+    "state": "Punjab",
+    "state_code": "03",
+    "district_code": "039",
+    "latitude": 30.284875,
+    "longitude": 74.521226
+  },
+  {
+    "id": 492,
+    "objectid": 492,
+    "district": "Shahid Bhagat Singh Nagar",
+    "state": "Punjab",
+    "state_code": "03",
+    "district_code": "040",
+    "latitude": 31.127931,
+    "longitude": 76.158453
+  },
+  {
+    "id": 493,
+    "objectid": 493,
+    "district": "Patiala",
+    "state": "Punjab",
+    "state_code": "03",
+    "district_code": "041",
+    "latitude": 30.208996,
+    "longitude": 76.342151
+  },
+  {
+    "id": 494,
+    "objectid": 494,
+    "district": "Rupnagar",
+    "state": "Punjab",
+    "state_code": "03",
+    "district_code": "042",
+    "latitude": 31.093868,
+    "longitude": 76.530883
+  },
+  {
+    "id": 495,
+    "objectid": 495,
+    "district": "Sangrur",
+    "state": "Punjab",
+    "state_code": "03",
+    "district_code": "043",
+    "latitude": 30.207307,
+    "longitude": 75.812441
+  },
+  {
+    "id": 496,
+    "objectid": 496,
+    "district": "Barnala",
+    "state": "Punjab",
+    "state_code": "03",
+    "district_code": "605",
+    "latitude": 30.371773,
+    "longitude": 75.503544
+  },
+  {
+    "id": 497,
+    "objectid": 497,
+    "district": "S.A.S Nagar",
+    "state": "Punjab",
+    "state_code": "03",
+    "district_code": "608",
+    "latitude": 30.648342,
+    "longitude": 76.742951
+  },
+  {
+    "id": 498,
+    "objectid": 498,
+    "district": "Tarn Taran",
+    "state": "Punjab",
+    "state_code": "03",
+    "district_code": "609",
+    "latitude": 31.324547,
+    "longitude": 74.841549
+  },
+  {
+    "id": 499,
+    "objectid": 499,
+    "district": "Fazilka",
+    "state": "Punjab",
+    "state_code": "03",
+    "district_code": "651",
+    "latitude": 30.366285,
+    "longitude": 74.095527
+  },
+  {
+    "id": 500,
+    "objectid": 500,
+    "district": "Pathankot",
+    "state": "Punjab",
+    "state_code": "03",
+    "district_code": "662",
+    "latitude": 32.300984,
+    "longitude": 75.659003
+  },
+  {
+    "id": 501,
+    "objectid": 501,
+    "district": "Karaikal",
+    "state": "Puducherry",
+    "state_code": "34",
+    "district_code": "598",
+    "latitude": 10.915447,
+    "longitude": 79.807161
+  },
+  {
+    "id": 502,
+    "objectid": 502,
+    "district": "Mahe",
+    "state": "Puducherry",
+    "state_code": "34",
+    "district_code": "599",
+    "latitude": 11.700807,
+    "longitude": 75.536294
+  },
+  {
+    "id": 505,
+    "objectid": 505,
+    "district": "Ajmer",
+    "state": "Rajasthan",
+    "state_code": "08",
+    "district_code": "086",
+    "latitude": 26.320614,
+    "longitude": 74.697884
+  },
+  {
+    "id": 506,
+    "objectid": 506,
+    "district": "Alwar",
+    "state": "Rajasthan",
+    "state_code": "08",
+    "district_code": "087",
+    "latitude": 27.638714,
+    "longitude": 76.610047
+  },
+  {
+    "id": 507,
+    "objectid": 507,
+    "district": "Banswara",
+    "state": "Rajasthan",
+    "state_code": "08",
+    "district_code": "088",
+    "latitude": 23.491407,
+    "longitude": 74.357783
+  },
+  {
+    "id": 508,
+    "objectid": 508,
+    "district": "Baran",
+    "state": "Rajasthan",
+    "state_code": "08",
+    "district_code": "089",
+    "latitude": 24.91873,
+    "longitude": 76.683556
+  },
+  {
+    "id": 509,
+    "objectid": 509,
+    "district": "Barmer",
+    "state": "Rajasthan",
+    "state_code": "08",
+    "district_code": "090",
+    "latitude": 25.603186,
+    "longitude": 71.682473
+  },
+  {
+    "id": 510,
+    "objectid": 510,
+    "district": "Bharatpur",
+    "state": "Rajasthan",
+    "state_code": "08",
+    "district_code": "091",
+    "latitude": 27.266822,
+    "longitude": 77.370466
+  },
+  {
+    "id": 511,
+    "objectid": 511,
+    "district": "Bhilwara",
+    "state": "Rajasthan",
+    "state_code": "08",
+    "district_code": "092",
+    "latitude": 25.483434,
+    "longitude": 74.69833
+  },
+  {
+    "id": 512,
+    "objectid": 512,
+    "district": "Bikaner",
+    "state": "Rajasthan",
+    "state_code": "08",
+    "district_code": "093",
+    "latitude": 28.099006,
+    "longitude": 73.104465
+  },
+  {
+    "id": 513,
+    "objectid": 513,
+    "district": "Bundi",
+    "state": "Rajasthan",
+    "state_code": "08",
+    "district_code": "094",
+    "latitude": 25.43599,
+    "longitude": 75.738817
+  },
+  {
+    "id": 514,
+    "objectid": 514,
+    "district": "Chittorgarh",
+    "state": "Rajasthan",
+    "state_code": "08",
+    "district_code": "095",
+    "latitude": 24.713008,
+    "longitude": 74.476436
+  },
+  {
+    "id": 515,
+    "objectid": 515,
+    "district": "Churu",
+    "state": "Rajasthan",
+    "state_code": "08",
+    "district_code": "096",
+    "latitude": 28.203929,
+    "longitude": 74.68987
+  },
+  {
+    "id": 516,
+    "objectid": 516,
+    "district": "Dausa",
+    "state": "Rajasthan",
+    "state_code": "08",
+    "district_code": "097",
+    "latitude": 26.800909,
+    "longitude": 76.420807
+  },
+  {
+    "id": 517,
+    "objectid": 517,
+    "district": "Dholpur",
+    "state": "Rajasthan",
+    "state_code": "08",
+    "district_code": "098",
+    "latitude": 26.651812,
+    "longitude": 77.623523
+  },
+  {
+    "id": 518,
+    "objectid": 518,
+    "district": "Dungarpur",
+    "state": "Rajasthan",
+    "state_code": "08",
+    "district_code": "099",
+    "latitude": 23.664415,
+    "longitude": 73.812243
+  },
+  {
+    "id": 519,
+    "objectid": 519,
+    "district": "Ganganagar",
+    "state": "Rajasthan",
+    "state_code": "08",
+    "district_code": "100",
+    "latitude": 29.465782,
+    "longitude": 73.53534
+  },
+  {
+    "id": 520,
+    "objectid": 520,
+    "district": "Hanumangarh",
+    "state": "Rajasthan",
+    "state_code": "08",
+    "district_code": "101",
+    "latitude": 29.364498,
+    "longitude": 74.252149
+  },
+  {
+    "id": 533,
+    "objectid": 533,
+    "district": "Sikar",
+    "state": "Rajasthan",
+    "state_code": "08",
+    "district_code": "114",
+    "latitude": 27.659347,
+    "longitude": 75.038741
+  },
+  {
+    "id": 534,
+    "objectid": 534,
+    "district": "Sirohi",
+    "state": "Rajasthan",
+    "state_code": "08",
+    "district_code": "115",
+    "latitude": 24.80908,
+    "longitude": 72.827402
+  },
+  {
+    "id": 535,
+    "objectid": 535,
+    "district": "Tonk",
+    "state": "Rajasthan",
+    "state_code": "08",
+    "district_code": "116",
+    "latitude": 26.128855,
+    "longitude": 75.663785
+  },
+  {
+    "id": 536,
+    "objectid": 536,
+    "district": "Udaipur",
+    "state": "Rajasthan",
+    "state_code": "08",
+    "district_code": "117",
+    "latitude": 24.46332,
+    "longitude": 73.667824
+  },
+  {
+    "id": 537,
+    "objectid": 537,
+    "district": "Pratapgarh",
+    "state": "Rajasthan",
+    "state_code": "08",
+    "district_code": "629",
+    "latitude": 24.019919,
+    "longitude": 74.619927
+  },
+  {
+    "id": 538,
+    "objectid": 538,
+    "district": "Gangtok",
+    "state": "Sikkim",
+    "state_code": "11",
+    "district_code": "225",
+    "latitude": 27.283105,
+    "longitude": 88.672965
+  },
+  {
+    "id": 539,
+    "objectid": 539,
+    "district": "Mangan",
+    "state": "Sikkim",
+    "state_code": "11",
+    "district_code": "226",
+    "latitude": 27.755089,
+    "longitude": 88.520546
+  },
+  {
+    "id": 540,
+    "objectid": 540,
+    "district": "Namchi",
+    "state": "Sikkim",
+    "state_code": "11",
+    "district_code": "227",
+    "latitude": 27.30379,
+    "longitude": 88.379038
+  },
+  {
+    "id": 541,
+    "objectid": 541,
+    "district": "Gyalshing",
+    "state": "Sikkim",
+    "state_code": "11",
+    "district_code": "228",
+    "latitude": 27.361014,
+    "longitude": 88.184035
+  },
+  {
+    "id": 556,
+    "objectid": 556,
+    "district": "Pudukkottai",
+    "state": "Tamil Nadu",
+    "state_code": "33",
+    "district_code": "582",
+    "latitude": 10.29074,
+    "longitude": 78.816937
+  },
+  {
+    "id": 557,
+    "objectid": 557,
+    "district": "Ramanathapuram",
+    "state": "Tamil Nadu",
+    "state_code": "33",
+    "district_code": "583",
+    "latitude": 9.51826,
+    "longitude": 78.650242
+  },
+  {
+    "id": 558,
+    "objectid": 558,
+    "district": "Salem",
+    "state": "Tamil Nadu",
+    "state_code": "33",
+    "district_code": "584",
+    "latitude": 11.644724,
+    "longitude": 78.206735
+  },
+  {
+    "id": 559,
+    "objectid": 559,
+    "district": "Sivaganga",
+    "state": "Tamil Nadu",
+    "state_code": "33",
+    "district_code": "585",
+    "latitude": 9.966104,
+    "longitude": 78.717297
+  },
+  {
+    "id": 560,
+    "objectid": 560,
+    "district": "Thanjavur",
+    "state": "Tamil Nadu",
+    "state_code": "33",
+    "district_code": "586",
+    "latitude": 10.65845,
+    "longitude": 79.201795
+  },
+  {
+    "id": 561,
+    "objectid": 561,
+    "district": "The Nilgiris",
+    "state": "Tamil Nadu",
+    "state_code": "33",
+    "district_code": "587",
+    "latitude": 11.449292,
+    "longitude": 76.699201
+  },
+  {
+    "id": 562,
+    "objectid": 562,
+    "district": "Theni",
+    "state": "Tamil Nadu",
+    "state_code": "33",
+    "district_code": "588",
+    "latitude": 9.867249,
+    "longitude": 77.426512
+  },
+  {
+    "id": 563,
+    "objectid": 563,
+    "district": "Thiruvallur",
+    "state": "Tamil Nadu",
+    "state_code": "33",
+    "district_code": "589",
+    "latitude": 13.254782,
+    "longitude": 80.062325
+  },
+  {
+    "id": 564,
+    "objectid": 564,
+    "district": "Thiruvarur",
+    "state": "Tamil Nadu",
+    "state_code": "33",
+    "district_code": "590",
+    "latitude": 10.646878,
+    "longitude": 79.503287
+  },
+  {
+    "id": 542,
+    "objectid": 542,
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "state_code": "33",
+    "district_code": "568",
+    "latitude": 13.055376,
+    "longitude": 80.235496
+  },
+  {
+    "id": 543,
+    "objectid": 543,
+    "district": "Coimbatore",
+    "state": "Tamil Nadu",
+    "state_code": "33",
+    "district_code": "569",
+    "latitude": 10.813295,
+    "longitude": 77.096566
+  },
+  {
+    "id": 544,
+    "objectid": 544,
+    "district": "Cuddalore",
+    "state": "Tamil Nadu",
+    "state_code": "33",
+    "district_code": "570",
+    "latitude": 11.519436,
+    "longitude": 79.339054
+  },
+  {
+    "id": 545,
+    "objectid": 545,
+    "district": "Dharmapuri",
+    "state": "Tamil Nadu",
+    "state_code": "33",
+    "district_code": "571",
+    "latitude": 12.144337,
+    "longitude": 78.107626
+  },
+  {
+    "id": 546,
+    "objectid": 546,
+    "district": "Dindigul",
+    "state": "Tamil Nadu",
+    "state_code": "33",
+    "district_code": "572",
+    "latitude": 10.424063,
+    "longitude": 77.815787
+  },
+  {
+    "id": 547,
+    "objectid": 547,
+    "district": "Erode",
+    "state": "Tamil Nadu",
+    "state_code": "33",
+    "district_code": "573",
+    "latitude": 11.481563,
+    "longitude": 77.353303
+  },
+  {
+    "id": 548,
+    "objectid": 548,
+    "district": "Kanchipuram",
+    "state": "Tamil Nadu",
+    "state_code": "33",
+    "district_code": "574",
+    "latitude": 12.794048,
+    "longitude": 79.774438
+  },
+  {
+    "id": 549,
+    "objectid": 549,
+    "district": "Kanniyakumari",
+    "state": "Tamil Nadu",
+    "state_code": "33",
+    "district_code": "575",
+    "latitude": 8.327158,
+    "longitude": 77.357175
+  },
+  {
+    "id": 550,
+    "objectid": 550,
+    "district": "Karur",
+    "state": "Tamil Nadu",
+    "state_code": "33",
+    "district_code": "576",
+    "latitude": 10.825125,
+    "longitude": 78.385546
+  },
+  {
+    "id": 551,
+    "objectid": 551,
+    "district": "Krishnagiri",
+    "state": "Tamil Nadu",
+    "state_code": "33",
+    "district_code": "577",
+    "latitude": 12.514642,
+    "longitude": 78.17869
+  },
+  {
+    "id": 552,
+    "objectid": 552,
+    "district": "Madurai",
+    "state": "Tamil Nadu",
+    "state_code": "33",
+    "district_code": "578",
+    "latitude": 9.938718,
+    "longitude": 78.024047
+  },
+  {
+    "id": 553,
+    "objectid": 553,
+    "district": "Nagapattinam",
+    "state": "Tamil Nadu",
+    "state_code": "33",
+    "district_code": "579",
+    "latitude": 11.191431,
+    "longitude": 79.696165
+  },
+  {
+    "id": 554,
+    "objectid": 554,
+    "district": "Namakkal",
+    "state": "Tamil Nadu",
+    "state_code": "33",
+    "district_code": "580",
+    "latitude": 11.302928,
+    "longitude": 78.123394
+  },
+  {
+    "id": 555,
+    "objectid": 555,
+    "district": "Perambalur",
+    "state": "Tamil Nadu",
+    "state_code": "33",
+    "district_code": "581",
+    "latitude": 11.290374,
+    "longitude": 78.930782
+  },
+  {
+    "id": 565,
+    "objectid": 565,
+    "district": "Tiruchirappalli",
+    "state": "Tamil Nadu",
+    "state_code": "33",
+    "district_code": "591",
+    "latitude": 10.853867,
+    "longitude": 78.732641
+  },
+  {
+    "id": 566,
+    "objectid": 566,
+    "district": "Tirunelveli",
+    "state": "Tamil Nadu",
+    "state_code": "33",
+    "district_code": "592",
+    "latitude": 8.548204,
+    "longitude": 77.584331
+  },
+  {
+    "id": 567,
+    "objectid": 567,
+    "district": "Tiruvannamalai",
+    "state": "Tamil Nadu",
+    "state_code": "33",
+    "district_code": "593",
+    "latitude": 12.428619,
+    "longitude": 79.00005
+  },
+  {
+    "id": 568,
+    "objectid": 568,
+    "district": "Tuticorin",
+    "state": "Tamil Nadu",
+    "state_code": "33",
+    "district_code": "594",
+    "latitude": 8.84524,
+    "longitude": 77.993407
+  },
+  {
+    "id": 569,
+    "objectid": 569,
+    "district": "Vellore",
+    "state": "Tamil Nadu",
+    "state_code": "33",
+    "district_code": "595",
+    "latitude": 12.902043,
+    "longitude": 79.060689
+  },
+  {
+    "id": 570,
+    "objectid": 570,
+    "district": "Villupuram",
+    "state": "Tamil Nadu",
+    "state_code": "33",
+    "district_code": "596",
+    "latitude": 12.124812,
+    "longitude": 79.601129
+  },
+  {
+    "id": 571,
+    "objectid": 571,
+    "district": "Virudhunagar",
+    "state": "Tamil Nadu",
+    "state_code": "33",
+    "district_code": "597",
+    "latitude": 9.491209,
+    "longitude": 77.869612
+  },
+  {
+    "id": 572,
+    "objectid": 572,
+    "district": "Ariyalur",
+    "state": "Tamil Nadu",
+    "state_code": "33",
+    "district_code": "610",
+    "latitude": 11.153442,
+    "longitude": 79.25803
+  },
+  {
+    "id": 573,
+    "objectid": 573,
+    "district": "Tiruppur",
+    "state": "Tamil Nadu",
+    "state_code": "33",
+    "district_code": "634",
+    "latitude": 10.796238,
+    "longitude": 77.535539
+  },
+  {
+    "id": 574,
+    "objectid": 574,
+    "district": "Kallakurichi",
+    "state": "Tamil Nadu",
+    "state_code": "33",
+    "district_code": "729",
+    "latitude": 11.797095,
+    "longitude": 79.051714
+  },
+  {
+    "id": 575,
+    "objectid": 575,
+    "district": "Chengalpattu",
+    "state": "Tamil Nadu",
+    "state_code": "33",
+    "district_code": "730",
+    "latitude": 12.629017,
+    "longitude": 80.036645
+  },
+  {
+    "id": 576,
+    "objectid": 576,
+    "district": "Ranipet",
+    "state": "Tamil Nadu",
+    "state_code": "33",
+    "district_code": "731",
+    "latitude": 12.919049,
+    "longitude": 79.408283
+  },
+  {
+    "id": 577,
+    "objectid": 577,
+    "district": "Tirupathur",
+    "state": "Tamil Nadu",
+    "state_code": "33",
+    "district_code": "732",
+    "latitude": 12.583079,
+    "longitude": 78.625875
+  },
+  {
+    "id": 578,
+    "objectid": 578,
+    "district": "Tenkasi",
+    "state": "Tamil Nadu",
+    "state_code": "33",
+    "district_code": "733",
+    "latitude": 9.094185,
+    "longitude": 77.474962
+  },
+  {
+    "id": 579,
+    "objectid": 579,
+    "district": "Dhalai",
+    "state": "Tripura",
+    "state_code": "16",
+    "district_code": "269",
+    "latitude": 23.814113,
+    "longitude": 91.981167
+  },
+  {
+    "id": 580,
+    "objectid": 580,
+    "district": "North Tripura",
+    "state": "Tripura",
+    "state_code": "16",
+    "district_code": "270",
+    "latitude": 24.087821,
+    "longitude": 92.24152
+  },
+  {
+    "id": 581,
+    "objectid": 581,
+    "district": "South Tripura",
+    "state": "Tripura",
+    "state_code": "16",
+    "district_code": "271",
+    "latitude": 23.182233,
+    "longitude": 91.613541
+  },
+  {
+    "id": 582,
+    "objectid": 582,
+    "district": "West Tripura",
+    "state": "Tripura",
+    "state_code": "16",
+    "district_code": "272",
+    "latitude": 23.913576,
+    "longitude": 91.415946
+  },
+  {
+    "id": 583,
+    "objectid": 583,
+    "district": "Khowai",
+    "state": "Tripura",
+    "state_code": "16",
+    "district_code": "652",
+    "latitude": 23.959624,
+    "longitude": 91.640019
+  },
+  {
+    "id": 584,
+    "objectid": 584,
+    "district": "Sepahijala",
+    "state": "Tripura",
+    "state_code": "16",
+    "district_code": "653",
+    "latitude": 23.542408,
+    "longitude": 91.304394
+  },
+  {
+    "id": 585,
+    "objectid": 585,
+    "district": "Gomati",
+    "state": "Tripura",
+    "state_code": "16",
+    "district_code": "654",
+    "latitude": 23.437993,
+    "longitude": 91.62011
+  },
+  {
+    "id": 586,
+    "objectid": 586,
+    "district": "Unakoti",
+    "state": "Tripura",
+    "state_code": "16",
+    "district_code": "655",
+    "latitude": 24.201263,
+    "longitude": 92.055532
+  },
+  {
+    "id": 587,
+    "objectid": 587,
+    "district": "Adilabad",
+    "state": "Telangana",
+    "state_code": "36",
+    "district_code": "501",
+    "latitude": 19.543481,
+    "longitude": 78.63971
+  },
+  {
+    "id": 588,
+    "objectid": 588,
+    "district": "Hyderabad",
+    "state": "Telangana",
+    "state_code": "36",
+    "district_code": "507",
+    "latitude": 17.399061,
+    "longitude": 78.461421
+  },
+  {
+    "id": 589,
+    "objectid": 589,
+    "district": "Karimnagar",
+    "state": "Telangana",
+    "state_code": "36",
+    "district_code": "508",
+    "latitude": 18.406617,
+    "longitude": 79.276497
+  },
+  {
+    "id": 590,
+    "objectid": 590,
+    "district": "Khammam",
+    "state": "Telangana",
+    "state_code": "36",
+    "district_code": "509",
+    "latitude": 17.174392,
+    "longitude": 80.40288
+  },
+  {
+    "id": 591,
+    "objectid": 591,
+    "district": "Mahabubnagar",
+    "state": "Telangana",
+    "state_code": "36",
+    "district_code": "512",
+    "latitude": 16.692055,
+    "longitude": 77.957383
+  },
+  {
+    "id": 592,
+    "objectid": 592,
+    "district": "Medak",
+    "state": "Telangana",
+    "state_code": "36",
+    "district_code": "513",
+    "latitude": 17.944313,
+    "longitude": 78.164185
+  },
+  {
+    "id": 593,
+    "objectid": 593,
+    "district": "Nalgonda",
+    "state": "Telangana",
+    "state_code": "36",
+    "district_code": "514",
+    "latitude": 16.858091,
+    "longitude": 79.215948
+  },
+  {
+    "id": 594,
+    "objectid": 594,
+    "district": "Nizamabad",
+    "state": "Telangana",
+    "state_code": "36",
+    "district_code": "516",
+    "latitude": 18.721874,
+    "longitude": 78.191745
+  },
+  {
+    "id": 595,
+    "objectid": 595,
+    "district": "Ranga Reddy",
+    "state": "Telangana",
+    "state_code": "36",
+    "district_code": "518",
+    "latitude": 17.131202,
+    "longitude": 78.392217
+  },
+  {
+    "id": 596,
+    "objectid": 596,
+    "district": "Warangal",
+    "state": "Telangana",
+    "state_code": "36",
+    "district_code": "522",
+    "latitude": 17.949239,
+    "longitude": 79.788429
+  },
+  {
+    "id": 597,
+    "objectid": 597,
+    "district": "Nirmal",
+    "state": "Telangana",
+    "state_code": "36",
+    "district_code": "680",
+    "latitude": 19.097931,
+    "longitude": 78.36354
+  },
+  {
+    "id": 598,
+    "objectid": 598,
+    "district": "Jagitial",
+    "state": "Telangana",
+    "state_code": "36",
+    "district_code": "681",
+    "latitude": 18.822366,
+    "longitude": 78.912016
+  },
+  {
+    "id": 599,
+    "objectid": 599,
+    "district": "Peddapalli",
+    "state": "Telangana",
+    "state_code": "36",
+    "district_code": "682",
+    "latitude": 18.626169,
+    "longitude": 79.495583
+  },
+  {
+    "id": 600,
+    "objectid": 600,
+    "district": "Rajanna Sircilla",
+    "state": "Telangana",
+    "state_code": "36",
+    "district_code": "683",
+    "latitude": 18.421471,
+    "longitude": 78.764184
+  },
+  {
+    "id": 601,
+    "objectid": 601,
+    "district": "Mancherial",
+    "state": "Telangana",
+    "state_code": "36",
+    "district_code": "684",
+    "latitude": 18.977482,
+    "longitude": 79.523759
+  },
+  {
+    "id": 602,
+    "objectid": 602,
+    "district": "Kamareddy",
+    "state": "Telangana",
+    "state_code": "36",
+    "district_code": "685",
+    "latitude": 18.314104,
+    "longitude": 78.053632
+  },
+  {
+    "id": 603,
+    "objectid": 603,
+    "district": "Hanumakonda",
+    "state": "Telangana",
+    "state_code": "36",
+    "district_code": "686",
+    "latitude": 18.071325,
+    "longitude": 79.446601
+  },
+  {
+    "id": 604,
+    "objectid": 604,
+    "district": "Jayashankar Bhupalapally",
+    "state": "Telangana",
+    "state_code": "36",
+    "district_code": "687",
+    "latitude": 18.507982,
+    "longitude": 79.960787
+  },
+  {
+    "id": 605,
+    "objectid": 605,
+    "district": "Mahabubabad",
+    "state": "Telangana",
+    "state_code": "36",
+    "district_code": "688",
+    "latitude": 17.703837,
+    "longitude": 80.03341
+  },
+  {
+    "id": 606,
+    "objectid": 606,
+    "district": "Jangoan",
+    "state": "Telangana",
+    "state_code": "36",
+    "district_code": "689",
+    "latitude": 17.746247,
+    "longitude": 79.242563
+  },
+  {
+    "id": 607,
+    "objectid": 607,
+    "district": "Bhadradri Kothagudem",
+    "state": "Telangana",
+    "state_code": "36",
+    "district_code": "690",
+    "latitude": 17.718544,
+    "longitude": 80.568338
+  },
+  {
+    "id": 608,
+    "objectid": 608,
+    "district": "Sangareddy",
+    "state": "Telangana",
+    "state_code": "36",
+    "district_code": "691",
+    "latitude": 17.85223,
+    "longitude": 77.718272
+  },
+  {
+    "id": 609,
+    "objectid": 609,
+    "district": "Siddipet",
+    "state": "Telangana",
+    "state_code": "36",
+    "district_code": "692",
+    "latitude": 18.044559,
+    "longitude": 78.906625
+  },
+  {
+    "id": 610,
+    "objectid": 610,
+    "district": "Wanaparthy",
+    "state": "Telangana",
+    "state_code": "36",
+    "district_code": "693",
+    "latitude": 16.286468,
+    "longitude": 77.98796
+  },
+  {
+    "id": 611,
+    "objectid": 611,
+    "district": "Nagarkurnool",
+    "state": "Telangana",
+    "state_code": "36",
+    "district_code": "694",
+    "latitude": 16.419905,
+    "longitude": 78.684804
+  },
+  {
+    "id": 612,
+    "objectid": 612,
+    "district": "Jogulamba Gadwal",
+    "state": "Telangana",
+    "state_code": "36",
+    "district_code": "695",
+    "latitude": 16.095181,
+    "longitude": 77.732457
+  },
+  {
+    "id": 613,
+    "objectid": 613,
+    "district": "Suryapet",
+    "state": "Telangana",
+    "state_code": "36",
+    "district_code": "696",
+    "latitude": 17.080213,
+    "longitude": 79.792579
+  },
+  {
+    "id": 614,
+    "objectid": 614,
+    "district": "Yadadri Bhuvanagiri",
+    "state": "Telangana",
+    "state_code": "36",
+    "district_code": "697",
+    "latitude": 17.431897,
+    "longitude": 79.087069
+  },
+  {
+    "id": 615,
+    "objectid": 615,
+    "district": "Vikarabad",
+    "state": "Telangana",
+    "state_code": "36",
+    "district_code": "698",
+    "latitude": 17.248966,
+    "longitude": 77.73771
+  },
+  {
+    "id": 616,
+    "objectid": 616,
+    "district": "Kumuram Bheem Asifabad",
+    "state": "Telangana",
+    "state_code": "36",
+    "district_code": "699",
+    "latitude": 19.326147,
+    "longitude": 79.427351
+  },
+  {
+    "id": 617,
+    "objectid": 617,
+    "district": "Medchal Malkajgiri",
+    "state": "Telangana",
+    "state_code": "36",
+    "district_code": "700",
+    "latitude": 17.533922,
+    "longitude": 78.532132
+  },
+  {
+    "id": 618,
+    "objectid": 618,
+    "district": "Mulugu",
+    "state": "Telangana",
+    "state_code": "36",
+    "district_code": "720",
+    "latitude": 18.313423,
+    "longitude": 80.344201
+  },
+  {
+    "id": 619,
+    "objectid": 619,
+    "district": "Narayanpet",
+    "state": "Telangana",
+    "state_code": "36",
+    "district_code": "721",
+    "latitude": 16.687498,
+    "longitude": 77.617022
+  },
+  {
+    "id": 620,
+    "objectid": 620,
+    "district": "Almora",
+    "state": "Uttarakhand",
+    "state_code": "05",
+    "district_code": "045",
+    "latitude": 29.702359,
+    "longitude": 79.43218
+  },
+  {
+    "id": 621,
+    "objectid": 621,
+    "district": "Bageshwar",
+    "state": "Uttarakhand",
+    "state_code": "05",
+    "district_code": "046",
+    "latitude": 30.008997,
+    "longitude": 79.928038
+  },
+  {
+    "id": 622,
+    "objectid": 622,
+    "district": "Chamoli",
+    "state": "Uttarakhand",
+    "state_code": "05",
+    "district_code": "047",
+    "latitude": 30.502021,
+    "longitude": 79.619339
+  },
+  {
+    "id": 623,
+    "objectid": 623,
+    "district": "Champawat",
+    "state": "Uttarakhand",
+    "state_code": "05",
+    "district_code": "048",
+    "latitude": 29.234794,
+    "longitude": 80.102088
+  },
+  {
+    "id": 624,
+    "objectid": 624,
+    "district": "Dehradun",
+    "state": "Uttarakhand",
+    "state_code": "05",
+    "district_code": "049",
+    "latitude": 30.496624,
+    "longitude": 77.86169
+  },
+  {
+    "id": 625,
+    "objectid": 625,
+    "district": "Haridwar",
+    "state": "Uttarakhand",
+    "state_code": "05",
+    "district_code": "050",
+    "latitude": 29.91197,
+    "longitude": 78.007814
+  },
+  {
+    "id": 626,
+    "objectid": 626,
+    "district": "Nainital",
+    "state": "Uttarakhand",
+    "state_code": "05",
+    "district_code": "051",
+    "latitude": 29.294955,
+    "longitude": 79.415572
+  },
+  {
+    "id": 627,
+    "objectid": 627,
+    "district": "Pauri Garhwal",
+    "state": "Uttarakhand",
+    "state_code": "05",
+    "district_code": "052",
+    "latitude": 29.845977,
+    "longitude": 78.707502
+  },
+  {
+    "id": 628,
+    "objectid": 628,
+    "district": "Pithoragarh",
+    "state": "Uttarakhand",
+    "state_code": "05",
+    "district_code": "053",
+    "latitude": 30.124713,
+    "longitude": 80.477039
+  },
+  {
+    "id": 629,
+    "objectid": 629,
+    "district": "Rudra Prayag",
+    "state": "Uttarakhand",
+    "state_code": "05",
+    "district_code": "054",
+    "latitude": 30.491651,
+    "longitude": 79.034828
+  },
+  {
+    "id": 630,
+    "objectid": 630,
+    "district": "Tehri Garhwal",
+    "state": "Uttarakhand",
+    "state_code": "05",
+    "district_code": "055",
+    "latitude": 30.464003,
+    "longitude": 78.486624
+  },
+  {
+    "id": 631,
+    "objectid": 631,
+    "district": "Udam Singh Nagar",
+    "state": "Uttarakhand",
+    "state_code": "05",
+    "district_code": "056",
+    "latitude": 29.046909,
+    "longitude": 79.433981
+  },
+  {
+    "id": 632,
+    "objectid": 632,
+    "district": "Uttar Kashi",
+    "state": "Uttarakhand",
+    "state_code": "05",
+    "district_code": "057",
+    "latitude": 30.965134,
+    "longitude": 78.659972
+  },
+  {
+    "id": 633,
+    "objectid": 633,
+    "district": "Agra",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "118",
+    "latitude": 27.073276,
+    "longitude": 77.900241
+  },
+  {
+    "id": 634,
+    "objectid": 634,
+    "district": "Aligarh",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "119",
+    "latitude": 27.87909,
+    "longitude": 78.13899
+  },
+  {
+    "id": 635,
+    "objectid": 635,
+    "district": "Prayagraj",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "120",
+    "latitude": 25.280943,
+    "longitude": 81.885895
+  },
+  {
+    "id": 636,
+    "objectid": 636,
+    "district": "Ambedkar Nagar",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "121",
+    "latitude": 26.406491,
+    "longitude": 82.569301
+  },
+  {
+    "id": 637,
+    "objectid": 637,
+    "district": "Auraiya",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "122",
+    "latitude": 26.656123,
+    "longitude": 79.516256
+  },
+  {
+    "id": 638,
+    "objectid": 638,
+    "district": "Azamgarh",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "123",
+    "latitude": 26.024499,
+    "longitude": 83.019704
+  },
+  {
+    "id": 639,
+    "objectid": 639,
+    "district": "Baghpat",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "124",
+    "latitude": 29.038026,
+    "longitude": 77.307005
+  },
+  {
+    "id": 640,
+    "objectid": 640,
+    "district": "Bahraich",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "125",
+    "latitude": 27.729845,
+    "longitude": 81.498543
+  },
+  {
+    "id": 641,
+    "objectid": 641,
+    "district": "Ballia",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "126",
+    "latitude": 25.868433,
+    "longitude": 84.131266
+  },
+  {
+    "id": 642,
+    "objectid": 642,
+    "district": "Balrampur",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "127",
+    "latitude": 27.445929,
+    "longitude": 82.398741
+  },
+  {
+    "id": 643,
+    "objectid": 643,
+    "district": "Banda",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "128",
+    "latitude": 25.443529,
+    "longitude": 80.559971
+  },
+  {
+    "id": 644,
+    "objectid": 644,
+    "district": "Barabanki",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "129",
+    "latitude": 26.94272,
+    "longitude": 81.383901
+  },
+  {
+    "id": 645,
+    "objectid": 645,
+    "district": "Bareilly",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "130",
+    "latitude": 28.458433,
+    "longitude": 79.404974
+  },
+  {
+    "id": 646,
+    "objectid": 646,
+    "district": "Basti",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "131",
+    "latitude": 26.841514,
+    "longitude": 82.54528
+  },
+  {
+    "id": 647,
+    "objectid": 647,
+    "district": "Bijnor",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "132",
+    "latitude": 29.408193,
+    "longitude": 78.48322
+  },
+  {
+    "id": 648,
+    "objectid": 648,
+    "district": "Budaun",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "133",
+    "latitude": 28.064691,
+    "longitude": 79.044964
+  },
+  {
+    "id": 649,
+    "objectid": 649,
+    "district": "Bulandshahr",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "134",
+    "latitude": 28.386606,
+    "longitude": 77.974043
+  },
+  {
+    "id": 650,
+    "objectid": 650,
+    "district": "Chandauli",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "135",
+    "latitude": 25.125296,
+    "longitude": 83.249253
+  },
+  {
+    "id": 651,
+    "objectid": 651,
+    "district": "Chitrakoot",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "136",
+    "latitude": 25.217135,
+    "longitude": 81.102099
+  },
+  {
+    "id": 652,
+    "objectid": 652,
+    "district": "Deoria",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "137",
+    "latitude": 26.428713,
+    "longitude": 83.764451
+  },
+  {
+    "id": 653,
+    "objectid": 653,
+    "district": "Etah",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "138",
+    "latitude": 27.553022,
+    "longitude": 78.601434
+  },
+  {
+    "id": 654,
+    "objectid": 654,
+    "district": "Etawah",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "139",
+    "latitude": 26.715083,
+    "longitude": 79.092767
+  },
+  {
+    "id": 655,
+    "objectid": 655,
+    "district": "Ayodhya",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "140",
+    "latitude": 26.637873,
+    "longitude": 82.037988
+  },
+  {
+    "id": 656,
+    "objectid": 656,
+    "district": "Farrukhabad",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "141",
+    "latitude": 27.43663,
+    "longitude": 79.490724
+  },
+  {
+    "id": 657,
+    "objectid": 657,
+    "district": "Fatehpur",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "142",
+    "latitude": 25.835081,
+    "longitude": 80.921993
+  },
+  {
+    "id": 658,
+    "objectid": 658,
+    "district": "Firozabad",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "143",
+    "latitude": 27.19283,
+    "longitude": 78.460732
+  },
+  {
+    "id": 659,
+    "objectid": 659,
+    "district": "Gautam Buddha Nagar",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "144",
+    "latitude": 28.372212,
+    "longitude": 77.58053
+  },
+  {
+    "id": 660,
+    "objectid": 660,
+    "district": "Ghaziabad",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "145",
+    "latitude": 28.768904,
+    "longitude": 77.459506
+  },
+  {
+    "id": 661,
+    "objectid": 661,
+    "district": "Ghazipur",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "146",
+    "latitude": 25.605115,
+    "longitude": 83.509598
+  },
+  {
+    "id": 662,
+    "objectid": 662,
+    "district": "Gonda",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "147",
+    "latitude": 27.111001,
+    "longitude": 81.926136
+  },
+  {
+    "id": 663,
+    "objectid": 663,
+    "district": "Gorakhpur",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "148",
+    "latitude": 26.668433,
+    "longitude": 83.367305
+  },
+  {
+    "id": 664,
+    "objectid": 664,
+    "district": "Hamirpur",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "149",
+    "latitude": 25.820017,
+    "longitude": 79.86628
+  },
+  {
+    "id": 665,
+    "objectid": 665,
+    "district": "Hardoi",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "150",
+    "latitude": 27.337665,
+    "longitude": 80.099875
+  },
+  {
+    "id": 666,
+    "objectid": 666,
+    "district": "Jalaun",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "151",
+    "latitude": 26.105162,
+    "longitude": 79.389849
+  },
+  {
+    "id": 667,
+    "objectid": 667,
+    "district": "Jaunpur",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "152",
+    "latitude": 25.798785,
+    "longitude": 82.494859
+  },
+  {
+    "id": 668,
+    "objectid": 668,
+    "district": "Jhansi",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "153",
+    "latitude": 25.527263,
+    "longitude": 78.653226
+  },
+  {
+    "id": 669,
+    "objectid": 669,
+    "district": "Amroha",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "154",
+    "latitude": 28.759301,
+    "longitude": 78.284023
+  },
+  {
+    "id": 670,
+    "objectid": 670,
+    "district": "Kannauj",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "155",
+    "latitude": 26.999259,
+    "longitude": 79.692679
+  },
+  {
+    "id": 671,
+    "objectid": 671,
+    "district": "Kanpur Dehat",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "156",
+    "latitude": 26.459363,
+    "longitude": 79.854752
+  },
+  {
+    "id": 672,
+    "objectid": 672,
+    "district": "Kanpur Nagar",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "157",
+    "latitude": 26.441092,
+    "longitude": 80.265357
+  },
+  {
+    "id": 673,
+    "objectid": 673,
+    "district": "Kaushambi",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "158",
+    "latitude": 25.534234,
+    "longitude": 81.449627
+  },
+  {
+    "id": 674,
+    "objectid": 674,
+    "district": "Kheri",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "159",
+    "latitude": 28.184973,
+    "longitude": 80.714337
+  },
+  {
+    "id": 675,
+    "objectid": 675,
+    "district": "Kushi Nagar",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "160",
+    "latitude": 26.9273,
+    "longitude": 83.842525
+  },
+  {
+    "id": 676,
+    "objectid": 676,
+    "district": "Lalitpur",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "161",
+    "latitude": 24.699292,
+    "longitude": 78.519266
+  },
+  {
+    "id": 677,
+    "objectid": 677,
+    "district": "Lucknow",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "162",
+    "latitude": 26.83175,
+    "longitude": 80.916554
+  },
+  {
+    "id": 678,
+    "objectid": 678,
+    "district": "Hathras",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "163",
+    "latitude": 27.571923,
+    "longitude": 78.111039
+  },
+  {
+    "id": 679,
+    "objectid": 679,
+    "district": "Maharajganj",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "164",
+    "latitude": 27.183784,
+    "longitude": 83.484166
+  },
+  {
+    "id": 680,
+    "objectid": 680,
+    "district": "Mahoba",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "165",
+    "latitude": 25.359737,
+    "longitude": 79.704359
+  },
+  {
+    "id": 681,
+    "objectid": 681,
+    "district": "Mainpuri",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "166",
+    "latitude": 27.209969,
+    "longitude": 79.0478
+  },
+  {
+    "id": 682,
+    "objectid": 682,
+    "district": "Mathura",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "167",
+    "latitude": 27.597877,
+    "longitude": 77.602028
+  },
+  {
+    "id": 683,
+    "objectid": 683,
+    "district": "Mau",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "168",
+    "latitude": 26.037405,
+    "longitude": 83.499021
+  },
+  {
+    "id": 684,
+    "objectid": 684,
+    "district": "Meerut",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "169",
+    "latitude": 29.015106,
+    "longitude": 77.765926
+  },
+  {
+    "id": 685,
+    "objectid": 685,
+    "district": "Mirzapur",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "170",
+    "latitude": 24.930347,
+    "longitude": 82.620877
+  },
+  {
+    "id": 686,
+    "objectid": 686,
+    "district": "Moradabad",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "171",
+    "latitude": 28.88035,
+    "longitude": 78.785117
+  },
+  {
+    "id": 687,
+    "objectid": 687,
+    "district": "Muzaffarnagar",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "172",
+    "latitude": 29.448315,
+    "longitude": 77.739521
+  },
+  {
+    "id": 688,
+    "objectid": 688,
+    "district": "Pilibhit",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "173",
+    "latitude": 28.494749,
+    "longitude": 80.107766
+  },
+  {
+    "id": 689,
+    "objectid": 689,
+    "district": "Pratapgarh",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "174",
+    "latitude": 25.873942,
+    "longitude": 81.832597
+  },
+  {
+    "id": 690,
+    "objectid": 690,
+    "district": "Rae Bareli",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "175",
+    "latitude": 26.208984,
+    "longitude": 81.219218
+  },
+  {
+    "id": 691,
+    "objectid": 691,
+    "district": "Rampur",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "176",
+    "latitude": 28.794439,
+    "longitude": 79.184892
+  },
+  {
+    "id": 692,
+    "objectid": 692,
+    "district": "Saharanpur",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "177",
+    "latitude": 29.983828,
+    "longitude": 77.503443
+  },
+  {
+    "id": 693,
+    "objectid": 693,
+    "district": "Sant Kabeer Nagar",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "178",
+    "latitude": 26.756259,
+    "longitude": 83.039817
+  },
+  {
+    "id": 694,
+    "objectid": 694,
+    "district": "Bhadohi",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "179",
+    "latitude": 25.354107,
+    "longitude": 82.498883
+  },
+  {
+    "id": 695,
+    "objectid": 695,
+    "district": "Shahjahanpur",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "180",
+    "latitude": 27.913142,
+    "longitude": 79.747704
+  },
+  {
+    "id": 696,
+    "objectid": 696,
+    "district": "Shravasti",
+    "state": "Uttar Pradesh",
+    "state_code": "09",
+    "district_code": "181",
+    "latitude": 27.679199,
+    "longitude": 81.891438
+  },
+  {
+    "id": 716,
+    "objectid": 716,
+    "district": "Dinajpur Uttar",
+    "state": "West Bengal",
+    "state_code": "19",
+    "district_code": "311",
+    "latitude": 25.884732,
+    "longitude": 87.963314
+  },
+  {
+    "id": 717,
+    "objectid": 717,
+    "district": "Hooghly",
+    "state": "West Bengal",
+    "state_code": "19",
+    "district_code": "312",
+    "latitude": 22.915229,
+    "longitude": 88.026043
+  },
+  {
+    "id": 718,
+    "objectid": 718,
+    "district": "Howrah",
+    "state": "West Bengal",
+    "state_code": "19",
+    "district_code": "313",
+    "latitude": 22.498842,
+    "longitude": 88.033641
+  },
+  {
+    "id": 719,
+    "objectid": 719,
+    "district": "Jalpaiguri",
+    "state": "West Bengal",
+    "state_code": "19",
+    "district_code": "314",
+    "latitude": 26.630257,
+    "longitude": 88.729149
+  },
+  {
+    "id": 720,
+    "objectid": 720,
+    "district": "Kolkata",
+    "state": "West Bengal",
+    "state_code": "19",
+    "district_code": "315",
+    "latitude": 22.543261,
+    "longitude": 88.332795
+  },
+  {
+    "id": 721,
+    "objectid": 721,
+    "district": "Maldah",
+    "state": "West Bengal",
+    "state_code": "19",
+    "district_code": "316",
+    "latitude": 25.089757,
+    "longitude": 88.112064
+  },
+  {
+    "id": 722,
+    "objectid": 722,
+    "district": "Medinipur East",
+    "state": "West Bengal",
+    "state_code": "19",
+    "district_code": "317",
+    "latitude": 22.08995,
+    "longitude": 87.913252
+  },
+  {
+    "id": 723,
+    "objectid": 723,
+    "district": "Medinipur West",
+    "state": "West Bengal",
+    "state_code": "19",
+    "district_code": "318",
+    "latitude": 22.357229,
+    "longitude": 87.412711
+  },
+  {
+    "id": 724,
+    "objectid": 724,
+    "district": "Murshidabad",
+    "state": "West Bengal",
+    "state_code": "19",
+    "district_code": "319",
+    "latitude": 24.270494,
+    "longitude": 88.379004
+  },
+  {
+    "id": 725,
+    "objectid": 725,
+    "district": "Nadia",
+    "state": "West Bengal",
+    "state_code": "19",
+    "district_code": "320",
+    "latitude": 23.491581,
+    "longitude": 88.565214
+  },
+  {
+    "id": 726,
+    "objectid": 726,
+    "district": "Purulia",
+    "state": "West Bengal",
+    "state_code": "19",
+    "district_code": "321",
+    "latitude": 23.215999,
+    "longitude": 86.297494
+  },
+  {
+    "id": 727,
+    "objectid": 727,
+    "district": "Alipurduar",
+    "state": "West Bengal",
+    "state_code": "19",
+    "district_code": "664",
+    "latitude": 26.632748,
+    "longitude": 89.460012
+  },
+  {
+    "id": 728,
+    "objectid": 728,
+    "district": "Kalimpong",
+    "state": "West Bengal",
+    "state_code": "19",
+    "district_code": "702",
+    "latitude": 27.021359,
+    "longitude": 88.645724
+  },
+  {
+    "id": 729,
+    "objectid": 729,
+    "district": "Jhargram",
+    "state": "West Bengal",
+    "state_code": "19",
+    "district_code": "703",
+    "latitude": 22.323784,
+    "longitude": 87.009503
+  },
+  {
+    "id": 730,
+    "objectid": 730,
+    "district": "Paschim Bardhaman",
+    "state": "West Bengal",
+    "state_code": "19",
+    "district_code": "704",
+    "latitude": 23.64462,
+    "longitude": 87.156639
+  },
+  {
+    "id": 731,
+    "objectid": 731,
+    "district": "Mirpur",
+    "state": "Jammu & Kashmir",
+    "state_code": "01",
+    "district_code": "999",
+    "latitude": 33.226873,
+    "longitude": 73.827537
+  },
+  {
+    "id": 732,
+    "objectid": 732,
+    "district": "Muzaffarabad",
+    "state": "Jammu & Kashmir",
+    "state_code": "01",
+    "district_code": "999",
+    "latitude": 34.525949,
+    "longitude": 73.672545
+  },
+  {
+    "id": 733,
+    "objectid": 733,
+    "district": "Mumbai",
+    "state": "Maharashtra",
+    "state_code": "27",
+    "district_code": "482",
+    "latitude": 18.970961,
+    "longitude": 72.828447
+  }
+]
